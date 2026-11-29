@@ -1612,27 +1612,6 @@
   "erstmals_gesehen": "2026-11-28"
  },
  {
-  "id": "18989-986960945-S",
-  "titel": "Consultant Public Health - Schwerpunkt Krankenhaus Transformation (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-01",
-  "beruf": "ERP-Berater/in - ERP-Consultant",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960945-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "ERP Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
   "id": "15107-44580138-1123-S",
   "titel": "IT-Business Consultant (m/w/d)",
   "firma": "Landesbank Baden-Württemberg ADöR",
@@ -1652,6 +1631,27 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-24"
+ },
+ {
+  "id": "18989-986960945-S",
+  "titel": "Consultant Public Health - Schwerpunkt Krankenhaus Transformation (w/m/d)",
+  "firma": "PricewaterhouseCoopers GmbH WPG",
+  "ort": "70174 Stuttgart",
+  "entfernung_km": 30,
+  "veroeffentlicht": "2026-11-27",
+  "eintritt": "2026-12-01",
+  "beruf": "ERP-Berater/in - ERP-Consultant",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960945-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Consultant Digitalisierung",
+   "ERP Consultant"
+  ],
+  "erstmals_gesehen": "2026-11-28"
  },
  {
   "id": "18989-986961064-S",
@@ -3479,6 +3479,28 @@
   "erstmals_gesehen": "2026-11-24"
  },
  {
+  "id": "10001-1004083422-S",
+  "titel": "IT-Systemadministrator / Fachinformatiker (m/w/d) – Microsoft 365, IT-Support & Digitalisierung",
+  "firma": "Abfluss-AS Abwassertechnik GmbH Mannheim",
+  "ort": "68309 Mannheim",
+  "entfernung_km": 67,
+  "veroeffentlicht": "2026-11-28",
+  "eintritt": "2026-11-28",
+  "beruf": "Fachinformatiker/in - Systemintegration",
+  "gehalt": "42.000.0–48.000.0 €",
+  "befristung": "UNBEFRISTET",
+  "score": 3,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004083422-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Prozessautomatisierung",
+   "Power Automate",
+   "Künstliche Intelligenz Prozesse"
+  ],
+  "erstmals_gesehen": "2026-11-29"
+ },
+ {
   "id": "14953-44590770-1123-S",
   "titel": "Junior Cluster Buyer (m/w/d) technischer Einkauf Metallteile",
   "firma": "Alfred Kärcher SE & Co. KG",
@@ -3561,6 +3583,26 @@
    "Prozessmanager"
   ],
   "erstmals_gesehen": "2026-11-23"
+ },
+ {
+  "id": "12811-2387497-S",
+  "titel": "Projektmanager Strategie & Transformation (m/w/d), Öhringen, Hohenloher",
+  "firma": "Hohenloher Schuleinrichtungen GmbH & Co. KG",
+  "ort": "74613 Öhringen",
+  "entfernung_km": 56,
+  "veroeffentlicht": "2026-11-28",
+  "eintritt": "2026-11-28",
+  "beruf": "Wirtschaftsingenieur/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2387497-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Wirtschaftsingenieur"
+  ],
+  "erstmals_gesehen": "2026-11-29"
  },
  {
   "id": "13644-314197-S",

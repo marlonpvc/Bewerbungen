@@ -14,7 +14,7 @@ Suchprofil ändern: `config.yaml` bearbeiten und committen.
 Tech: Python, requests, GitHub Actions, Bundesagentur-für-Arbeit-Jobsuche-API, Claude.
 
 <!-- JOBS:START -->
-_Stand 2026-11-28: 208 passende Stellen, 30 neu seit dem letzten Lauf._
+_Stand 2026-11-29: 210 passende Stellen, 2 neu seit dem letzten Lauf._
 
 ## Top-Treffer
 
