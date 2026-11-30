@@ -1367,26 +1367,6 @@
   "erstmals_gesehen": "2026-11-25"
  },
  {
-  "id": "11937-35700_60034-1-S",
-  "titel": "Trainee Filialleiter/Shop Manager (m/w/d), Teilzeit, Wiesloch",
-  "firma": "Tchibo GmbH Abteilung HRO/HRO-P",
-  "ort": "69168 Wiesloch",
-  "entfernung_km": 40,
-  "veroeffentlicht": "2026-11-15",
-  "eintritt": "2026-11-25",
-  "beruf": "Einzelhandelskaufmann/-frau",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-35700_60034-1-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Trainee"
-  ],
-  "erstmals_gesehen": "2026-11-16"
- },
- {
   "id": "10001-1004034774-S",
   "titel": "Trainee Postproduction Videoschnitte & Grafik (m/w/d)",
   "firma": "Sidney R. Wolff Partner für Gemeinschaftsverpf",
@@ -1940,6 +1920,26 @@
   "erstmals_gesehen": "2026-11-28"
  },
  {
+  "id": "13644-313848-S",
+  "titel": "Technical Consultant (w/m/x) Cyber Defense mit Fokus Continuous Threat Exposure Management",
+  "firma": "NTT",
+  "ort": "70173 Stuttgart",
+  "entfernung_km": 30,
+  "veroeffentlicht": "2026-11-29",
+  "eintritt": "2026-11-29",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-313848-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-11-30"
+ },
+ {
   "id": "13644-291305-S",
   "titel": "Consultant Cyber Security (m/w/d)*",
   "firma": "Tagueri",
@@ -2086,7 +2086,7 @@
   "ort": "70376 Stuttgart",
   "entfernung_km": 30,
   "veroeffentlicht": "2026-11-19",
-  "eintritt": "2026-11-19",
+  "eintritt": "2026-12-01",
   "beruf": "Gruppen-, Teamleiter/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2422,6 +2422,26 @@
   "erstmals_gesehen": "2026-11-26"
  },
  {
+  "id": "12288-5014463534-S",
+  "titel": "Business Process Designer (m/w/d) (Cloned)",
+  "firma": "YER",
+  "ort": "70565 Stuttgart",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-11-30",
+  "eintritt": "2026-12-01",
+  "beruf": "Prozessmanager/in - Produktionstechnologie",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5014463534-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Prozessmanager"
+  ],
+  "erstmals_gesehen": "2026-11-30"
+ },
+ {
   "id": "12633-6b80b6ba_JB5300522-S",
   "titel": "Supply Chain Manager (m/w/d)",
   "firma": "DIS AG Industrie",
@@ -2468,7 +2488,7 @@
   "ort": "76275 Ettlingen",
   "entfernung_km": 33,
   "veroeffentlicht": "2026-11-19",
-  "eintritt": "2026-11-24",
+  "eintritt": "2026-11-29",
   "beruf": "KI-Manager/in",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -2490,7 +2510,7 @@
   "ort": "76275 Ettlingen",
   "entfernung_km": 33,
   "veroeffentlicht": "2026-11-19",
-  "eintritt": "2026-11-24",
+  "eintritt": "2026-11-29",
   "beruf": "Cyber-Security-Consultant",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -3485,7 +3505,7 @@
   "ort": "68309 Mannheim",
   "entfernung_km": 67,
   "veroeffentlicht": "2026-11-28",
-  "eintritt": "2026-11-28",
+  "eintritt": "2026-11-29",
   "beruf": "Fachinformatiker/in - Systemintegration",
   "gehalt": "42.000.0–48.000.0 €",
   "befristung": "UNBEFRISTET",
@@ -3520,6 +3540,27 @@
    "Consultant Digitalisierung"
   ],
   "erstmals_gesehen": "2026-11-24"
+ },
+ {
+  "id": "12288-5014493899-S",
+  "titel": "ERP Inhouse Consultant (m/w/d)",
+  "firma": "DIS AG Germany",
+  "ort": "64646 Heppenheim (Bergstraße)",
+  "entfernung_km": 78,
+  "veroeffentlicht": "2026-11-30",
+  "eintritt": "2026-12-01",
+  "beruf": "ERP-Berater/in - ERP-Consultant",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 3,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5014493899-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "ERP Consultant",
+   "Inhouse Consultant"
+  ],
+  "erstmals_gesehen": "2026-11-30"
  },
  {
   "id": "10001-1004051219-S",
@@ -3583,26 +3624,6 @@
    "Prozessmanager"
   ],
   "erstmals_gesehen": "2026-11-23"
- },
- {
-  "id": "12811-2387497-S",
-  "titel": "Projektmanager Strategie & Transformation (m/w/d), Öhringen, Hohenloher",
-  "firma": "Hohenloher Schuleinrichtungen GmbH & Co. KG",
-  "ort": "74613 Öhringen",
-  "entfernung_km": 56,
-  "veroeffentlicht": "2026-11-28",
-  "eintritt": "2026-11-28",
-  "beruf": "Wirtschaftsingenieur/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2387497-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Wirtschaftsingenieur"
-  ],
-  "erstmals_gesehen": "2026-11-29"
  },
  {
   "id": "13644-314197-S",
@@ -3794,7 +3815,7 @@
   "ort": "74523 Schwäbisch Hall",
   "entfernung_km": 67,
   "veroeffentlicht": "2026-11-19",
-  "eintritt": "2026-11-20",
+  "eintritt": "2026-12-01",
   "beruf": "Business-Analyst/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -3806,27 +3827,6 @@
    "Business Analyst"
   ],
   "erstmals_gesehen": "2026-11-19"
- },
- {
-  "id": "13669-PM314L5D3E7YN1VE-S",
-  "titel": "IT Security Consultant (m/w/d)",
-  "firma": "puro Personaldienstleistung GmbH",
-  "ort": "74676 Niedernhall",
-  "entfernung_km": 68,
-  "veroeffentlicht": "2026-11-15",
-  "eintritt": "2026-11-15",
-  "beruf": "Fachinformatiker/in - Systemintegration",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13669-PM314L5D3E7YN1VE-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-16"
  },
  {
   "id": "13644-310425-S",
@@ -4251,6 +4251,26 @@
    "Testmanager"
   ],
   "erstmals_gesehen": "2026-11-27"
+ },
+ {
+  "id": "14040-A7RSJAODGXDI1STO-S",
+  "titel": "Schichtleiter (m/w/d) in der Logistik",
+  "firma": "spp direkt Darmstadt GmbH Niederlassung Worms",
+  "ort": "67550 Worms",
+  "entfernung_km": 90,
+  "veroeffentlicht": "2026-11-29",
+  "eintritt": "2026-11-29",
+  "beruf": "Disponent/in - Lager",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 1,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14040-A7RSJAODGXDI1STO-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Lean Management"
+  ],
+  "erstmals_gesehen": "2026-11-30"
  },
  {
   "id": "10000-1208726998-S",
