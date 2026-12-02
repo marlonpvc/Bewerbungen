@@ -194,67 +194,6 @@
   "erstmals_gesehen": "2026-11-25"
  },
  {
-  "id": "13644-154872-S",
-  "titel": "Junior Technical Consultant PDM/PLM (m/w/d)",
-  "firma": "Inneo",
-  "ort": "71277 Rutesheim",
-  "entfernung_km": 16,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-154872-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "10001-1004025506-S",
-  "titel": "Projektmanager \"Digitalisierung & IoT\" (m/w/d)",
-  "firma": "NIVUS GmbH",
-  "ort": "75031 Eppingen",
-  "entfernung_km": 18,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-18",
-  "beruf": "Projektleiter/in / Projektmanager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004025506-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Projektmanager Digitalisierung"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-307616-S",
-  "titel": "IT Consultant (m/w/d) Software Testing / Test Automation",
-  "firma": "puntus",
-  "ort": "71696 Möglingen, Kreis Ludwigsburg, Württ.",
-  "entfernung_km": 22,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Qualitätssicherungskoordinator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-307616-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "14820-0068854255-S",
   "titel": "(Junior-) Software-Projektmanager (m/w/d)",
   "firma": "HESS Cash Systems GmbH",
@@ -275,47 +214,6 @@
   "erstmals_gesehen": "2026-11-20"
  },
  {
-  "id": "12787-274664251126-S",
-  "titel": "Junior Supply Chain Experte (w/m/d)",
-  "firma": "dm-drogerie markt GmbH + Co.KG",
-  "ort": "76227 Karlsruhe, Baden",
-  "entfernung_km": 29,
-  "veroeffentlicht": "2026-11-25",
-  "eintritt": "2026-11-27",
-  "beruf": "Supply-Chain-Manager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-274664251126-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-11-26"
- },
- {
-  "id": "13644-6939-S",
-  "titel": "Junior IT Consultant (w/m/d)",
-  "firma": "dydocon",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-6939-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "12288-5011396863-S",
   "titel": "(Junior) Personalberater / Recruitment Consultant (m/w/d)",
   "firma": "Harvey Nash GmbH",
@@ -334,27 +232,6 @@
    "Junior Consultant"
   ],
   "erstmals_gesehen": "2026-11-26"
- },
- {
-  "id": "13644-314207-S",
-  "titel": "(Junior) Cloud Consultant Databricks (m/w/d)",
-  "firma": "Infomotion GmbH",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Systemadministrator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-314207-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "13884-168234-S",
@@ -461,70 +338,6 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-24"
- },
- {
-  "id": "13644-290809-S",
-  "titel": "Junior Consultant IT-Security (w|m|d)",
-  "firma": "BridgingIT",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-290809-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-204664-S",
-  "titel": "Junior IT-Consultant für IT-Security + Identity & Access Management (m/w/d)",
-  "firma": "Ruhloff & Dauner",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-204664-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-311760-S",
-  "titel": "Consultant Zolltransformation & Digitalisierung (w/m/d)",
-  "firma": "Capgemini",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-311760-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant",
-   "Business Analyst"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "18989-986961195-S",
@@ -653,34 +466,13 @@
   "erstmals_gesehen": "2026-11-19"
  },
  {
-  "id": "13644-298094-S",
-  "titel": "Citizen Developer & Consultant Dynamics 365 CRM & Power Platform (m/w/d)",
-  "firma": "Objektkultur Software",
-  "ort": "76133 Karlsruhe, Baden",
-  "entfernung_km": 34,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "Anwendungsprogrammierer/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-298094-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "Power Platform"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "19220-e8341f84a7739682-S",
   "titel": "(Junior) Projektmanager Industriebau (m/w/d)",
   "firma": "Lidl Dienstleistung GmbH & Co. KG",
   "ort": "74206 Bad Wimpfen",
   "entfernung_km": 38,
   "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-11-27",
+  "eintritt": "2026-12-02",
   "beruf": "Projektleiter/in / Projektmanager/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -737,27 +529,6 @@
   "erstmals_gesehen": "2026-11-23"
  },
  {
-  "id": "13644-310177-S",
-  "titel": "Junior Cybersecurity Consultant (m/w/d)",
-  "firma": "BRANDMAUER IT",
-  "ort": "76756 Bellheim",
-  "entfernung_km": 49,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-310177-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "14751-403A303-S",
   "titel": "Projektleiter (m/w/d) /Projektmanager Digitalisierung",
   "firma": "HeRa Consulting GmbH",
@@ -804,7 +575,7 @@
   "ort": "71691 Freiberg am Neckar",
   "entfernung_km": 27,
   "veroeffentlicht": "2026-11-25",
-  "eintritt": "2026-11-25",
+  "eintritt": "2026-12-01",
   "beruf": "Projektingenieur/in",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -816,26 +587,6 @@
    "Wirtschaftsingenieur"
   ],
   "erstmals_gesehen": "2026-11-26"
- },
- {
-  "id": "12288-5001700734-S",
-  "titel": "Entwickler (m/w/d) Robotic Process Automation",
-  "firma": "Serviscope AG",
-  "ort": "76227 Karlsruhe, Baden",
-  "entfernung_km": 28,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-26",
-  "beruf": "Prozessmanager/in - RPA",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5001700734-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessmanager"
-  ],
-  "erstmals_gesehen": "2026-11-17"
  },
  {
   "id": "12787-274322181126-S",
@@ -943,87 +694,6 @@
   "erstmals_gesehen": "2026-11-28"
  },
  {
-  "id": "13644-311766-S",
-  "titel": "Agentic AI Consultant Public Sector (w/m/d)",
-  "firma": "Capgemini",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-311766-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-309984-S",
-  "titel": "AI Tech Consultant (all genders)",
-  "firma": "BCG Platinion",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-309984-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-310601-S",
-  "titel": "AI Software Engineer and Consultant (w/d/m)",
-  "firma": "codecentric",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "Anwendungsprogrammierer/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-310601-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-307153-S",
-  "titel": "Consultant (m/w/d) Microsoft Dynamics 365 FSCM (Schwerpunkt Supply Chain Management)",
-  "firma": "MODUS Consult",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Systemadministrator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-307153-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "13644-314942-S",
   "titel": "DACH Consultant Digitized Processes - SCM & Logistics Operations - Ettlingen",
   "firma": "PROMATIS software",
@@ -1042,6 +712,26 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-22"
+ },
+ {
+  "id": "15548-1659515-1-S",
+  "titel": "EY-Parthenon Berater AI Transformation - Strategy and Transactions (w/m/d)",
+  "firma": "EY Strategy & Transactions GmbH",
+  "ort": "70629 Stuttgart",
+  "entfernung_km": 38,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2026-12-02",
+  "beruf": "Unternehmensberater/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 4,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1659515-1-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "KI Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "12265-326077_JB5303882-S",
@@ -1166,26 +856,6 @@
   "erstmals_gesehen": "2026-11-28"
  },
  {
-  "id": "13644-311175-S",
-  "titel": "Consultant (w/m/d) Digital Workplace & Intranet",
-  "firma": "Campana & Schott",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "Anwendungsprogrammierer/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-311175-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "13645-286815-S",
   "titel": "Prozessmanager Bau & Lean Construction (m/w/d)",
   "firma": "MPS Bauplanung",
@@ -1227,24 +897,24 @@
   "erstmals_gesehen": "2026-11-27"
  },
  {
-  "id": "10001-1004029262-S",
-  "titel": "Digitalisierungsmanager/in (W/M/D)",
-  "firma": "Stadt Remseck am Neckar",
-  "ort": "71686 Remseck am Neckar",
+  "id": "11956-3100481796166000-S",
+  "titel": "SoftwareOne Deutschland GmbH: DevOps Engineer (gn) Microsoft Power Platform/Copilot Studio (Professi",
+  "firma": "SoftwareOne Deutschland GmbH",
+  "ort": "70565 Stuttgart",
   "entfernung_km": 32,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-17",
-  "beruf": "Beamter/Beamtin - Allgemeine Innere Verwaltung (gehobener nichttechnischer Dienst)",
-  "gehalt": "44.844–73.930.55 €",
-  "befristung": "UNBEFRISTET",
+  "veroeffentlicht": "2026-12-02",
+  "eintritt": "2026-12-02",
+  "beruf": "DevOps Engineer",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
   "score": 3,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004029262-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3100481796166000-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Digitalisierungsmanager"
+   "Power Platform"
   ],
-  "erstmals_gesehen": "2026-11-18"
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "10001-1004039398-S",
@@ -1265,26 +935,6 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-20"
- },
- {
-  "id": "13644-290826-S",
-  "titel": "Software Developer Dynamics 365 CRM & Power Platform (m/w/d)",
-  "firma": "Objektkultur Software",
-  "ort": "76133 Karlsruhe, Baden",
-  "entfernung_km": 34,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "Anwendungsprogrammierer/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-290826-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Power Platform"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "16506-0068871420-S",
@@ -1325,6 +975,28 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-11-25"
+ },
+ {
+  "id": "19220-e21d4a113595bbb0-S",
+  "titel": "(Junior) Projektleiter - Systeme Corporate Services (m/w/d)",
+  "firma": "Lidl Dienstleistung GmbH & Co. KG",
+  "ort": "74206 Bad Wimpfen",
+  "entfernung_km": 38,
+  "veroeffentlicht": "2026-12-02",
+  "eintritt": "2026-12-02",
+  "beruf": "Projektleiter/in / Projektmanager/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 3,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-e21d4a113595bbb0-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Projektmanager Digitalisierung",
+   "Junior Projektmanager",
+   "PMO"
+  ],
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "10001-1004034774-S",
@@ -1369,26 +1041,6 @@
   "erstmals_gesehen": "2026-12-01"
  },
  {
-  "id": "13644-299795-S",
-  "titel": "Technical Consultant (m/w/d)",
-  "firma": "WidasConcepts",
-  "ort": "71299 Wimsheim",
-  "entfernung_km": 11,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-299795-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "10001-1004084397-S",
   "titel": "Projektmanager Vertrieb und Projektmanagement m/w/d",
   "firma": "TeamPower Personaldienstleistungs GmbH",
@@ -1407,26 +1059,6 @@
    "Wirtschaftsingenieur"
   ],
   "erstmals_gesehen": "2026-12-01"
- },
- {
-  "id": "13644-312571-S",
-  "titel": "IT-Systems Engineer / Consultant (m/w/d)",
-  "firma": "Inneo",
-  "ort": "71277 Rutesheim",
-  "entfernung_km": 16,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Systemadministrator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-312571-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "13644-315372-S",
@@ -1680,66 +1312,6 @@
   "erstmals_gesehen": "2026-11-19"
  },
  {
-  "id": "13644-202847-S",
-  "titel": "Software / IT-Consultant (m/w/d)",
-  "firma": "Hanselmann & Cie. Solutions GmbH",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-202847-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "12288-5009623160-S",
-  "titel": "IT-Business Consultant (m/w/d)",
-  "firma": "LBBW",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-23",
-  "eintritt": "2026-11-24",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5009623160-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-24"
- },
- {
-  "id": "13644-302878-S",
-  "titel": "IT Validation Consultant (w/m/d)",
-  "firma": "Capgemini",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-302878-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "13644-121033-S",
   "titel": "IT-Consultant Informationssicherheit (all genders)",
   "firma": "adesso",
@@ -1758,107 +1330,6 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-12-01"
- },
- {
-  "id": "13644-228234-S",
-  "titel": "IT-Consultant / IT-Architekt – Netzwerk (m/w/d)",
-  "firma": "SVA System Vertrieb Alexander",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Systemadministrator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-228234-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-312253-S",
-  "titel": "IT-Consultant Business Analyse (m/w/d)",
-  "firma": "PTA",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-312253-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "Business Analyst"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-311174-S",
-  "titel": "Consultant (w/m/d) IT Projekt- und Programmmanagement",
-  "firma": "Campana & Schott",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Projektkoordinator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-311174-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-310607-S",
-  "titel": "IT-Consultant (m/w/d) – Microsoft 365 & Modern Work",
-  "firma": "indasys IT Systemhaus Gruppe",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Systemadministrator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-310607-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-229010-S",
-  "titel": "Consultant IT-Audit / IT-Prüfung (m/w/d)",
-  "firma": "RSM Ebner Stolz",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-229010-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "10001-1004057434-S",
@@ -1901,104 +1372,45 @@
   "erstmals_gesehen": "2026-11-28"
  },
  {
-  "id": "13644-291305-S",
-  "titel": "Consultant Cyber Security (m/w/d)*",
-  "firma": "Tagueri",
-  "ort": "70173 Stuttgart",
+  "id": "10001-1004092838-S",
+  "titel": "Koordinator Dienstleistermanagement & AI Governance (m/w/d)",
+  "firma": "Innovation Group GmbH",
+  "ort": "70178 Stuttgart",
   "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2027-01-01",
+  "beruf": "IT-Einkäufer/in",
   "gehalt": null,
-  "befristung": "KEINE_ANGABE",
+  "befristung": "UNBEFRISTET",
   "score": 2,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-291305-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092838-S",
   "link_extern": null,
   "suchbegriffe": [
-   "IT Consultant"
+   "IT Consultant",
+   "KI Consultant"
   ],
-  "erstmals_gesehen": "2026-11-18"
+  "erstmals_gesehen": "2026-12-02"
  },
  {
-  "id": "13644-302869-S",
-  "titel": "Microsoft Dynamics 365 Consultant (w/m/d)",
-  "firma": "Capgemini",
-  "ort": "70173 Stuttgart",
+  "id": "10001-1004046253-S",
+  "titel": "Koordinator Dienstleistermanagement & AI Governance (m/w/d) 4 Tage Home-Office-Option",
+  "firma": "Innovation Group GmbH",
+  "ort": "70178 Stuttgart",
   "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Systemadministrator/in",
+  "veroeffentlicht": "2026-11-20",
+  "eintritt": "2027-01-01",
+  "beruf": "IT-Einkäufer/in",
   "gehalt": null,
-  "befristung": "KEINE_ANGABE",
+  "befristung": "UNBEFRISTET",
   "score": 2,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-302869-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004046253-S",
   "link_extern": null,
   "suchbegriffe": [
    "IT Consultant"
   ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-243614-S",
-  "titel": "Consultant Energy Utilities (all genders)",
-  "firma": "BCG Platinion",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-243614-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-243613-S",
-  "titel": "Consultant Commodity Trading (all genders)",
-  "firma": "BCG Platinion",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-243613-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-240532-S",
-  "titel": "Consultant Cybersecurity (all genders)",
-  "firma": "BCG Platinion",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-240532-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "13644-313848-S",
@@ -2019,46 +1431,6 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-30"
- },
- {
-  "id": "13644-314691-S",
-  "titel": "Consultant DevSecOps/Application Security (w/m/x)",
-  "firma": "NTT",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-314691-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-295591-S",
-  "titel": "(Associate) Consultant Cyber & Product Security (all genders)",
-  "firma": "Wavestone",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-295591-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "12288-5004172139-S",
@@ -2268,7 +1640,7 @@
   "ort": "Stuttgart",
   "entfernung_km": 30,
   "veroeffentlicht": "2026-11-18",
-  "eintritt": "2026-11-18",
+  "eintritt": "2026-12-01",
   "beruf": "Leiter/in - Supply-Chain-Management",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2301,26 +1673,6 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-11-23"
- },
- {
-  "id": "10000-1208699747-S",
-  "titel": "Network Presales Consultant (m/w/d)",
-  "firma": "enthus GmbH",
-  "ort": "71034 Böblingen",
-  "entfernung_km": 31,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-17",
-  "beruf": "Netzwerkadministrator/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208699747-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "12908-065239629-S",
@@ -2383,6 +1735,27 @@
   "erstmals_gesehen": "2026-11-26"
  },
  {
+  "id": "15297-5d5zk2ag-S",
+  "titel": "Consultant External Workforce Compliance (m/w/d) - 011226-1-KAR",
+  "firma": "BFI Informationssysteme GmbH",
+  "ort": "76131 Karlsruhe, Baden",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2027-01-04",
+  "beruf": "Personaldienstleistungskaufmann/-frau",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15297-5d5zk2ag-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Consultant Digitalisierung",
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
   "id": "12288-5011368495-S",
   "titel": "IT-Consultant (m/w/d)",
   "firma": "S-Management Services GmbH",
@@ -2401,6 +1774,86 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-26"
+ },
+ {
+  "id": "11956-2916701796166001-S",
+  "titel": "SoftwareOne Deutschland GmbH: M365 Consultant (gn) Purview",
+  "firma": "SoftwareOne Deutschland GmbH",
+  "ort": "70565 Stuttgart",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-12-02",
+  "eintritt": "2026-12-02",
+  "beruf": "IT-Compliance-Consultant",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2916701796166001-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
+  "id": "11956-2835541796166001-S",
+  "titel": "SoftwareOne Deutschland GmbH: Associate M365 Consultant (gn) Compliance",
+  "firma": "SoftwareOne Deutschland GmbH",
+  "ort": "70565 Stuttgart",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-12-02",
+  "eintritt": "2026-12-02",
+  "beruf": "IT-Compliance-Consultant",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2835541796166001-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
+  "id": "11956-2914601796166001-S",
+  "titel": "SoftwareOne Deutschland GmbH: M365 Consultant (gn) Modern Workplace Compliance",
+  "firma": "SoftwareOne Deutschland GmbH",
+  "ort": "70565 Stuttgart",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-12-02",
+  "eintritt": "2026-12-02",
+  "beruf": "IT-Compliance-Consultant",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2914601796166001-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
+  "id": "11956-2914731796166001-S",
+  "titel": "SoftwareOne Deutschland GmbH: Microsoft Purview Consultant (gn) Information Protection & Compliance",
+  "firma": "SoftwareOne Deutschland GmbH",
+  "ort": "70565 Stuttgart",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-12-02",
+  "eintritt": "2026-12-02",
+  "beruf": "IT-Compliance-Consultant",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2914731796166001-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "12288-5014463534-S",
@@ -2423,26 +1876,6 @@
   "erstmals_gesehen": "2026-11-30"
  },
  {
-  "id": "20506-4406-S",
-  "titel": "Mitarbeiter:in Data & AI Enablement (m/w/d)",
-  "firma": "STRABAG AG",
-  "ort": "70567 Stuttgart",
-  "entfernung_km": 32,
-  "veroeffentlicht": "2026-11-30",
-  "eintritt": "2026-11-30",
-  "beruf": "Techniker/in - Künstliche Intelligenz/Bachelor Professional in Technik",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4406-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Power Platform"
-  ],
-  "erstmals_gesehen": "2026-12-01"
- },
- {
   "id": "12633-6b80b6ba_JB5300522-S",
   "titel": "Supply Chain Manager (m/w/d)",
   "firma": "DIS AG Industrie",
@@ -2461,90 +1894,6 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-11-19"
- },
- {
-  "id": "12288-5002901095-S",
-  "titel": "Supply Chain Manager (m/w/d)",
-  "firma": "DIS AG Germany",
-  "ort": "76131 Karlsruhe, Baden",
-  "entfernung_km": 32,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-27",
-  "beruf": "Supply-Chain-Manager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5002901095-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-11-27"
- },
- {
-  "id": "19913-3079521795042801-S",
-  "titel": "NTT DATA Deutschland SE: AI Go-to-Market Large Deal Seller (w/m/x)",
-  "firma": "NTT DATA Deutschland SE",
-  "ort": "76275 Ettlingen",
-  "entfernung_km": 33,
-  "veroeffentlicht": "2026-11-19",
-  "eintritt": "2026-11-29",
-  "beruf": "KI-Manager/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19913-3079521795042801-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "IT Consultant",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-20"
- },
- {
-  "id": "19913-3082371795042801-S",
-  "titel": "NTT DATA Deutschland SE: Technical Consultant (w/m/x) Cyber Defense mit Fokus Continuous Threat Expo",
-  "firma": "NTT DATA Deutschland SE",
-  "ort": "76275 Ettlingen",
-  "entfernung_km": 33,
-  "veroeffentlicht": "2026-11-19",
-  "eintritt": "2026-11-30",
-  "beruf": "Cyber-Security-Consultant",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19913-3082371795042801-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-20"
- },
- {
-  "id": "19913-2809811795129201-S",
-  "titel": "NTT DATA Deutschland SE: Consultant DevSecOps/Application Security (w/m/x)",
-  "firma": "NTT DATA Deutschland SE",
-  "ort": "76275 Ettlingen",
-  "entfernung_km": 33,
-  "veroeffentlicht": "2026-11-20",
-  "eintritt": "2026-11-30",
-  "beruf": "DevOps Engineer",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19913-2809811795129201-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-21"
  },
  {
   "id": "10001-1004064765-S",
@@ -2568,27 +1917,6 @@
   "erstmals_gesehen": "2026-11-25"
  },
  {
-  "id": "19913-3084091795129201-S",
-  "titel": "NTT DATA Deutschland SE: Strategic AI Alliance Manager (w/m/x)",
-  "firma": "NTT DATA Deutschland SE",
-  "ort": "76275 Ettlingen",
-  "entfernung_km": 33,
-  "veroeffentlicht": "2026-11-20",
-  "eintritt": "2026-11-30",
-  "beruf": "KI-Manager/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19913-3084091795129201-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-21"
- },
- {
   "id": "12265-490273_JB5305037-S",
   "titel": "Prozessmanager (m/w/d)",
   "firma": "FERCHAU GmbH Niederlassung Stuttgart Mobility",
@@ -2610,26 +1938,6 @@
   "erstmals_gesehen": "2026-11-25"
  },
  {
-  "id": "13644-312397-S",
-  "titel": "IT Consultant Procurement Operations (w/m/d)",
-  "firma": "dmTECH",
-  "ort": "76133 Karlsruhe, Baden",
-  "entfernung_km": 34,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-312397-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "13644-309169-S",
   "titel": "IT Business Consultant - Communication & Social Media (m/w/d)",
   "firma": "Schwarz Digits",
@@ -2648,26 +1956,6 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-25"
- },
- {
-  "id": "13644-133603-S",
-  "titel": "Software Developer & Consultant (m/w/d)",
-  "firma": "Objektkultur Software",
-  "ort": "76133 Karlsruhe, Baden",
-  "entfernung_km": 34,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "Anwendungsprogrammierer/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-133603-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "12633-da6682eb_JB5308651-S",
@@ -2711,26 +1999,6 @@
   "erstmals_gesehen": "2026-11-21"
  },
  {
-  "id": "10001-1004027664-S",
-  "titel": "IT-Projekt-Consultant Webanwendungen / Datenbanken m/w/d",
-  "firma": "ICONSA GmbH & Co. KG",
-  "ort": "76344 Eggenstein-Leopoldshafen",
-  "entfernung_km": 35,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2027-03-15",
-  "beruf": "Informatiker/in",
-  "gehalt": "65.000.0–68.000.0 €",
-  "befristung": "BEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004027664-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "10001-1004064171-S",
   "titel": "Prozessmanager (m/w/d)",
   "firma": "b.i.g. gruppe management GmbH",
@@ -2769,26 +2037,6 @@
    "Logistikplaner"
   ],
   "erstmals_gesehen": "2026-11-24"
- },
- {
-  "id": "13644-311402-S",
-  "titel": "IT Security Consultant / System Engineer (m/w/d)",
-  "firma": "ACP GRUPPE",
-  "ort": "70771 Leinfelden-Echterdingen",
-  "entfernung_km": 36,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Systemadministrator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-311402-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "10001-1004076257-S",
@@ -2853,6 +2101,26 @@
   "erstmals_gesehen": "2026-11-24"
  },
  {
+  "id": "15548-1659514-1-S",
+  "titel": "EY-Parthenon Berater Enterprise Decision Intelligence - Strategy and Transactions (w/m/d)",
+  "firma": "EY Strategy & Transactions GmbH",
+  "ort": "70629 Stuttgart",
+  "entfernung_km": 38,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2026-12-02",
+  "beruf": "Unternehmensberater/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1659514-1-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "KI Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
   "id": "19821-Y3SQ9G4ZGUJAENBY-S",
   "titel": "Kaufmännischer Projektmanager (m/w/d)",
   "firma": "Schmitt GmbH",
@@ -2871,26 +2139,6 @@
    "Wirtschaftsingenieur"
   ],
   "erstmals_gesehen": "2026-12-01"
- },
- {
-  "id": "15548-1654541-1-S",
-  "titel": "Consultant Transformation: Driven by skills, not by job titles (w/m/d)",
-  "firma": "EY Consulting GmbH",
-  "ort": "70629 Stuttgart",
-  "entfernung_km": 38,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-18",
-  "beruf": "Betriebswirt/in (Hochschule)",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1654541-1-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "12265-528943_JB5304613-S",
@@ -2933,46 +2181,6 @@
   "erstmals_gesehen": "2026-11-24"
  },
  {
-  "id": "13644-311409-S",
-  "titel": "Consultant IT-Risk & Compliance (m/w/d)",
-  "firma": "Schwarz Digits",
-  "ort": "74172 Neckarsulm",
-  "entfernung_km": 40,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-311409-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-299878-S",
-  "titel": "IT Consultant Qualitätssicherung und/oder CSR für Lidl/Kaufland (m/w/d)",
-  "firma": "Schwarz Digits",
-  "ort": "74172 Neckarsulm",
-  "entfernung_km": 40,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-299878-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "11858-SDE-124321-STA-S",
   "titel": "IT Consultant Microsoft Dynamics (m/w/d)",
   "firma": "Schwarz Digits",
@@ -2991,6 +2199,26 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-24"
+ },
+ {
+  "id": "14038-2026120123297-S",
+  "titel": "Netzwerk Consultant / Informatiker (m/w/d)",
+  "firma": "Wittker + Partners GmbH Krefeld",
+  "ort": "71384 Weinstadt",
+  "entfernung_km": 43,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2027-01-01",
+  "beruf": "Techniker/in - Informatik (Netzwerktechnologie)/Bachelor Professional in Technik",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14038-2026120123297-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "13644-307545-S",
@@ -3035,47 +2263,6 @@
   "erstmals_gesehen": "2026-12-01"
  },
  {
-  "id": "13644-311161-S",
-  "titel": "IT Business Application Manager (m/w/d) Supply Chain and Manufacturing Applications",
-  "firma": "Erbe Elektromedizin",
-  "ort": "72076 Tübingen",
-  "entfernung_km": 48,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Projektkoordinator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-311161-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Business Analyst",
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-267808-S",
-  "titel": "Cybersecurity Consultant (m/w/d)",
-  "firma": "BRANDMAUER IT",
-  "ort": "76756 Bellheim",
-  "entfernung_km": 49,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-267808-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "13433-7P0W3NLAZDRHS5QI-S",
   "titel": "Testmanager eDrive gem. ISO 26262 (m/w/d)",
   "firma": "Da Vinci Engineering GmbH",
@@ -3116,44 +2303,44 @@
   "erstmals_gesehen": "2026-12-01"
  },
  {
-  "id": "13644-297816-S",
-  "titel": "Softwaretester/Testmanager (m/w/d)",
-  "firma": "attempto",
-  "ort": "76133 Karlsruhe, Baden",
-  "entfernung_km": 34,
-  "veroeffentlicht": "2026-11-17",
+  "id": "17338-32322216cec1fc0f23-S",
+  "titel": "ERP & Application Specialist (m/w/d) (m/w/d)",
+  "firma": "Heidelberger Chlorella GmbH",
+  "ort": "69181 Leimen, Baden",
+  "entfernung_km": 45,
+  "veroeffentlicht": "2026-12-01",
   "eintritt": "2026-12-01",
-  "beruf": "IT-Qualitätssicherungskoordinator/in",
-  "gehalt": null,
+  "beruf": "ERP-Berater/in - ERP-Consultant",
+  "gehalt": "58.000.0–70.000.0 €",
   "befristung": "KEINE_ANGABE",
   "score": 1,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-297816-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17338-32322216cec1fc0f23-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Testmanager"
+   "ERP Consultant"
   ],
-  "erstmals_gesehen": "2026-11-18"
+  "erstmals_gesehen": "2026-12-02"
  },
  {
-  "id": "17338-0fd807d29ea1cd40eb-S",
-  "titel": "Testmanager Software Testing Webprojekte (m/w/d)",
-  "firma": "netcare GmbH",
-  "ort": "70771 Leinfelden-Echterdingen",
-  "entfernung_km": 34,
-  "veroeffentlicht": "2026-11-25",
-  "eintritt": "2026-11-25",
-  "beruf": "Softwareentwickler/in",
-  "gehalt": "60.000.0–60.000.0 €",
+  "id": "12117-YF-55203-YF-S",
+  "titel": "Junior Projektmanager - Facility Management & Technik (m/w/d)",
+  "firma": "NewCoffee GmbH & Co. oHG",
+  "ort": "68775 Ketsch, Rhein",
+  "entfernung_km": 52,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2026-12-01",
+  "beruf": "Projektleiter/in / Projektmanager/in",
+  "gehalt": null,
   "befristung": "KEINE_ANGABE",
-  "score": 1,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17338-0fd807d29ea1cd40eb-S",
+  "score": 5,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55203-YF-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Testmanager"
+   "Junior Projektmanager"
   ],
-  "erstmals_gesehen": "2026-11-23"
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "16818-100707313-S",
@@ -3175,27 +2362,6 @@
    "Trainee"
   ],
   "erstmals_gesehen": "2026-11-16"
- },
- {
-  "id": "13644-312406-S",
-  "titel": "Consultant (Microsoft Dynamics 365 CRM und Power Platform) (all genders welcome)",
-  "firma": "COSMO CONSULT",
-  "ort": "68161 Mannheim",
-  "entfernung_km": 66,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-312406-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "Power Platform"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "12288-5013516127-S",
@@ -3317,26 +2483,6 @@
    "Power Automate"
   ],
   "erstmals_gesehen": "2026-11-26"
- },
- {
-  "id": "13644-306800-S",
-  "titel": "Entwickler KI-Workflows & Prozessautomatisierung (m/w/d)",
-  "firma": "MRS Electronic",
-  "ort": "78628 Rottweil",
-  "entfernung_km": 87,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "Anwendungsprogrammierer/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 4,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-306800-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessautomatisierung"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "12288-5013513959-S",
@@ -3505,6 +2651,27 @@
   "erstmals_gesehen": "2026-11-29"
  },
  {
+  "id": "16682-20267jw63jrr-000-S",
+  "titel": "Applikationsmanager (Microsoft Power Platform)",
+  "firma": "L. Wackler Wwe. Nachf. GmbH",
+  "ort": "73037 Göppingen",
+  "entfernung_km": 67,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2026-12-01",
+  "beruf": "Fachinformatiker/in - Anwendungsentwicklung",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 3,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16682-20267jw63jrr-000-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Power Platform",
+   "Power Automate"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
   "id": "10000-1208836794-S",
   "titel": "ERP Consultant (m/w/d) – Microtech",
   "firma": "e-projecta GmbH Internet & IT-Solutions",
@@ -3569,24 +2736,24 @@
   "erstmals_gesehen": "2026-11-30"
  },
  {
-  "id": "20506-req74656-S",
-  "titel": "Trainee (m/w/d) im Bahnbau mit technischem Schwerpunkt",
-  "firma": "STRABAG Rail GmbH",
-  "ort": "97922 Lauda-Königshofen",
-  "entfernung_km": 92,
-  "veroeffentlicht": "2026-11-30",
-  "eintritt": "2026-11-30",
-  "beruf": "Bauleiter/in",
+  "id": "12634-BB-646836-7878-2450-S",
+  "titel": "Testmanager Software & Automatisierung (m/w/d)",
+  "firma": "Akkodis Germany Tech Experts GmbH",
+  "ort": "73447 Oberkochen",
+  "entfernung_km": 93,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2026-12-01",
+  "beruf": "Software-Architect",
   "gehalt": null,
-  "befristung": "UNBEFRISTET",
+  "befristung": "KEINE_ANGABE",
   "score": 3,
   "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-req74656-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646836-7878-2450-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Trainee"
+   "Testmanager"
   ],
-  "erstmals_gesehen": "2026-12-01"
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "10001-1004051219-S",
@@ -3652,48 +2819,6 @@
   "erstmals_gesehen": "2026-11-23"
  },
  {
-  "id": "13644-314197-S",
-  "titel": "IT Inhouse Consultant für SaaS-Applikationen (gn)",
-  "firma": "HORNBACH",
-  "ort": "76879 Bornheim, Pfalz",
-  "entfernung_km": 58,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-314197-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "Inhouse Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "10001-1004027394-S",
-  "titel": "IT Inhouse Consultant für SaaS-Applikationen (gn)",
-  "firma": "HORNBACH Baumarkt AG Zentralverwaltung",
-  "ort": "76879 Bornheim, Pfalz",
-  "entfernung_km": 58,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-18",
-  "beruf": "Informatiker/in",
-  "gehalt": "55.000.0–70.000.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004027394-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "Inhouse Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "12288-5009130474-S",
   "titel": "IT-Prozessmanager (m/w/d)",
   "firma": "DIS AG Germany",
@@ -3714,24 +2839,26 @@
   "erstmals_gesehen": "2026-11-23"
  },
  {
-  "id": "10001-1004024024-S",
-  "titel": "IT-Prozessmanager E-Invoicing (gn)",
-  "firma": "HORNBACH Baumarkt AG Zentralverwaltung",
-  "ort": "76879 Bornheim, Pfalz",
-  "entfernung_km": 58,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-18",
-  "beruf": "Kaufmann/-frau - Digitalisierungsmanagement",
-  "gehalt": "54.000.0–70.000.0 €",
-  "befristung": "UNBEFRISTET",
+  "id": "10001-1004096270-S",
+  "titel": "Data & Analytics Consultant (m/w/d)",
+  "firma": "GMT Gummi-Metall-Technik GmbH",
+  "ort": "77815 Bühl, Baden",
+  "entfernung_km": 59,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2026-12-01",
+  "beruf": "Wirtschaftsinformatiker/in (Hochschule)",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
   "score": 2,
   "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004024024-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004096270-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Prozessmanager"
+   "IT Consultant",
+   "KI Consultant",
+   "ERP Consultant"
   ],
-  "erstmals_gesehen": "2026-11-18"
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "12265-522712_JB5305359-S",
@@ -3776,66 +2903,6 @@
   "erstmals_gesehen": "2026-12-01"
  },
  {
-  "id": "18750-k62053.1315-S",
-  "titel": "Recruiting Consultant (m/w/d)",
-  "firma": "ROOT GmbH",
-  "ort": "68161 Mannheim",
-  "entfernung_km": 66,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-26",
-  "beruf": "Sales-Manager/in",
-  "gehalt": "35.000.0–40.000.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18750-k62053.1315-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-306121-S",
-  "titel": "CRM / Hubspot Consultant (m/w/d)",
-  "firma": "SMARTTEC",
-  "ort": "68161 Mannheim",
-  "entfernung_km": 66,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-306121-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-304541-S",
-  "titel": "Consultant mit dem Fokus auf Matrix42 (m/w/d)",
-  "firma": "netgo group",
-  "ort": "68161 Mannheim",
-  "entfernung_km": 66,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-304541-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "10001-1004077990-S",
   "titel": "Projektkoordinator (m/w/d) Einkauf / Supply Chain Management Flughafentechnik (1724)",
   "firma": "Brüggen Engineering GmbH",
@@ -3876,53 +2943,13 @@
   "erstmals_gesehen": "2026-11-19"
  },
  {
-  "id": "13644-310425-S",
-  "titel": "Technology Consultant (m/w/d)",
-  "firma": "SPIE RODIAS",
-  "ort": "69469 Weinheim, Bergstraße",
-  "entfernung_km": 68,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-310425-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
-  "id": "13644-242326-S",
-  "titel": "Consultant für Microsoft Teams Calling & Meeting (m/w/d)",
-  "firma": "New Media Service",
-  "ort": "69469 Weinheim, Bergstraße",
-  "entfernung_km": 68,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Systemadministrator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-242326-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "12951-6c2d1862-3e82-4cb1--S",
   "titel": "IT-Consultant – Patientenabrechnung & iMedA / iMedOne (m/w/d)",
   "firma": "Marienhaus Dienstleistungen GmbH",
   "ort": "67433 Neustadt an der Weinstraße",
   "entfernung_km": 69,
   "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-11-30",
+  "eintritt": "2026-12-01",
   "beruf": "Chief-Information-Security-Officer",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -3934,6 +2961,26 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-11-27"
+ },
+ {
+  "id": "12288-5006780017-S",
+  "titel": "Supply Chain Manager (m/w/d)",
+  "firma": "DIS AG Germany",
+  "ort": "77855 Achern, Baden",
+  "entfernung_km": 69,
+  "veroeffentlicht": "2026-11-20",
+  "eintritt": "2026-12-01",
+  "beruf": "Supply-Chain-Manager/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5006780017-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Supply Chain"
+  ],
+  "erstmals_gesehen": "2026-12-02"
  },
  {
   "id": "15707-1657242-1-S",
@@ -4017,6 +3064,26 @@
   "erstmals_gesehen": "2026-12-01"
  },
  {
+  "id": "10001-1004093673-S",
+  "titel": "Prozessingenieur (w/m/d) Diffusion",
+  "firma": "IXYS Semiconductor GmbH",
+  "ort": "68623 Lampertheim, Hessen",
+  "entfernung_km": 78,
+  "veroeffentlicht": "2026-12-01",
+  "eintritt": "2026-12-01",
+  "beruf": "Prozessmanager/in - Mikrotechnologie",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004093673-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Prozessmanager"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
   "id": "10001-1004031462-S",
   "titel": "Specialist Supply Chain Packaging (m/w/d)",
   "firma": "Röchling Automotive Germany SE & Co. KG",
@@ -4035,26 +3102,6 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-11-19"
- },
- {
-  "id": "13644-135389-S",
-  "titel": "Application Consultant MDM (m/w/d)",
-  "firma": "SDZeCOM",
-  "ort": "73430 Aalen, Württemberg",
-  "entfernung_km": 91,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-135389-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "12265-516355_JB5304067-S",
@@ -4077,26 +3124,6 @@
    "Lean Management"
   ],
   "erstmals_gesehen": "2026-11-24"
- },
- {
-  "id": "12265-508933_JB5300306-S",
-  "titel": "Koordinator Lieferantenqualität & Reklamationsmanagement - Supply Chain (m/w/d)",
-  "firma": "FERCHAU GmbH Niederlassung Heidenheim",
-  "ort": "73447 Oberkochen",
-  "entfernung_km": 93,
-  "veroeffentlicht": "2026-11-17",
-  "eintritt": "2026-11-17",
-  "beruf": "Supply-Chain-Manager/in",
-  "gehalt": "60.000.0–65.000.0 €",
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-508933_JB5300306-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-11-18"
  },
  {
   "id": "19627-44582678-1126-S",
@@ -4137,26 +3164,6 @@
    "Prozessmanager"
   ],
   "erstmals_gesehen": "2026-11-21"
- },
- {
-  "id": "17338-0fd807d29ea1cd40ea-S",
-  "titel": "Testmanager für Webprojekte (m/w/d)",
-  "firma": "netcare GmbH",
-  "ort": "72149 Neustetten, Württemberg",
-  "entfernung_km": 52,
-  "veroeffentlicht": "2026-11-25",
-  "eintritt": "2026-11-25",
-  "beruf": "Softwareentwickler/in",
-  "gehalt": "60.000.0–60.000.0 €",
-  "befristung": "KEINE_ANGABE",
-  "score": 1,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17338-0fd807d29ea1cd40ea-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Testmanager"
-  ],
-  "erstmals_gesehen": "2026-11-23"
  },
  {
   "id": "18896-8666518-S",
