@@ -34,6 +34,13 @@ suchbegriffe:
   - ERP Consultant
   - Inhouse Consultant
   - Innovationsmanager
+  - Nachhaltigkeitsmanager
+  - Sustainability Manager
+  - ESG
+  - Nachhaltigkeit Consultant
+  - Umweltmanagement
+  - Energiemanagement
+  - CSRD
 
 # Stellen mit diesen Wörtern im Titel werden verworfen
 ausschluss:
@@ -109,3 +116,9 @@ punkte:
   innovation: 1
   catena: 3
   automotive: 1
+  nachhaltigkeit: 2
+  sustainability: 2
+  esg: 2
+  umwelt: 1
+  energie: 1
+  csrd: 2
