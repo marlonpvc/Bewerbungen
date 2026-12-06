@@ -14,7 +14,7 @@ Suchprofil ändern: `config.yaml` bearbeiten und committen.
 Tech: Python, requests, GitHub Actions, Bundesagentur-für-Arbeit-Jobsuche-API, Claude.
 
 <!-- JOBS:START -->
-_Stand 2026-12-05: 188 passende Stellen, 30 neu seit dem letzten Lauf._
+_Stand 2026-12-06: 187 passende Stellen, 0 neu seit dem letzten Lauf._
 
 ## Top-Treffer
 
@@ -58,7 +58,6 @@ _Stand 2026-12-05: 188 passende Stellen, 30 neu seit dem letzten Lauf._
 | 4 | [Consultant Low Code Development Public Sector (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960415-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 4 | [Consultant - IT Beratung Energiewirtschaft (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960911-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 4 | [Projektmanager:in Qualitätsmanagement und PMO ETCS Korridor Rhine-Alpine](https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1660979-1-S) | Deutsche Bahn AG | 76137 Karlsruhe, Baden | 32 | 2026-12-04 |
-| 4 | [DACH Consultant Digitized Processes - SCM & Logistics Operations - Ettlingen](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-314942-S) | PROMATIS software | 76275 Ettlingen | 33 | 2026-11-21 |
 | 4 | [EY-Parthenon Berater AI Transformation - Strategy and Transactions (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1659515-1-S) | EY Strategy & Transactions GmbH | 70629 Stuttgart | 38 | 2026-12-01 |
 | 3 | [(Junior) Projektleiter Elektrotechnik (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-326077_JB5303882-S) | FERCHAU GmbH Niederlassung Heilbronn | 74321 Bietigheim-Bissingen | 20 | 2026-11-23 |
 | 3 | [Trainee im Bautenschutz (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14456-k11173.28964-S) | Tricosal Heinrich Schmid GmbH & Co. KG | 71106 Magstadt | 24 | 2026-11-25 |
@@ -75,6 +74,7 @@ _Stand 2026-12-05: 188 passende Stellen, 30 neu seit dem letzten Lauf._
 | 3 | [(Junior) Projektleiter - Systeme Corporate Services (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-e21d4a113595bbb0-S) | Lidl Dienstleistung GmbH & Co. KG | 74206 Bad Wimpfen | 38 | 2026-12-02 |
 | 3 | [(Junior) Projektleiter IT-Infrastruktur & Netzwerk (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-239b0f1f46fb36c8-S) | Lidl Dienstleistung GmbH & Co. KG | 74206 Bad Wimpfen | 38 | 2026-12-02 |
 | 3 | [Microsoft Power Platform Developer / Softwareentwickler (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12362-TR311046_7831CS-S) | Brunel GmbH NL Stuttgart | 70794 Filderstadt | 42 | 2026-12-03 |
+| 3 | [NTT DATA Business Solutions Global Managed Services GmbH: Junior Tax Manager - DACH Tax Center of Ex](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3099211795647600-S) | NTT DATA Business Solutions Global Managed Services GmbH | 69126 Heidelberg, Neckar | 49 | 2026-12-06 |
 | 2 | [Wirtschaftsingenieur (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-61274742e20eafb2-S) | STÖBER Antriebstechnik GmbH + Co. KG | 75177 Pforzheim | 11 | 2026-12-04 |
 | 2 | [Projektmanager Vertrieb und Projektmanagement m/w/d](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004084397-S) | TeamPower Personaldienstleistungs GmbH | 75175 Pforzheim | 11 | 2026-11-30 |
 | 2 | [Consultant IT-Security (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115250-S) | ANG GmbH | 75172 Pforzheim | 13 | 2026-12-04 |

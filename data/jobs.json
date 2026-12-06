@@ -761,26 +761,6 @@
   "erstmals_gesehen": "2026-12-05"
  },
  {
-  "id": "13644-314942-S",
-  "titel": "DACH Consultant Digitized Processes - SCM & Logistics Operations - Ettlingen",
-  "firma": "PROMATIS software",
-  "ort": "76275 Ettlingen",
-  "entfernung_km": 33,
-  "veroeffentlicht": "2026-11-21",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-314942-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-22"
- },
- {
   "id": "15548-1659515-1-S",
   "titel": "EY-Parthenon Berater AI Transformation - Strategy and Transactions (w/m/d)",
   "firma": "EY Strategy & Transactions GmbH",
@@ -1051,7 +1031,7 @@
   "ort": "74206 Bad Wimpfen",
   "entfernung_km": 38,
   "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-02",
+  "eintritt": "2026-12-05",
   "beruf": "Projektleiter/in / Projektmanager/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -1107,6 +1087,26 @@
    "Power Automate"
   ],
   "erstmals_gesehen": "2026-12-04"
+ },
+ {
+  "id": "11956-3099211795647600-S",
+  "titel": "NTT DATA Business Solutions Global Managed Services GmbH: Junior Tax Manager - DACH Tax Center of Ex",
+  "firma": "NTT DATA Business Solutions Global Managed Services GmbH",
+  "ort": "69126 Heidelberg, Neckar",
+  "entfernung_km": 49,
+  "veroeffentlicht": "2026-12-06",
+  "eintritt": "2026-12-06",
+  "beruf": "Fraud-Analyst/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 3,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3099211795647600-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Business Analyst"
+  ],
+  "erstmals_gesehen": "2026-12-01"
  },
  {
   "id": "14225-61274742e20eafb2-S",
@@ -3130,28 +3130,6 @@
    "Testmanager"
   ],
   "erstmals_gesehen": "2026-12-02"
- },
- {
-  "id": "10001-1004051219-S",
-  "titel": "Prozessverantwortlicher (m/w/d) in der Logistik",
-  "firma": "SimpleXX GmbH",
-  "ort": "73447 Oberkochen",
-  "entfernung_km": 94,
-  "veroeffentlicht": "2026-11-21",
-  "eintritt": "2026-11-21",
-  "beruf": "Prozessmanager/in - Produktionstechnologie",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 3,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004051219-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessmanager",
-   "Prozessautomatisierung",
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-11-22"
  },
  {
   "id": "15112-44572762-1127-S",
