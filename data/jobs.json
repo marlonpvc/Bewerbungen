@@ -263,7 +263,7 @@
   "ort": "70174 Stuttgart",
   "entfernung_km": 30,
   "veroeffentlicht": "2026-11-26",
-  "eintritt": "2026-11-27",
+  "eintritt": "2026-12-08",
   "beruf": "Personalberater/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -950,7 +950,7 @@
   "ort": "70565 Stuttgart",
   "entfernung_km": 32,
   "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-02",
+  "eintritt": "2026-12-07",
   "beruf": "DevOps Engineer",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -1252,26 +1252,6 @@
   "erstmals_gesehen": "2026-11-20"
  },
  {
-  "id": "14225-4fd8e9022e9ecd2e-S",
-  "titel": "Wirtschaftsinformatiker - IT-Consultant (m/w/d)",
-  "firma": "ITventive AG",
-  "ort": "71634 Ludwigsburg, Württemberg",
-  "entfernung_km": 24,
-  "veroeffentlicht": "2026-12-04",
-  "eintritt": "2026-12-04",
-  "beruf": "Wirtschaftsinformatiker/in - IT-Systeme",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-4fd8e9022e9ecd2e-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-05"
- },
- {
   "id": "10001-1004080860-S",
   "titel": "Mitarbeiter internes Projektmanagement (m/w/d)",
   "firma": "Haux-Life-Support GmbH",
@@ -1564,8 +1544,8 @@
   "firma": "Unternehmensgruppe Dr. Eckert GmbH",
   "ort": "70173 Stuttgart",
   "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-05",
-  "eintritt": "2026-12-05",
+  "veroeffentlicht": "2026-12-06",
+  "eintritt": "2026-12-06",
   "beruf": "Prozessmanager/in - RPA",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -1889,7 +1869,7 @@
   "ort": "70565 Stuttgart",
   "entfernung_km": 32,
   "veroeffentlicht": "2026-11-26",
-  "eintritt": "2026-11-26",
+  "eintritt": "2026-12-08",
   "beruf": "IT-Berater/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -1923,26 +1903,6 @@
   "erstmals_gesehen": "2026-12-05"
  },
  {
-  "id": "11956-2916701796166001-S",
-  "titel": "SoftwareOne Deutschland GmbH: M365 Consultant (gn) Purview",
-  "firma": "SoftwareOne Deutschland GmbH",
-  "ort": "70565 Stuttgart",
-  "entfernung_km": 32,
-  "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-02",
-  "beruf": "IT-Compliance-Consultant",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2916701796166001-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-02"
- },
- {
   "id": "11956-2835541796166001-S",
   "titel": "SoftwareOne Deutschland GmbH: Associate M365 Consultant (gn) Compliance",
   "firma": "SoftwareOne Deutschland GmbH",
@@ -1963,13 +1923,33 @@
   "erstmals_gesehen": "2026-12-02"
  },
  {
+  "id": "11956-2916701796166001-S",
+  "titel": "SoftwareOne Deutschland GmbH: M365 Consultant (gn) Purview",
+  "firma": "SoftwareOne Deutschland GmbH",
+  "ort": "70565 Stuttgart",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-12-02",
+  "eintritt": "2026-12-07",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2916701796166001-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
   "id": "11956-2914601796166001-S",
   "titel": "SoftwareOne Deutschland GmbH: M365 Consultant (gn) Modern Workplace Compliance",
   "firma": "SoftwareOne Deutschland GmbH",
   "ort": "70565 Stuttgart",
   "entfernung_km": 32,
   "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-02",
+  "eintritt": "2026-12-07",
   "beruf": "IT-Compliance-Consultant",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -1989,7 +1969,7 @@
   "ort": "70565 Stuttgart",
   "entfernung_km": 32,
   "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-02",
+  "eintritt": "2026-12-07",
   "beruf": "IT-Compliance-Consultant",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -2510,26 +2490,6 @@
   "erstmals_gesehen": "2026-11-27"
  },
  {
-  "id": "12117-YF-55177-YF-S",
-  "titel": "Gruppenleitung (w/m/d) Innovation Services Variantenkonfiguration Getriebe",
-  "firma": "SEW-EURODRIVE GmbH & Co. KG",
-  "ort": "76646 Bruchsal",
-  "entfernung_km": 26,
-  "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-02",
-  "beruf": "Innovationsmanager/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 1,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55177-YF-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Innovationsmanager"
-  ],
-  "erstmals_gesehen": "2026-12-03"
- },
- {
   "id": "12787-272616021226-S",
   "titel": "Geschäftsprozess- und Datenmanager/ GPM-Beratung (w/m/d)",
   "firma": "dm-drogerie markt GmbH + Co.KG",
@@ -2630,47 +2590,6 @@
    "Sustainability Manager"
   ],
   "erstmals_gesehen": "2026-12-05"
- },
- {
-  "id": "12117-YF-55203-YF-S",
-  "titel": "Junior Projektmanager - Facility Management & Technik (m/w/d)",
-  "firma": "NewCoffee GmbH & Co. oHG",
-  "ort": "68775 Ketsch, Rhein",
-  "entfernung_km": 52,
-  "veroeffentlicht": "2026-12-01",
-  "eintritt": "2026-12-01",
-  "beruf": "Projektleiter/in / Projektmanager/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55203-YF-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Projektmanager"
-  ],
-  "erstmals_gesehen": "2026-12-02"
- },
- {
-  "id": "16818-100707313-S",
-  "titel": "Salesforce Consultant Trainee (m/w/d)",
-  "firma": "cbs Corporate Business Solutions",
-  "ort": "69115 Heidelberg, Neckar",
-  "entfernung_km": 53,
-  "veroeffentlicht": "2026-11-24",
-  "eintritt": "2026-12-24",
-  "beruf": "IT-Compliance-Consultant",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 5,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100707313-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "Trainee"
-  ],
-  "erstmals_gesehen": "2026-11-16"
  },
  {
   "id": "12288-5013516127-S",
