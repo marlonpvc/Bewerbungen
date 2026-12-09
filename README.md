@@ -14,7 +14,7 @@ Suchprofil ändern: `config.yaml` bearbeiten und committen.
 Tech: Python, requests, GitHub Actions, Bundesagentur-für-Arbeit-Jobsuche-API, Claude.
 
 <!-- JOBS:START -->
-_Stand 2026-12-08: 162 passende Stellen, 8 neu seit dem letzten Lauf._
+_Stand 2026-12-09: 163 passende Stellen, 15 neu seit dem letzten Lauf._
 
 ## Top-Treffer
 
@@ -25,9 +25,9 @@ _Stand 2026-12-08: 162 passende Stellen, 8 neu seit dem letzten Lauf._
 | 7 | [Consultant Public Health - Schwerpunkt Healthcare Digitalisierung & KI (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960748-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 6 | [Junior Projekt- und Prozessmanager OCS-Logistik (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275081031226-S) | dm-drogerie markt GmbH + Co.KG | 76227 Karlsruhe, Baden | 29 | 2026-12-03 |
 | 6 | [(Junior) Consultant (m/w/d) Corporate Finance & M&A - Energie und Infrastruktur in Stuttgart](https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-54597-YF-S) | Becker Büttner Held Rechtsanwälte Steuerberater Unternehmensberater PartGmbB | 70565 Stuttgart | 32 | 2026-12-07 |
-| 6 | [Junior Projektmanager (m/w/d) Automotive](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-348796_JB5305069-S) | Ferchau GmbH Karlsruhe Mobility | 76135 Karlsruhe, Baden | 35 | 2026-11-24 |
 | 5 | [Softwareentwickler mit Schwerpunkt Digitalisierung & Automatisierung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004099132-S) | FP-Systeme GmbH | 75446 Wiernsheim | 6 | 2026-12-02 |
 | 5 | [Junior Consultant (m/w/d) e-Government / e-Akte](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115214-S) | ANG GmbH | 70173 Stuttgart | 30 | 2026-12-04 |
+| 5 | [Junior Consultant Transaction Services (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-989002489-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-08 |
 | 5 | [(Junior) Personalberater / Recruitment Consultant (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5011396863-S) | Harvey Nash GmbH | 70174 Stuttgart | 30 | 2026-11-26 |
 | 5 | [Junior Consultant Sales und Recruiting,Stuttgart,Düsseldorf](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2391648-S) | Ratbacher GmbH | 70173 Stuttgart | 30 | 2026-12-04 |
 | 5 | [Consultant Public Sector Transformation, Infrastrukturförderung und Digitalisierung (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961195-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
@@ -39,11 +39,13 @@ _Stand 2026-12-08: 162 passende Stellen, 8 neu seit dem letzten Lauf._
 | 5 | [Technischer Fachplaner / Projektmanager Events Junior (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-53252-YF-S) | United Network Development GmbH & Co. KG | 69124 Heidelberg, Neckar | 50 | 2026-12-07 |
 | 4 | [KI-Prozessberater (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115145-S) | ANG GmbH | 75172 Pforzheim | 13 | 2026-12-04 |
 | 4 | [Betriebswirt, Wirtschaftsingenieur - Prozessmanagement (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-b7266128c26fad85-S) | Müller - Die lila Logistik Service GmbH | 71691 Freiberg am Neckar | 27 | 2026-11-25 |
+| 4 | [AI-Consultant - Public & Infrastructure (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988986336-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-08 |
 | 4 | [Consultant IT & Prozesse (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961261-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 4 | [Consultant Projektmanagement Public Sector (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960105-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 4 | [Consultant Tax Tech- und Prozessberatung (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960611-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 4 | [Consultant Low Code Development Public Sector (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960415-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 4 | [Consultant - IT Beratung Energiewirtschaft (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960911-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
+| 4 | [Projektmanager:in Qualitätsmanagement und PMO ETCS Korridor Rhine-Alpine](https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1660979-1-S) | Deutsche Bahn AG | 76137 Karlsruhe, Baden | 32 | 2026-12-04 |
 | 4 | [Business Process Consultant (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315648-S) | Abas ERP | 76133 Karlsruhe, Baden | 34 | 2026-12-08 |
 | 4 | [EY-Parthenon Berater AI Transformation - Strategy and Transactions (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1659515-1-S) | EY Strategy & Transactions GmbH | 70629 Stuttgart | 38 | 2026-12-01 |
 | 4 | [Projektmanager Global Supply Chain Transformation – Fokus Procurement Excellence (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-bc64d2e2_JB5306100-S) | PFISTERER Holding SE | 73650 Winterbach bei Schorndorf, Württ. | 49 | 2026-12-07 |
@@ -52,11 +54,10 @@ _Stand 2026-12-08: 162 passende Stellen, 8 neu seit dem letzten Lauf._
 | 3 | [Consultant IKS Beratung & Optimierung (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960710-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 3 | [Consultant Digital Transformation - Financial Services (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961238-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 3 | [Digitalisierungsmanager/-in (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208897951-S) | Landeshauptstadt Stuttgart Haupt- und Personalamt | Stuttgart | 30 | 2026-12-03 |
-| 3 | [Digitalisierungsmanager/in (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-54374-YF-S) | Stadt Remseck am Neckar | 71686 Remseck am Neckar | 31 | 2026-12-07 |
 | 3 | [Trainee zur Kassenaufsicht (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004077205-S) | Mömax Deutschland GmbH & Co. KG | 76139 Karlsruhe, Baden | 31 | 2026-11-26 |
 | 3 | [SoftwareOne Deutschland GmbH: DevOps Engineer (gn) Microsoft Power Platform/Copilot Studio (Professi](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3100481796166000-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-02 |
+| 3 | [Prozessoptimierer / Kunststofftechniker (m/w/d) – Medizintechnik & Automotive (Übernahmeoption)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004125479-S) | SOCCO XPERTS GmbH | 75392 Deckenpfronn | 33 | 2026-12-08 |
 | 3 | [Junior Projektleiter (m/w/d) Galileo IoT](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004098017-S) | GEBHARDT Fördertechnik GmbH | 74889 Sinsheim, Elsenz | 33 | 2026-12-02 |
-| 3 | [Supply Chain Manager (m/w/d) Automotive](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-348838_JB5305072-S) | Ferchau GmbH Karlsruhe Mobility | 76135 Karlsruhe, Baden | 35 | 2026-11-24 |
 | 3 | [Projektmanager (m/w/d) Schwerpunkt Energiemanagement](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-254609_JB5308987-S) | Ferchau GmbH Karlsruhe Mobility | 76135 Karlsruhe, Baden | 35 | 2026-11-30 |
 | 3 | [(Junior) Projektleiter - Systeme Corporate Services (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-e21d4a113595bbb0-S) | Lidl Dienstleistung GmbH & Co. KG | 74206 Bad Wimpfen | 38 | 2026-12-02 |
 | 3 | [(Junior) Projektleiter IT-Infrastruktur & Netzwerk (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-239b0f1f46fb36c8-S) | Lidl Dienstleistung GmbH & Co. KG | 74206 Bad Wimpfen | 38 | 2026-12-02 |
@@ -68,18 +69,17 @@ _Stand 2026-12-08: 162 passende Stellen, 8 neu seit dem letzten Lauf._
 | 2 | [Consultant IT-Security (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115250-S) | ANG GmbH | 75172 Pforzheim | 13 | 2026-12-04 |
 | 2 | [Prozess-, Risiko- und Qualitätsmanager (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115109-S) | ANG GmbH | 75172 Pforzheim | 13 | 2026-12-04 |
 | 2 | [Technical Consultant PDM/PLM (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315372-S) | Inneo | 71277 Rutesheim | 16 | 2026-11-28 |
+| 2 | [Planungsingenieur Produktion und Logistik Automotive (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-484348_JB5317761-S) | Ferchau  GmbH | 70435 Stuttgart | 26 | 2026-12-08 |
 | 2 | [Mitarbeiter internes Projektmanagement (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004080860-S) | Haux-Life-Support GmbH | 76307 Karlsbad | 26 | 2026-11-27 |
 | 2 | [Prozessmanager Marktlogistik (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-274797271126-S) | dm-drogerie markt GmbH + Co.KG | 76227 Karlsruhe, Baden | 29 | 2026-11-27 |
+| 2 | [IT Business Analyst Data Products (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275306081226-S) | dmTECH GmbH | 76227 Karlsruhe, Baden | 29 | 2026-12-08 |
 | 2 | [Supply Chain Experte (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-274662251126-S) | dm-drogerie markt GmbH + Co.KG | 76227 Karlsruhe, Baden | 29 | 2026-11-25 |
 | 2 | [Projektmanagement-Generalist für Netzbauprojekte (m/w/d) / Stuttgart](https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-YYVWNC5LPP469NAT-S) | ACS Services GmbH | 70191 Stuttgart | 29 | 2026-12-03 |
 | 2 | [Consultant Public Health (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960791-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 2 | [Consultant Public Health - Schwerpunkt Krankenhaus Transformation (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960945-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
+| 2 | [Consultant Public Health - Schwerpunkt GKV Transformation (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988990551-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-08 |
 | 2 | [Consultant Strategie- und Organisationsberatung für Kirchen (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961064-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 2 | [Consultant Change Management Public Sector (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960208-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 2 | [Consultant IT-Compliance Financial Services (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960581-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
 | 2 | [IT-Consultant Informationssicherheit (all genders)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-121033-S) | adesso | 70173 Stuttgart | 30 | 2026-12-01 |
-| 2 | [Consultant Business Continuity & Resilience Management (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961207-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-11-27 |
-| 2 | [Koordinator Dienstleistermanagement & AI Governance (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092838-S) | Innovation Group GmbH | 70178 Stuttgart | 30 | 2026-12-01 |
-| 2 | [Technical Consultant (w/m/x) Cyber Defense mit Fokus Continuous Threat Exposure Management](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-313848-S) | NTT | 70173 Stuttgart | 30 | 2026-11-29 |
-| 2 | [Mitarbeiter Prozessmanagement (m/w/d) Stuttgart](https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-1qhiae4v15d-S) | Unternehmensgruppe Dr. Eckert GmbH | 70173 Stuttgart | 30 | 2026-12-06 |
 <!-- JOBS:END -->
