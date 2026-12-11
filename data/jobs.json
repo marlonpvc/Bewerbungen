@@ -84,28 +84,6 @@
   "erstmals_gesehen": "2026-12-03"
  },
  {
-  "id": "10001-1004115214-S",
-  "titel": "Junior Consultant (m/w/d) e-Government / e-Akte",
-  "firma": "ANG GmbH",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-04",
-  "eintritt": "2026-12-04",
-  "beruf": "E-Government-Consultant",
-  "gehalt": "36.000–50.400 €",
-  "befristung": "UNBEFRISTET",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115214-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "Consultant Digitalisierung",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-05"
- },
- {
   "id": "18989-989002489-S",
   "titel": "Junior Consultant Transaction Services (w/m/d)",
   "firma": "PricewaterhouseCoopers GmbH WPG",
@@ -165,28 +143,6 @@
    "Consultant Digitalisierung",
    "IT Consultant",
    "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960685-S",
-  "titel": "Consultant IT & Prozesse - Automotive (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-15",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960685-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant",
-   "ERP Consultant"
   ],
   "erstmals_gesehen": "2026-11-28"
  },
@@ -257,6 +213,26 @@
   "erstmals_gesehen": "2026-12-10"
  },
  {
+  "id": "19220-d5030a9c8346e74f-S",
+  "titel": "Junior Consultant Aktionsplanung Kaufland Card (m/w/d)",
+  "firma": "Kaufland Dienstleistung GmbH & Co. KG",
+  "ort": "74172 Neckarsulm",
+  "entfernung_km": 38,
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2026-12-10",
+  "beruf": "CRM-Consultant",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 5,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-d5030a9c8346e74f-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Junior Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-11"
+ },
+ {
   "id": "19220-e8341f84a7739682-S",
   "titel": "(Junior) Projektmanager Industriebau (m/w/d)",
   "firma": "Lidl Dienstleistung GmbH & Co. KG",
@@ -317,26 +293,6 @@
    "Junior Projektmanager"
   ],
   "erstmals_gesehen": "2026-11-16"
- },
- {
-  "id": "10001-1004115145-S",
-  "titel": "KI-Prozessberater (m/w/d)",
-  "firma": "ANG GmbH",
-  "ort": "75172 Pforzheim",
-  "entfernung_km": 13,
-  "veroeffentlicht": "2026-12-04",
-  "eintritt": "2026-12-04",
-  "beruf": "KI-Manager/in",
-  "gehalt": "38.000–50.000 €",
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115145-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessberater"
-  ],
-  "erstmals_gesehen": "2026-12-05"
  },
  {
   "id": "18989-988986336-S",
@@ -445,27 +401,6 @@
   "erstmals_gesehen": "2026-11-28"
  },
  {
-  "id": "18989-986960911-S",
-  "titel": "Consultant - IT Beratung Energiewirtschaft (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960911-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "ESG"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
   "id": "12456-1660979-1-S",
   "titel": "Projektmanager:in Qualitätsmanagement und PMO ETCS Korridor Rhine-Alpine",
   "firma": "Deutsche Bahn AG",
@@ -567,6 +502,26 @@
   "erstmals_gesehen": "2026-12-10"
  },
  {
+  "id": "19147-1794622248_1a41a532-S",
+  "titel": "Trainee Residenzleitung (m/w/d)",
+  "firma": "Alloheim Senioren-Residenz Hohenzollernplatz",
+  "ort": "71638 Ludwigsburg, Württemberg",
+  "entfernung_km": 26,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-10",
+  "beruf": "Fachkinderkrankenpfleger/in - Intensivpflege/Anästhesie",
+  "gehalt": "24.000.0–60.000.0 €",
+  "befristung": "KEINE_ANGABE",
+  "score": 3,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19147-1794622248_1a41a532-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Trainee"
+  ],
+  "erstmals_gesehen": "2026-12-11"
+ },
+ {
   "id": "16526-ffaac3f0babf617f-S",
   "titel": "Junior Technischer Objektleiter (m/w/d) / Stellvertretung",
   "firma": "ISS Integrated Facility Serv. GmbH",
@@ -649,26 +604,6 @@
   "erstmals_gesehen": "2026-12-04"
  },
  {
-  "id": "10001-1004077205-S",
-  "titel": "Trainee zur Kassenaufsicht (m/w/d)",
-  "firma": "Mömax Deutschland GmbH & Co. KG",
-  "ort": "76139 Karlsruhe, Baden",
-  "entfernung_km": 31,
-  "veroeffentlicht": "2026-11-26",
-  "eintritt": "2026-12-02",
-  "beruf": "Kassenaufsicht (Handel)",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004077205-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Trainee"
-  ],
-  "erstmals_gesehen": "2026-11-27"
- },
- {
   "id": "10000-1208974535-S",
   "titel": "Trainee (w/m/d) für den höheren Forstdienst",
   "firma": "Ministerium für Ländlichen Raum, Landwirtschaft und Heimat Land BW",
@@ -707,6 +642,28 @@
    "Power Platform"
   ],
   "erstmals_gesehen": "2026-12-02"
+ },
+ {
+  "id": "15086-44626940-1210-S",
+  "titel": "Sales Consultant Digital Factory & Robotics (w/m/d)",
+  "firma": "Bechtle AG",
+  "ort": "76275 Ettlingen",
+  "entfernung_km": 33,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-11",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 3,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15086-44626940-1210-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Consultant Digitalisierung",
+   "IT Consultant",
+   "ERP Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-11"
  },
  {
   "id": "10001-1004125479-S",
@@ -748,6 +705,26 @@
    "Junior Projektmanager"
   ],
   "erstmals_gesehen": "2026-12-03"
+ },
+ {
+  "id": "19147-1794622213_0e947937-S",
+  "titel": "Trainee Residenzleitung (m/w/d)",
+  "firma": "Alloheim Senioren-Residenz Haus der Generationen",
+  "ort": "74199 Untergruppenbach",
+  "entfernung_km": 35,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-10",
+  "beruf": "Fachkinderkrankenpfleger/in - Intensivpflege/Anästhesie",
+  "gehalt": "24.000.0–60.000.0 €",
+  "befristung": "KEINE_ANGABE",
+  "score": 3,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19147-1794622213_0e947937-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Trainee"
+  ],
+  "erstmals_gesehen": "2026-12-11"
  },
  {
   "id": "12265-254609_JB5308987-S",
@@ -797,7 +774,7 @@
   "ort": "74206 Bad Wimpfen",
   "entfernung_km": 38,
   "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-05",
+  "eintritt": "2026-12-10",
   "beruf": "Projektleiter/in / Projektmanager/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -855,24 +832,24 @@
   "erstmals_gesehen": "2026-12-04"
  },
  {
-  "id": "11956-3099211795647600-S",
-  "titel": "NTT DATA Business Solutions Global Managed Services GmbH: Junior Tax Manager - DACH Tax Center of Ex",
-  "firma": "NTT DATA Business Solutions Global Managed Services GmbH",
-  "ort": "69126 Heidelberg, Neckar",
+  "id": "19147-1795745105_3a451c81-S",
+  "titel": "Trainee Residenzleitung (m/w/d)",
+  "firma": "Alloheim Senioren-Residenz Obrigheim",
+  "ort": "74847 Obrigheim, Baden",
   "entfernung_km": 49,
-  "veroeffentlicht": "2026-12-06",
-  "eintritt": "2026-12-06",
-  "beruf": "Fraud-Analyst/in",
-  "gehalt": null,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-10",
+  "beruf": "Fachkinderkrankenpfleger/in - Intensivpflege/Anästhesie",
+  "gehalt": "24.000.0–60.000.0 €",
   "befristung": "KEINE_ANGABE",
   "score": 3,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3099211795647600-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19147-1795745105_3a451c81-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Business Analyst"
+   "Trainee"
   ],
-  "erstmals_gesehen": "2026-12-01"
+  "erstmals_gesehen": "2026-12-11"
  },
  {
   "id": "12117-YF-53319-YF-S",
@@ -915,65 +892,24 @@
   "erstmals_gesehen": "2026-12-05"
  },
  {
-  "id": "10001-1004084397-S",
+  "id": "10001-1004137441-S",
   "titel": "Projektmanager Vertrieb und Projektmanagement m/w/d",
   "firma": "TeamPower Personaldienstleistungs GmbH",
   "ort": "75175 Pforzheim",
   "entfernung_km": 11,
-  "veroeffentlicht": "2026-11-30",
-  "eintritt": "2026-11-30",
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2026-12-10",
   "beruf": "Projektingenieur/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
   "score": 2,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004084397-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004137441-S",
   "link_extern": null,
   "suchbegriffe": [
    "Wirtschaftsingenieur"
   ],
-  "erstmals_gesehen": "2026-12-01"
- },
- {
-  "id": "10001-1004115250-S",
-  "titel": "Consultant IT-Security (m/w/d)",
-  "firma": "ANG GmbH",
-  "ort": "75172 Pforzheim",
-  "entfernung_km": 13,
-  "veroeffentlicht": "2026-12-04",
-  "eintritt": "2026-12-04",
-  "beruf": "Fachinformatiker/in - Systemintegration",
-  "gehalt": "40.000–54.000 €",
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115250-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-05"
- },
- {
-  "id": "10001-1004115109-S",
-  "titel": "Prozess-, Risiko- und Qualitätsmanager (m/w/d)",
-  "firma": "ANG GmbH",
-  "ort": "75172 Pforzheim",
-  "entfernung_km": 13,
-  "veroeffentlicht": "2026-12-04",
-  "eintritt": "2026-12-04",
-  "beruf": "Leiter/in - Qualitätsmanagement",
-  "gehalt": "38.000–50.000 €",
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115109-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Lean Management"
-  ],
-  "erstmals_gesehen": "2026-12-05"
+  "erstmals_gesehen": "2026-12-11"
  },
  {
   "id": "13644-315372-S",
@@ -1036,13 +972,33 @@
   "erstmals_gesehen": "2026-12-01"
  },
  {
+  "id": "10001-1004143270-S",
+  "titel": "PMO Specialist (m/w/d) Strategische IT-Projekte",
+  "firma": "SThree Temp Experts GmbH",
+  "ort": "76227 Karlsruhe, Baden",
+  "entfernung_km": 28,
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2027-01-01",
+  "beruf": "Projektkoordinator/in (kaufmännisch)",
+  "gehalt": null,
+  "befristung": "BEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004143270-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "PMO"
+  ],
+  "erstmals_gesehen": "2026-12-11"
+ },
+ {
   "id": "12787-274797271126-S",
   "titel": "Prozessmanager Marktlogistik (w/m/d)",
   "firma": "dm-drogerie markt GmbH + Co.KG",
   "ort": "76227 Karlsruhe, Baden",
   "entfernung_km": 29,
   "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-11-27",
+  "eintritt": "2026-12-10",
   "beruf": "Supply-Chain-Manager/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -1404,26 +1360,6 @@
   "erstmals_gesehen": "2026-11-28"
  },
  {
-  "id": "12336-a26f1192j0458400-S",
-  "titel": "IT Product Owner / Business Analyst Insurance (all genders)",
-  "firma": "EXXETA AG",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-11-27",
-  "beruf": "Business-Analyst/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f1192j0458400-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Business Analyst"
-  ],
-  "erstmals_gesehen": "2026-11-27"
- },
- {
   "id": "12634-BB-647817-7878-6927-S",
   "titel": "Supply Chain Management Spezialist (m/w/d)",
   "firma": "Akkodis Germany Tech Experts GmbH",
@@ -1666,6 +1602,26 @@
   "erstmals_gesehen": "2026-12-04"
  },
  {
+  "id": "13644-309169-S",
+  "titel": "IT Business Consultant - Communication & Social Media (m/w/d)",
+  "firma": "Schwarz Digits",
+  "ort": "74072 Heilbronn, Neckar",
+  "entfernung_km": 34,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-11",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-309169-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-11-25"
+ },
+ {
   "id": "12633-da6682eb_JB5308651-S",
   "titel": "Business Analyst (m/w/d)",
   "firma": "DIS AG Industrie",
@@ -1766,6 +1722,26 @@
   "erstmals_gesehen": "2026-12-05"
  },
  {
+  "id": "15548-1662928-1-S",
+  "titel": "Consultant Umsatzsteuer & Tax Technology (w/m/d)",
+  "firma": "EY Tax GmbH Steuerberatungsgesellschaft",
+  "ort": "70629 Stuttgart",
+  "entfernung_km": 38,
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2026-12-11",
+  "beruf": "Wirtschaftsinformatiker/in (Hochschule)",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1662928-1-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "KI Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-11"
+ },
+ {
   "id": "15548-1659514-1-S",
   "titel": "EY-Parthenon Berater Enterprise Decision Intelligence - Strategy and Transactions (w/m/d)",
   "firma": "EY Strategy & Transactions GmbH",
@@ -1792,7 +1768,7 @@
   "ort": "73760 Ostfildern",
   "entfernung_km": 40,
   "veroeffentlicht": "2026-12-03",
-  "eintritt": "2026-12-04",
+  "eintritt": "2026-12-10",
   "beruf": "KI-Engineer",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -1805,6 +1781,26 @@
    "Künstliche Intelligenz Prozesse"
   ],
   "erstmals_gesehen": "2026-12-04"
+ },
+ {
+  "id": "13644-309166-S",
+  "titel": "Supply Chain Security Expert (m/w/d)",
+  "firma": "Schwarz Digits",
+  "ort": "74172 Neckarsulm",
+  "entfernung_km": 40,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-11",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-309166-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Supply Chain"
+  ],
+  "erstmals_gesehen": "2026-12-11"
  },
  {
   "id": "15707-1659722-1-S",
@@ -1847,26 +1843,6 @@
   "erstmals_gesehen": "2026-12-02"
  },
  {
-  "id": "13644-307545-S",
-  "titel": "Sales Consultant & Account Manager (m/w/d)",
-  "firma": "XFT",
-  "ort": "69190 Walldorf, Baden",
-  "entfernung_km": 43,
-  "veroeffentlicht": "2026-11-26",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Projektkoordinator/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-307545-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-18"
- },
- {
   "id": "10000-1208844428-S",
   "titel": "Inhouse Consultant Qlik Sense / BI-Entwickler (m/w/d)",
   "firma": "B2B Medical GmbH",
@@ -1889,24 +1865,24 @@
   "erstmals_gesehen": "2026-12-01"
  },
  {
-  "id": "13433-7P0W3NLAZDRHS5QI-S",
-  "titel": "Testmanager eDrive gem. ISO 26262 (m/w/d)",
-  "firma": "Da Vinci Engineering GmbH",
-  "ort": "71634 Ludwigsburg, Württemberg",
-  "entfernung_km": 24,
-  "veroeffentlicht": "2026-11-26",
-  "eintritt": "2026-11-26",
-  "beruf": "Ingenieur/in - Elektrotechnik",
+  "id": "14471-9F8MVXWTSQR5OC6F-S",
+  "titel": "Mitarbeiter Arbeitssicherheit und Umweltschutz (HSE) (m/w/d) HSE-Manager",
+  "firma": "Trio Personalmanagement GmbH",
+  "ort": "75179 Pforzheim",
+  "entfernung_km": 15,
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2026-12-10",
+  "beruf": "Fachkraft - Arbeitssicherheit",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
   "score": 1,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13433-7P0W3NLAZDRHS5QI-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-9F8MVXWTSQR5OC6F-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Testmanager"
+   "Umweltmanagement"
   ],
-  "erstmals_gesehen": "2026-11-27"
+  "erstmals_gesehen": "2026-12-11"
  },
  {
   "id": "12117-YF-55177-YF-S",
@@ -1947,26 +1923,6 @@
    "Prozessmanager"
   ],
   "erstmals_gesehen": "2026-12-03"
- },
- {
-  "id": "11956-3091301795647601-S",
-  "titel": "SoftwareOne Deutschland GmbH: Digital Advisor / Workshop Facilitator (gn)",
-  "firma": "SoftwareOne Deutschland GmbH",
-  "ort": "70565 Stuttgart",
-  "entfernung_km": 32,
-  "veroeffentlicht": "2026-11-26",
-  "eintritt": "2026-12-09",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 1,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3091301795647601-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-01"
  },
  {
   "id": "20506-2874-S",
@@ -2131,6 +2087,47 @@
   "erstmals_gesehen": "2026-12-04"
  },
  {
+  "id": "14225-7decaace66d509df-S",
+  "titel": "Wirtschaftsingenieur - Consultant (m/w/d)",
+  "firma": "EXA AG",
+  "ort": "69115 Heidelberg, Neckar",
+  "entfernung_km": 52,
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2026-12-10",
+  "beruf": "Wirtschaftsingenieur/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 4,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-7decaace66d509df-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Wirtschaftsingenieur"
+  ],
+  "erstmals_gesehen": "2026-12-11"
+ },
+ {
+  "id": "18989-986960893-S",
+  "titel": "Consultant - IT Beratung Energiewirtschaft (w/m/d)",
+  "firma": "PricewaterhouseCoopers GmbH WPG",
+  "ort": "68163 Mannheim",
+  "entfernung_km": 64,
+  "veroeffentlicht": "2026-11-27",
+  "eintritt": "2026-12-01",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 4,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960893-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant",
+   "ESG"
+  ],
+  "erstmals_gesehen": "2026-12-11"
+ },
+ {
   "id": "10001-1004126011-S",
   "titel": "Prozess- und Projektmanager (m/w/d) Firmenkunden",
   "firma": "Continentale Sachversicherung AG",
@@ -2256,24 +2253,24 @@
   "erstmals_gesehen": "2026-12-04"
  },
  {
-  "id": "14089-01514938-S",
-  "titel": "Trainee gehobener technischer Forstdienst (m/w/d)",
-  "firma": "Landkreis Esslingen",
-  "ort": "73230 Kirchheim unter Teck",
-  "entfernung_km": 55,
-  "veroeffentlicht": "2026-11-26",
-  "eintritt": "2027-07-01",
-  "beruf": "Wirtschafter/in - Forstwirtschaft",
-  "gehalt": "49.494.36–69.040.2 €",
-  "befristung": "KEINE_ANGABE",
+  "id": "15284-k44754.67346-S",
+  "titel": "F&B Management Trainee (m/w/d)",
+  "firma": "Findehotelpersonal GmbH",
+  "ort": "72250 Freudenstadt",
+  "entfernung_km": 62,
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2026-12-11",
+  "beruf": "Hotelfachmann/-frau",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
   "score": 3,
   "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01514938-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15284-k44754.67346-S",
   "link_extern": null,
   "suchbegriffe": [
    "Trainee"
   ],
-  "erstmals_gesehen": "2026-11-27"
+  "erstmals_gesehen": "2026-12-11"
  },
  {
   "id": "12438-13939295-S",
@@ -2505,6 +2502,27 @@
   "erstmals_gesehen": "2026-11-16"
  },
  {
+  "id": "10001-1004139976-S",
+  "titel": "AI Agent Architect (m/w/d)",
+  "firma": "PHOENIX Pharmahandel GmbH & Co. KG",
+  "ort": "68199 Mannheim",
+  "entfernung_km": 63,
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2026-12-10",
+  "beruf": "KI-Engineer",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004139976-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Power Automate",
+   "Künstliche Intelligenz Prozesse"
+  ],
+  "erstmals_gesehen": "2026-12-11"
+ },
+ {
   "id": "12265-485143_JB5309157-S",
   "titel": "Supply Chain Manager (m/w/d)",
   "firma": "FERCHAU GmbH Niederlassung Mannheim",
@@ -2552,7 +2570,7 @@
   "ort": "67433 Neustadt an der Weinstraße",
   "entfernung_km": 69,
   "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-09",
+  "eintritt": "2026-12-10",
   "beruf": "Chief-Information-Security-Officer",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2562,26 +2580,6 @@
   "link_extern": null,
   "suchbegriffe": [
    "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-27"
- },
- {
-  "id": "10001-1004071969-S",
-  "titel": "Prozessingenieur (m/w/d) Qualitätssicherung",
-  "firma": "Gemü Gebr. Müller Apparatebau GmbH & Co. KG",
-  "ort": "74653 Ingelfingen",
-  "entfernung_km": 70,
-  "veroeffentlicht": "2026-11-26",
-  "eintritt": "2026-12-08",
-  "beruf": "Qualitätsingenieur/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004071969-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Lean Management"
   ],
   "erstmals_gesehen": "2026-11-27"
  },
@@ -3033,24 +3031,44 @@
   "erstmals_gesehen": "2026-12-01"
  },
  {
-  "id": "12634-BB-647640-7878-6119-S",
-  "titel": "Testmanager (m/w/d)",
-  "firma": "Akkodis Germany Tech Experts GmbH",
-  "ort": "64625 Bensheim",
-  "entfernung_km": 85,
-  "veroeffentlicht": "2026-11-26",
-  "eintritt": "2027-01-11",
-  "beruf": "Systemtester/in - Elektrotechnik",
+  "id": "12951-5a0b686d-d5bd-48e0--S",
+  "titel": "Technischer Mitarbeiter (m/w/d) Energiemanagement",
+  "firma": "Stadt Geislingen an der Steige",
+  "ort": "73312 Geislingen an der Steige",
+  "entfernung_km": 82,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-11",
+  "beruf": "Vorarbeiter/in - Sanitär-, Heizungs- und Klimatechnik",
+  "gehalt": "47.500.0–64.700.0 €",
+  "befristung": "UNBEFRISTET",
+  "score": 1,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-5a0b686d-d5bd-48e0--S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Energiemanagement"
+  ],
+  "erstmals_gesehen": "2026-12-11"
+ },
+ {
+  "id": "10001-1004140876-S",
+  "titel": "Technischer Mitarbeiter (m/w/d) Energiemanagement",
+  "firma": "Stadtverwaltung Geislingen",
+  "ort": "73312 Geislingen an der Steige",
+  "entfernung_km": 82,
+  "veroeffentlicht": "2026-12-10",
+  "eintritt": "2026-12-10",
+  "beruf": "Techniker/in - Heizungs-, Lüftungs-, Klimatechnik/Bachelor Professional in Technik",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
   "score": 1,
   "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647640-7878-6119-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004140876-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Testmanager"
+   "Energiemanagement"
   ],
-  "erstmals_gesehen": "2026-11-27"
+  "erstmals_gesehen": "2026-12-11"
  },
  {
   "id": "14040-A7RSJAODGXDI1STO-S",
