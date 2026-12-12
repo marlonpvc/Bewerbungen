@@ -1,26 +1,24 @@
 [
  {
-  "id": "18989-986960748-S",
-  "titel": "Consultant Public Health - Schwerpunkt Healthcare Digitalisierung & KI (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "ERP-Berater/in - ERP-Consultant",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 7,
+  "id": "14089-01521292-S",
+  "titel": "Projektmanager bzw. Prozessmanagerin Prozessautomatisierung & KI (m,w,d)",
+  "firma": "Stadt Ludwigsburg",
+  "ort": "71638 Ludwigsburg, Württemberg",
+  "entfernung_km": 27,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-11",
+  "beruf": "Projektleiter/in / Projektmanager/in",
+  "gehalt": "52.988.4–82.802.16 €",
+  "befristung": "KEINE_ANGABE",
+  "score": 6,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960748-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01521292-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant",
-   "KI Consultant",
-   "ERP Consultant"
+   "Prozessmanager",
+   "Prozessautomatisierung"
   ],
-  "erstmals_gesehen": "2026-11-28"
+  "erstmals_gesehen": "2026-12-12"
  },
  {
   "id": "12787-275081031226-S",
@@ -125,28 +123,6 @@
   "erstmals_gesehen": "2026-12-04"
  },
  {
-  "id": "18989-986961195-S",
-  "titel": "Consultant Public Sector Transformation, Infrastrukturförderung und Digitalisierung (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Unternehmensberater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961195-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
   "id": "21008-2387100-S",
   "titel": "Consultant (w/m/d) Digitalisierungsprojekte Public Sector",
   "firma": "PD - Berater der öffentlichen Hand GmbH",
@@ -219,10 +195,10 @@
   "ort": "74172 Neckarsulm",
   "entfernung_km": 38,
   "veroeffentlicht": "2026-12-10",
-  "eintritt": "2026-12-10",
+  "eintritt": "2026-12-11",
   "beruf": "CRM-Consultant",
   "gehalt": null,
-  "befristung": "KEINE_ANGABE",
+  "befristung": "UNBEFRISTET",
   "score": 5,
   "erweitert": false,
   "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-d5030a9c8346e74f-S",
@@ -231,28 +207,6 @@
    "Junior Consultant"
   ],
   "erstmals_gesehen": "2026-12-11"
- },
- {
-  "id": "19220-e8341f84a7739682-S",
-  "titel": "(Junior) Projektmanager Industriebau (m/w/d)",
-  "firma": "Lidl Dienstleistung GmbH & Co. KG",
-  "ort": "74206 Bad Wimpfen",
-  "entfernung_km": 38,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-08",
-  "beruf": "Projektleiter/in / Projektmanager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-e8341f84a7739682-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "Junior Projektmanager",
-   "Inhouse Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
  },
  {
   "id": "14751-403A303-S",
@@ -295,6 +249,48 @@
   "erstmals_gesehen": "2026-11-16"
  },
  {
+  "id": "15986-REF293882G-c79044b-S",
+  "titel": "AI Business Consultant & AI Solution Architect (SL1, w/m/div.)",
+  "firma": "Robert Bosch GmbH",
+  "ort": "70499 Stuttgart",
+  "entfernung_km": 24,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-11",
+  "beruf": "Servicetechniker/in - IT",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 4,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF293882G-c79044b-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant",
+   "Power Platform",
+   "KI Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-12"
+ },
+ {
+  "id": "14225-94ce0decd5b9a5eb-S",
+  "titel": "Betriebswirt, Wirtschaftsingenieur - Prozessmanagement (m/w/d)",
+  "firma": "Müller - Die lila Logistik Service GmbH",
+  "ort": "71691 Freiberg am Neckar",
+  "entfernung_km": 27,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-11",
+  "beruf": "Projektingenieur/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 4,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-94ce0decd5b9a5eb-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Wirtschaftsingenieur"
+  ],
+  "erstmals_gesehen": "2026-12-12"
+ },
+ {
   "id": "18989-988986336-S",
   "titel": "AI-Consultant - Public & Infrastructure (w/m/d)",
   "firma": "PricewaterhouseCoopers GmbH WPG",
@@ -315,90 +311,6 @@
    "KI Consultant"
   ],
   "erstmals_gesehen": "2026-12-09"
- },
- {
-  "id": "18989-986961261-S",
-  "titel": "Consultant IT & Prozesse (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-15",
-  "beruf": "Berater/in - digitale Transformation",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961261-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant",
-   "ERP Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960105-S",
-  "titel": "Consultant Projektmanagement Public Sector (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-09",
-  "beruf": "Berater/in - digitale Transformation",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960105-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960611-S",
-  "titel": "Consultant Tax Tech- und Prozessberatung (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Steuerberater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960611-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960415-S",
-  "titel": "Consultant Low Code Development Public Sector (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Unternehmensberater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960415-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung"
-  ],
-  "erstmals_gesehen": "2026-11-28"
  },
  {
   "id": "12456-1660979-1-S",
@@ -540,48 +452,6 @@
    "Energiemanagement"
   ],
   "erstmals_gesehen": "2026-12-10"
- },
- {
-  "id": "18989-986960710-S",
-  "titel": "Consultant IKS Beratung & Optimierung (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-15",
-  "beruf": "Leiter/in - Risikomanagement",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960710-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986961238-S",
-  "titel": "Consultant Digital Transformation - Financial Services (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Berater/in - digitale Transformation",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961238-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
  },
  {
   "id": "10000-1208897951-S",
@@ -952,26 +822,6 @@
   "erstmals_gesehen": "2026-12-09"
  },
  {
-  "id": "10001-1004080860-S",
-  "titel": "Mitarbeiter internes Projektmanagement (m/w/d)",
-  "firma": "Haux-Life-Support GmbH",
-  "ort": "76307 Karlsbad",
-  "entfernung_km": 26,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-11-30",
-  "beruf": "Projektkoordinator/in (kaufmännisch)",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004080860-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Wirtschaftsingenieur"
-  ],
-  "erstmals_gesehen": "2026-12-01"
- },
- {
   "id": "10001-1004143270-S",
   "titel": "PMO Specialist (m/w/d) Strategische IT-Projekte",
   "firma": "SThree Temp Experts GmbH",
@@ -992,48 +842,6 @@
   "erstmals_gesehen": "2026-12-11"
  },
  {
-  "id": "12787-274797271126-S",
-  "titel": "Prozessmanager Marktlogistik (w/m/d)",
-  "firma": "dm-drogerie markt GmbH + Co.KG",
-  "ort": "76227 Karlsruhe, Baden",
-  "entfernung_km": 29,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Supply-Chain-Manager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-274797271126-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessmanager",
-   "Supply Chain",
-   "Lean Management"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "12787-275306081226-S",
-  "titel": "IT Business Analyst Data Products (w/m/d)",
-  "firma": "dmTECH GmbH",
-  "ort": "76227 Karlsruhe, Baden",
-  "entfernung_km": 29,
-  "veroeffentlicht": "2026-12-08",
-  "eintritt": "2026-12-08",
-  "beruf": "Business-Analyst/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275306081226-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Business Analyst"
-  ],
-  "erstmals_gesehen": "2026-12-09"
- },
- {
   "id": "14087-YYVWNC5LPP469NAT-S",
   "titel": "Projektmanagement-Generalist für Netzbauprojekte (m/w/d) | Stuttgart",
   "firma": "ACS Services GmbH",
@@ -1052,68 +860,6 @@
    "Energiemanagement"
   ],
   "erstmals_gesehen": "2026-12-05"
- },
- {
-  "id": "18989-986960791-S",
-  "titel": "Consultant Public Health (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Unternehmensberater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960791-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960945-S",
-  "titel": "Consultant Public Health - Schwerpunkt Krankenhaus Transformation (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "ERP-Berater/in - ERP-Consultant",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960945-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "ERP Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986961064-S",
-  "titel": "Consultant Strategie- und Organisationsberatung für Kirchen (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Unternehmensberater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961064-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung"
-  ],
-  "erstmals_gesehen": "2026-11-28"
  },
  {
   "id": "18989-988990551-S",
@@ -1137,48 +883,6 @@
   "erstmals_gesehen": "2026-12-09"
  },
  {
-  "id": "18989-986960581-S",
-  "titel": "Consultant IT-Compliance Financial Services (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Compliance-Manager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960581-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960208-S",
-  "titel": "Consultant Change Management Public Sector (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Change-Manager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960208-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
   "id": "13644-121033-S",
   "titel": "IT-Consultant Informationssicherheit (all genders)",
   "firma": "adesso",
@@ -1197,26 +901,6 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-12-01"
- },
- {
-  "id": "18989-986961207-S",
-  "titel": "Consultant Business Continuity & Resilience Management (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Business-Continuity-Manager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961207-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
  },
  {
   "id": "10001-1004136559-S",
@@ -1279,87 +963,6 @@
   "erstmals_gesehen": "2026-12-04"
  },
  {
-  "id": "18989-986960338-S",
-  "titel": "Consultant Deals Tax (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-15",
-  "beruf": "Steuerberater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960338-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960659-S",
-  "titel": "Consultant Valuation, Modeling & Analytics (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-15",
-  "beruf": "Unternehmensberater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960659-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "KI Consultant",
-   "ESG"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960503-S",
-  "titel": "Consultant M&A / Mergers & Acquisitions (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Mergers-and-Acquisitions-Specialist",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960503-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "18989-986960433-S",
-  "titel": "Consultant Performance Improvement (im P&R Team) (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "70174 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-15",
-  "beruf": "Unternehmensberater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960433-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
   "id": "12634-BB-647817-7878-6927-S",
   "titel": "Supply Chain Management Spezialist (m/w/d)",
   "firma": "Akkodis Germany Tech Experts GmbH",
@@ -1420,6 +1023,27 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-12-02"
+ },
+ {
+  "id": "13151-1663615-1-S",
+  "titel": "IT Workday Consultant HCM Core (d/m/w/x)",
+  "firma": "Mercedes-Benz Group AG",
+  "ort": "70565 Stuttgart",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2026-12-12",
+  "beruf": "Informatiker/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1663615-1-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant",
+   "KI Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-12"
  },
  {
   "id": "12362-TR292317_7913CS-S",
@@ -1560,6 +1184,29 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-12-05"
+ },
+ {
+  "id": "15086-44628428-1211-S",
+  "titel": "Solution Consultant PLM (w/m/d)",
+  "firma": "Bechtle AG",
+  "ort": "76275 Ettlingen",
+  "entfernung_km": 33,
+  "veroeffentlicht": "2026-12-12",
+  "eintritt": "2026-12-12",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15086-44628428-1211-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Consultant Digitalisierung",
+   "IT Consultant",
+   "Künstliche Intelligenz Prozesse",
+   "ERP Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-12"
  },
  {
   "id": "10001-1004127725-S",
@@ -1760,6 +1407,26 @@
    "KI Consultant"
   ],
   "erstmals_gesehen": "2026-12-02"
+ },
+ {
+  "id": "10000-1209010477-S",
+  "titel": "Technical Consultant - API & Integration (m/w/d)",
+  "firma": "Deutsche Automobil Treuhand GmbH",
+  "ort": "Ostfildern",
+  "entfernung_km": 39,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2027-01-01",
+  "beruf": "Wirtschaftsinformatiker/in (Hochschule)",
+  "gehalt": "55.000.0–65.000.0 €",
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209010477-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-12"
  },
  {
   "id": "10001-1004108789-S",
@@ -2107,27 +1774,6 @@
   "erstmals_gesehen": "2026-12-11"
  },
  {
-  "id": "18989-986960893-S",
-  "titel": "Consultant - IT Beratung Energiewirtschaft (w/m/d)",
-  "firma": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "68163 Mannheim",
-  "entfernung_km": 64,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960893-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "ESG"
-  ],
-  "erstmals_gesehen": "2026-12-11"
- },
- {
   "id": "10001-1004126011-S",
   "titel": "Prozess- und Projektmanager (m/w/d) Firmenkunden",
   "firma": "Continentale Sachversicherung AG",
@@ -2377,6 +2023,26 @@
   "erstmals_gesehen": "2026-12-10"
  },
  {
+  "id": "14456-k11173.29100-S",
+  "titel": "Trainee Versorgungstechnik (m/w/d)",
+  "firma": "Heinrich Schmid Gebäudetechnik GmbH & Co. KG",
+  "ort": "69509 Mörlenbach",
+  "entfernung_km": 74,
+  "veroeffentlicht": "2026-12-11",
+  "eintritt": "2027-01-15",
+  "beruf": "Anlagenmechaniker/in - Versorgungstechnik",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 3,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14456-k11173.29100-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Trainee"
+  ],
+  "erstmals_gesehen": "2026-12-12"
+ },
+ {
   "id": "10000-1208836794-S",
   "titel": "ERP Consultant (m/w/d) – Microtech",
   "firma": "e-projecta GmbH Internet & IT-Solutions",
@@ -2445,7 +2111,7 @@
   "ort": "64584 Biebesheim am Rhein",
   "entfernung_km": 97,
   "veroeffentlicht": "2026-11-28",
-  "eintritt": "2026-11-28",
+  "eintritt": "2026-12-12",
   "beruf": "Controller/in",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -2542,46 +2208,6 @@
    "Lean Management"
   ],
   "erstmals_gesehen": "2026-12-01"
- },
- {
-  "id": "10001-1004077990-S",
-  "titel": "Projektkoordinator (m/w/d) Einkauf / Supply Chain Management Flughafentechnik (1724)",
-  "firma": "Brüggen Engineering GmbH",
-  "ort": "Mannheim",
-  "entfernung_km": 66,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-11-27",
-  "beruf": "Projektkoordinator/in (kaufmännisch)",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004077990-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-11-28"
- },
- {
-  "id": "12951-6c2d1862-3e82-4cb1--S",
-  "titel": "IT-Consultant – Patientenabrechnung & iMedA / iMedOne (m/w/d)",
-  "firma": "Marienhaus Dienstleistungen GmbH",
-  "ort": "67433 Neustadt an der Weinstraße",
-  "entfernung_km": 69,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-12-10",
-  "beruf": "Chief-Information-Security-Officer",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-6c2d1862-3e82-4cb1--S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-27"
  },
  {
   "id": "12054-Z4KOCI9TQ4X3QFK3-S",
@@ -2722,27 +2348,6 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-12-05"
- },
- {
-  "id": "19627-44582678-1126-S",
-  "titel": "Development Project Manager (w/m/d)",
-  "firma": "Hensoldt Holding Germany GmbH",
-  "ort": "73447 Oberkochen",
-  "entfernung_km": 93,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-11-27",
-  "beruf": "Projektleiter/in / Projektmanager/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19627-44582678-1126-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Lean Management",
-   "ESG"
-  ],
-  "erstmals_gesehen": "2026-11-27"
  },
  {
   "id": "19466-5018627317-S",
@@ -3109,26 +2714,5 @@
    "Testmanager"
   ],
   "erstmals_gesehen": "2026-12-09"
- },
- {
-  "id": "11982-13937821-S",
-  "titel": "Logistikplaner m/w/d",
-  "firma": "tempoZeitarbeit GmbH",
-  "ort": "73447 Oberkochen",
-  "entfernung_km": 93,
-  "veroeffentlicht": "2026-11-27",
-  "eintritt": "2026-11-27",
-  "beruf": "Betriebswirt/in (Hochschule) - Logistik",
-  "gehalt": null,
-  "befristung": "BEFRISTET",
-  "score": 1,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11982-13937821-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Supply Chain",
-   "Logistikplaner"
-  ],
-  "erstmals_gesehen": "2026-11-28"
  }
 ]
