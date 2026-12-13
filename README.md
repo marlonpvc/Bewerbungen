@@ -14,7 +14,7 @@ Suchprofil ändern: `config.yaml` bearbeiten und committen.
 Tech: Python, requests, GitHub Actions, Bundesagentur-für-Arbeit-Jobsuche-API, Claude.
 
 <!-- JOBS:START -->
-_Stand 2026-12-12: 133 passende Stellen, 7 neu seit dem letzten Lauf._
+_Stand 2026-12-13: 132 passende Stellen, 3 neu seit dem letzten Lauf._
 
 ## Top-Treffer
 
@@ -28,7 +28,6 @@ _Stand 2026-12-12: 133 passende Stellen, 7 neu seit dem letzten Lauf._
 | 5 | [Softwareentwickler mit Schwerpunkt Digitalisierung & Automatisierung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004099132-S) | FP-Systeme GmbH | 75446 Wiernsheim | 6 | 2026-12-02 |
 | 5 | [Junior Consultant Transaction Services (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-989002489-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-08 |
 | 5 | [Junior Consultant Sales und Recruiting,Stuttgart,Düsseldorf](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2391648-S) | Ratbacher GmbH | 70173 Stuttgart | 30 | 2026-12-04 |
-| 5 | [Consultant (w/m/d) Digitalisierungsprojekte Public Sector](https://www.arbeitsagentur.de/jobsuche/jobdetail/21008-2387100-S) | PD - Berater der öffentlichen Hand GmbH | 70191 Stuttgart | 30 | 2026-11-28 |
 | 5 | [Bauingenieur:in als Junior Projektmanager:in Hochbau](https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1642901-2-S) | Deutsche Bahn AG | 70173 Stuttgart | 30 | 2026-12-02 |
 | 5 | [Junior Consultant Fullstack-Developer (m/w/d)*](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-ce477469_JB5305704-S) | Scalian Germany AG | 70565 Stuttgart | 32 | 2026-12-09 |
 | 5 | [Junior Consultant Aktionsplanung Kaufland Card (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-d5030a9c8346e74f-S) | Kaufland Dienstleistung GmbH & Co. KG | 74172 Neckarsulm | 38 | 2026-12-10 |
@@ -60,24 +59,25 @@ _Stand 2026-12-12: 133 passende Stellen, 7 neu seit dem letzten Lauf._
 | 2 | [Business Process Manager (m/w/d) Finance/Controlling, befristet](https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-53319-YF-S) | Witzenmann GmbH | 75175 Pforzheim | 11 | 2026-12-07 |
 | 2 | [Wirtschaftsingenieur (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-61274742e20eafb2-S) | STÖBER Antriebstechnik GmbH + Co. KG | 75177 Pforzheim | 11 | 2026-12-04 |
 | 2 | [Projektmanager Vertrieb und Projektmanagement m/w/d](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004137441-S) | TeamPower Personaldienstleistungs GmbH | 75175 Pforzheim | 11 | 2026-12-10 |
-| 2 | [Technical Consultant PDM/PLM (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315372-S) | Inneo | 71277 Rutesheim | 16 | 2026-11-28 |
 | 2 | [Planungsingenieur Produktion und Logistik Automotive (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-484348_JB5317761-S) | Ferchau  GmbH | 70435 Stuttgart | 26 | 2026-12-08 |
 | 2 | [PMO Specialist (m/w/d) Strategische IT-Projekte](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004143270-S) | SThree Temp Experts GmbH | 76227 Karlsruhe, Baden | 28 | 2026-12-10 |
 | 2 | [Projektmanagement-Generalist für Netzbauprojekte (m/w/d) / Stuttgart](https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-YYVWNC5LPP469NAT-S) | ACS Services GmbH | 70191 Stuttgart | 29 | 2026-12-03 |
 | 2 | [Consultant Public Health - Schwerpunkt GKV Transformation (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988990551-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-08 |
 | 2 | [IT-Consultant Informationssicherheit (all genders)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-121033-S) | adesso | 70173 Stuttgart | 30 | 2026-12-01 |
 | 2 | [Koordinator Dienstleistermanagement & AI Governance (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004136559-S) | Innovation Group GmbH | 70178 Stuttgart | 30 | 2026-12-09 |
+| 2 | [Technology Consultant (w/m/d) Data Engineering & BI](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315967-S) | Campana & Schott | 70173 Stuttgart | 30 | 2026-12-13 |
 | 2 | [Technical Consultant (w/m/x) Cyber Defense mit Fokus Continuous Threat Exposure Management](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-313848-S) | NTT | 70173 Stuttgart | 30 | 2026-11-29 |
 | 2 | [Mitarbeiter Prozessmanagement (m/w/d) Stuttgart](https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-1qhiae4v15d-S) | Unternehmensgruppe Dr. Eckert GmbH | 70173 Stuttgart | 30 | 2026-12-06 |
 | 2 | [Supply Chain Management Spezialist (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647817-7878-6927-S) | Akkodis Germany Tech Experts GmbH | 70173 Stuttgart | 30 | 2026-12-02 |
 | 2 | [Projektleiter/Projektmanager (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14769-k37145.1868-S) | Arinko Stuttgart GmbH | 70372 Stuttgart | 31 | 2026-12-03 |
 | 2 | [Consultant External Workforce Compliance (m/w/d) - 011226-1-KAR](https://www.arbeitsagentur.de/jobsuche/jobdetail/15297-5d5zk2ag-S) | BFI Informationssysteme GmbH | 76131 Karlsruhe, Baden | 32 | 2026-12-01 |
+| 2 | [Communardo GmbH: IT-Consultant für Atlassian Lösungen (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3106461797030000-S) | Communardo GmbH | 74078 Heilbronn, Neckar | 32 | 2026-12-13 |
 | 2 | [IT Workday Consultant HCM Core (d/m/w/x)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1663615-1-S) | Mercedes-Benz Group AG | 70565 Stuttgart | 32 | 2026-12-11 |
 | 2 | [Consultant Workforce Compliance (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12362-TR292317_7913CS-S) | Brunel GmbH NL Karlsuhe | Karlsruhe, Baden | 32 | 2026-12-04 |
-| 2 | [SoftwareOne Deutschland GmbH: M365 Consultant (gn) Purview](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2916701796166001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-02 |
-| 2 | [SoftwareOne Deutschland GmbH: Associate M365 Consultant (gn) Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2835541796166001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-02 |
 | 2 | [SoftwareOne Deutschland GmbH: M365 Consultant (gn) Modern Workplace Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2914601796166001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-02 |
+| 2 | [SoftwareOne Deutschland GmbH: Associate M365 Consultant (gn) Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2835541796166001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-02 |
 | 2 | [SoftwareOne Deutschland GmbH: Microsoft Purview Consultant (gn) Information Protection & Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2914731796166001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-02 |
+| 2 | [SoftwareOne Deutschland GmbH: M365 Consultant (gn) Purview](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2916701796166001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-02 |
 | 2 | [Mitarbeiter:in Data & AI Enablement (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4406-S) | STRABAG AG | 70567 Stuttgart | 32 | 2026-11-30 |
 | 2 | [Ingenieur Produkt- und Prozessindustrialisierung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-486649_JB5314412-S) | FERCHAU GmbH Niederlassung Stuttgart Mobility | 70565 Stuttgart | 32 | 2026-12-04 |
 | 2 | [Solution Consultant PLM (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/15086-44628428-1211-S) | Bechtle AG | 76275 Ettlingen | 33 | 2026-12-12 |
