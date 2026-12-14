@@ -68,7 +68,7 @@
   "ort": "75446 Wiernsheim",
   "entfernung_km": 6,
   "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-02",
+  "eintritt": "2026-12-14",
   "beruf": "Softwareentwickler/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -757,6 +757,46 @@
   "erstmals_gesehen": "2026-12-11"
  },
  {
+  "id": "12951-077bf22e-dbcb-4fee--S",
+  "titel": "Business Partner IT - Datenspezialist & Prozessautomatisierung (m/w/d)",
+  "firma": "Stadtwerke Bietigheim-Bissingen",
+  "ort": "74321 Bietigheim-Bissingen",
+  "entfernung_km": 22,
+  "veroeffentlicht": "2026-12-14",
+  "eintritt": "2026-12-14",
+  "beruf": "Wirtschaftsinformatiker/in (Hochschule)",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-077bf22e-dbcb-4fee--S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Prozessautomatisierung"
+  ],
+  "erstmals_gesehen": "2026-12-14"
+ },
+ {
+  "id": "11858-SDE-134326-STA-S",
+  "titel": "IT-Consultant (m/w/d)",
+  "firma": "ITventive AG",
+  "ort": "71634 Ludwigsburg, Württemberg",
+  "entfernung_km": 24,
+  "veroeffentlicht": "2026-12-14",
+  "eintritt": "2026-12-14",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-134326-STA-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-11-20"
+ },
+ {
   "id": "12265-484348_JB5317761-S",
   "titel": "Planungsingenieur Produktion und Logistik Automotive (m/w/d)",
   "firma": "Ferchau  GmbH",
@@ -896,26 +936,6 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-12-13"
- },
- {
-  "id": "13644-313848-S",
-  "titel": "Technical Consultant (w/m/x) Cyber Defense mit Fokus Continuous Threat Exposure Management",
-  "firma": "NTT",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-11-29",
-  "eintritt": "2026-12-01",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-313848-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-11-30"
  },
  {
   "id": "14927-1qhiae4v15d-S",
@@ -1061,6 +1081,26 @@
   "erstmals_gesehen": "2026-12-05"
  },
  {
+  "id": "11956-2835541796166001-S",
+  "titel": "SoftwareOne Deutschland GmbH: Associate M365 Consultant (gn) Compliance",
+  "firma": "SoftwareOne Deutschland GmbH",
+  "ort": "70565 Stuttgart",
+  "entfernung_km": 32,
+  "veroeffentlicht": "2026-12-02",
+  "eintritt": "2026-12-14",
+  "beruf": "IT-Compliance-Consultant",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2835541796166001-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-02"
+ },
+ {
   "id": "11956-2914601796166001-S",
   "titel": "SoftwareOne Deutschland GmbH: M365 Consultant (gn) Modern Workplace Compliance",
   "firma": "SoftwareOne Deutschland GmbH",
@@ -1074,26 +1114,6 @@
   "score": 2,
   "erweitert": false,
   "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2914601796166001-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-02"
- },
- {
-  "id": "11956-2835541796166001-S",
-  "titel": "SoftwareOne Deutschland GmbH: Associate M365 Consultant (gn) Compliance",
-  "firma": "SoftwareOne Deutschland GmbH",
-  "ort": "70565 Stuttgart",
-  "entfernung_km": 32,
-  "veroeffentlicht": "2026-12-02",
-  "eintritt": "2026-12-09",
-  "beruf": "IT-Compliance-Consultant",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2835541796166001-S",
   "link_extern": null,
   "suchbegriffe": [
    "IT Consultant"
@@ -2168,7 +2188,7 @@
   "ort": "67059 Ludwigshafen am Rhein",
   "entfernung_km": 67,
   "veroeffentlicht": "2026-12-13",
-  "eintritt": "2026-12-13",
+  "eintritt": "2026-12-14",
   "beruf": "Hochbauingenieur/in",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -2282,6 +2302,26 @@
   "erstmals_gesehen": "2026-12-09"
  },
  {
+  "id": "12265-508933_JB5322044-S",
+  "titel": "Koordinator Lieferantenqualität & Reklamationsmanagement - Supply Chain (m/w/d)",
+  "firma": "FERCHAU GmbH Niederlassung Heidenheim",
+  "ort": "73447 Oberkochen",
+  "entfernung_km": 93,
+  "veroeffentlicht": "2026-12-14",
+  "eintritt": "2026-12-14",
+  "beruf": "Supply-Chain-Manager/in",
+  "gehalt": "60.000.0–65.000.0 €",
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-508933_JB5322044-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Supply Chain"
+  ],
+  "erstmals_gesehen": "2026-12-14"
+ },
+ {
   "id": "13319-905146/1_7931CS-S",
   "titel": "Sourcing Project Manager (m/w/d)",
   "firma": "Hays Professional Solutions GmbH",
@@ -2342,24 +2382,25 @@
   "erstmals_gesehen": "2026-12-05"
  },
  {
-  "id": "14094-20261204234373-S",
+  "id": "11858-SDE-138170-STA-S",
   "titel": "Projekt- und Prozessmanager (m/w/d)",
   "firma": "Hohenzollerische Landesbank Kreissparkasse Sigmaringen",
   "ort": "72488 Sigmaringen",
   "entfernung_km": 98,
-  "veroeffentlicht": "2026-12-04",
-  "eintritt": "2027-01-01",
-  "beruf": "Projektleiter/in / Projektmanager/in",
+  "veroeffentlicht": "2026-12-14",
+  "eintritt": "2026-12-14",
+  "beruf": "Business-Analyst/in",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
   "score": 2,
   "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14094-20261204234373-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-138170-STA-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Prozessmanager"
+   "Prozessmanager",
+   "Business Analyst"
   ],
-  "erstmals_gesehen": "2026-12-05"
+  "erstmals_gesehen": "2026-12-14"
  },
  {
   "id": "12265-502408_JB5317802-S",
@@ -2646,26 +2687,6 @@
    "Energiemanagement"
   ],
   "erstmals_gesehen": "2026-12-11"
- },
- {
-  "id": "14040-A7RSJAODGXDI1STO-S",
-  "titel": "Schichtleiter (m/w/d) in der Logistik",
-  "firma": "spp direkt Darmstadt GmbH Niederlassung Worms",
-  "ort": "67550 Worms",
-  "entfernung_km": 90,
-  "veroeffentlicht": "2026-11-29",
-  "eintritt": "2026-11-29",
-  "beruf": "Disponent/in - Lager",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 1,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14040-A7RSJAODGXDI1STO-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Lean Management"
-  ],
-  "erstmals_gesehen": "2026-11-30"
  },
  {
   "id": "12265-517789_JB5317732-S",
