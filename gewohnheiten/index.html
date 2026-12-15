@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meine Gewohnheiten</title>
+<meta name="claude:search" content="Täglicher Gewohnheits-Tracker zum Abhaken: Morgen- und Abendroutine, Arbeit und Karriere, Körper und Gesundheit, Weiterbilden. Pro Tag tippt man jede Gewohnheit ab, Zähneputzen und Ähnliches morgens und abends. Oben ein Fortschrittsring und eine Wochenleiste, farbige Gruppen in Orange, Blau, Grün und Lila. Auch bekannt als Habit Tracker, Daily Checklist oder Routine-Liste.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0f1012);--ink:light-dark(#15161a,#f1f1f3);--mute:light-dark(#6b6e76,#9a9ca3);
+--line:light-dark(#e7e7ea,#26282d);--soft:light-dark(#f5f5f6,#1a1b1f);
+--o:light-dark(#e2763a,#f08a50);--b:light-dark(#2f66d6,#6b96f0);--g:light-dark(#2f9358,#55c07f);--p:light-dark(#7650d6,#a284f0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:640px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+h1{font:800 clamp(30px,8vw,44px)/1.05 Archivo,Inter,sans-serif;font-stretch:112%;margin:0 0 6px;letter-spacing:-.01em}
+.date{display:flex;align-items:center;gap:6px;color:var(--mute);font-weight:500}
+.date button{width:44px;height:44px;border:0;border-radius:50%;background:var(--soft);color:var(--ink);font:600 20px/1 Inter,sans-serif;cursor:pointer}
+.date span{min-width:9.5em;text-align:center}
+.ring{position:relative;width:96px;height:96px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9}
+.ring .t{stroke:var(--line)}.ring .v{stroke:var(--ink);stroke-linecap:round;transition:stroke-dashoffset .4s}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:800 24px/1 Archivo,Inter,sans-serif;font-stretch:112%}
+.ring small{position:absolute;left:0;right:0;bottom:-20px;text-align:center;color:var(--mute);font-size:13px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:30px 0 8px}
+.week button{border:0;background:var(--soft);border-radius:12px;padding:8px 0 10px;color:var(--ink);cursor:pointer;font:500 13px/1.2 Inter,sans-serif;display:grid;gap:6px;justify-items:center;min-height:44px}
+.week button.on{background:var(--ink);color:var(--bg)}
+.week i{display:block;width:70%;height:5px;border-radius:3px;background:var(--line);overflow:hidden}
+.week i u{display:block;height:100%;background:currentColor}
+.week .today{text-decoration:underline;text-underline-offset:3px}
+section{margin-top:26px}
+h2{display:flex;align-items:center;gap:8px;font:600 14px/1.2 Inter,sans-serif;margin:0 0 4px;color:var(--mute)}
+h2::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
+h2 em{margin-left:auto;font-style:normal}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);min-height:54px}
+li .n{flex:1;padding:8px 0;font-weight:500;cursor:pointer;user-select:none}
+li .n small{color:var(--mute);font-weight:400;font-size:13px;margin-left:6px}
+li.done .n{color:var(--mute)}
+.ck{display:flex;gap:8px}
+.ck button{width:44px;height:44px;border-radius:50%;border:2px solid var(--c);background:transparent;color:var(--bg);cursor:pointer;display:grid;place-items:center;font:600 12px/1 Inter,sans-serif;padding:0;transition:background .15s}
+.ck button span{color:var(--c)}
+.ck button.x{background:var(--c)}.ck button.x span{color:var(--bg)}
+.ck button svg{width:20px;height:20px;stroke:var(--bg);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.foot{margin-top:28px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot button{border:0;background:none;color:var(--mute);font:inherit;text-decoration:underline;cursor:pointer;min-height:44px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Meine Gewohnheiten</h1>
+      <div class="date"><button id="prev" aria-label="Vorheriger Tag">‹</button><span id="dlabel">Heute</span><button id="next" aria-label="Nächster Tag">›</button></div>
+    </div>
+    <div class="ring" aria-live="polite"><svg viewBox="0 0 100 100"><circle class="t" cx="50" cy="50" r="44"/><circle class="v" id="arc" cx="50" cy="50" r="44"/></svg><b id="pct">0%</b><small id="cnt">0 / 0</small></div>
+  </header>
+  <nav class="week" id="week" aria-label="Diese Woche"></nav>
+  <main id="list"></main>
+  <div class="foot"><span id="sync">Wird geladen…</span><button id="clear">Tag zurücksetzen</button></div>
+</div>
+<script>
+{
+const G=[
+ {k:"o",t:"Morgen & Abend",i:[["aufstehen","Direkt aufstehen"],["luft","Frische Luft","morgens"],["scheiben","Scheiben abwischen","morgens"],["zaehne","Zähneputzen","",2],["blutdruck","Blutdrucktablette"],["journal","Journaling","",2],["skincare","Skincare","",2],["minoxidil","Minoxidil","",2],["supplements","Supplements"]]},
+ {k:"b",t:"Arbeit & Karriere",i:[["bewerben","Bewerben / Gespräch vorbereiten"],["arbeiten","Arbeiten"]]},
+ {k:"g",t:"Körper & Gesundheit",i:[["schulter","Übungen für Schulter"],["essen","Gesund essen / Protein"],["sport","Sport · Gym, Joggen, Tennis"],["stretch","Stretchen / Aushängen"],["lesen","Lesen"],["screen","Bildschirmzeit < 1,5 h"]]},
+ {k:"p",t:"Weiterbilden & Verbessern",i:[["ki","KI"],["spanisch","Spanisch"],["englisch","Englisch"],["automat","Automatisierung"],["prog","Programmieren"],["marke","Marke aufbauen"],["podcast","Mindset · Podcast"],["buecher","Mindset · Bücher"],["kochen","Kochen"],["meditieren","Meditieren"],["style","Style"]]}
+];
+const SLOTS=G.flatMap(g=>g.i.flatMap(([id,,,n])=>n===2?[id+":m",id+":a"]:[id]));
+const LS="gewohnheiten-v1";
+const pad=n=>String(n).padStart(2,"0");
+const key=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const parse=k=>{const[y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d)};
+const today=()=>key(new Date());
+let days={};try{days=JSON.parse(localStorage.getItem(LS)||"{}")||{}}catch(e){}
+let cur=today(),db=null,ready=false;const pending=new Set();let timer=null;
+const $=id=>document.getElementById(id);
+const tick='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const done=k=>days[k]||{};
+const score=k=>{const d=done(k);return SLOTS.filter(s=>d[s]).length};
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(days))}catch(e){}}
+function render(){
+  const d=done(cur),t=today(),dt=parse(cur);
+  const diff=Math.round((parse(t)-dt)/864e5);
+  $("dlabel").textContent=diff===0?"Heute":diff===1?"Gestern":diff===-1?"Morgen":dt.toLocaleDateString("de-DE",{weekday:"short",day:"numeric",month:"short"});
+  const n=score(cur),p=Math.round(n/SLOTS.length*100),L=2*Math.PI*44;
+  $("arc").style.strokeDasharray=L;$("arc").style.strokeDashoffset=L*(1-n/SLOTS.length);
+  $("pct").textContent=p+"%";$("cnt").textContent=n+" / "+SLOTS.length;
+  const mon=new Date(dt);mon.setDate(dt.getDate()-((dt.getDay()+6)%7));
+  $("week").innerHTML=Array.from({length:7},(_,i)=>{const x=new Date(mon);x.setDate(mon.getDate()+i);const k=key(x);
+    return `<button data-d="${k}" class="${k===cur?"on":""}"><span class="${k===t?"today":""}">${x.toLocaleDateString("de-DE",{weekday:"short"}).slice(0,2)} ${x.getDate()}</span><i><u style="width:${score(k)/SLOTS.length*100}%"></u></i></button>`}).join("");
+  $("list").innerHTML=G.map(g=>{
+    const ids=g.i.flatMap(([id,,,c])=>c===2?[id+":m",id+":a"]:[id]),gd=ids.filter(s=>d[s]).length;
+    return `<section style="--c:var(--${g.k})"><h2>${g.t}<em>${gd}/${ids.length}</em></h2><ul>${g.i.map(([id,name,note,c])=>{
+      const sl=c===2?[[id+":m","M"],[id+":a","A"]]:[[id,""]];const all=sl.every(([s])=>d[s]);
+      return `<li class="${all?"done":""}"><span class="n" data-s="${sl.map(x=>x[0]).join(",")}">${name}${note?`<small>${note}</small>`:c===2?"<small>morgens · abends</small>":""}</span><span class="ck">${sl.map(([s,l])=>`<button data-s="${s}" class="${d[s]?"x":""}" aria-pressed="${!!d[s]}" aria-label="${name}${l?(l==="M"?" morgens":" abends"):""}">${d[s]?tick:`<span>${l}</span>`}</button>`).join("")}</span></li>`}).join("")}</ul></section>`}).join("");
+}
+function setSlots(list,val){
+  const d={...done(cur)};list.forEach(s=>{if(val)d[s]=true;else delete d[s]});
+  days[cur]=d;saveLocal();pending.add(cur);render();flushSoon();
+}
+function flushSoon(){clearTimeout(timer);timer=setTimeout(flush,500)}
+async function flush(){
+  if(!db||!ready)return;
+  for(const k of [...pending]){pending.delete(k);
+    try{await db.doc("days/"+k).set({d:k,done:days[k]||{}})}catch(e){pending.add(k);$("sync").textContent="Nicht gespeichert – lokal gesichert";return}}
+  $("sync").textContent="Gespeichert";
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button[data-s],.n[data-s]");
+  if(b){const s=b.dataset.s.split(",");const d=done(cur);setSlots(s,!s.every(x=>d[x]));return}
+  const w=e.target.closest("button[data-d]");if(w){cur=w.dataset.d;render();return}
+});
+const shift=n=>{const x=parse(cur);x.setDate(x.getDate()+n);cur=key(x);render()};
+$("prev").onclick=()=>shift(-1);$("next").onclick=()=>shift(1);
+document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if(e.key==="ArrowLeft")shift(-1);if(e.key==="ArrowRight")shift(1)});
+$("clear").onclick=()=>{if(score(cur))setSlots(SLOTS,false)};
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&cur!==today()&&!pending.size){cur=today();render()}});
+render();
+(async()=>{
+  const to=setTimeout(()=>{if(!ready)$("sync").textContent="Nur auf diesem Gerät gespeichert"},10000);
+  try{db=window.claude?await window.claude.use("db"):null}catch(e){db=null}
+  if(!db){clearTimeout(to);$("sync").textContent="Nur auf diesem Gerät gespeichert";return}
+  db.collection("days").onSnapshot(snap=>{
+    if(snap.metadata&&snap.metadata.fromCache&&!ready)return;
+    clearTimeout(to);
+    snap.docs.forEach(s=>{const v=s.data();if(v&&v.d&&!pending.has(v.d))days[v.d]={...(v.done||{})}});
+    if(!ready){ready=true;
+      for(const k in days)if(!snap.docs.some(s=>s.data()?.d===k)&&Object.keys(days[k]).length)pending.add(k);}
+    saveLocal();render();$("sync").textContent="Synchronisiert";if(pending.size)flushSoon();
+  },()=>{clearTimeout(to);$("sync").textContent="Nur auf diesem Gerät gespeichert"});
+})();
+}
+</script>
+</body>
+</html>
