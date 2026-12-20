@@ -310,7 +310,7 @@
   "ort": "70499 Stuttgart",
   "entfernung_km": 24,
   "veroeffentlicht": "2026-12-11",
-  "eintritt": "2026-12-18",
+  "eintritt": "2026-12-19",
   "beruf": "Servicetechniker/in - IT",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2475,6 +2475,26 @@
    "Prozessmanager"
   ],
   "erstmals_gesehen": "2026-12-19"
+ },
+ {
+  "id": "11289-218225758-S",
+  "titel": "Wirtschaftsingenieur (m/w/d)",
+  "firma": "Ingenieurbürogemeinschaft Holt",
+  "ort": "68519 Viernheim",
+  "entfernung_km": 70,
+  "veroeffentlicht": "2026-12-20",
+  "eintritt": "2026-12-22",
+  "beruf": "Wirtschaftsingenieur/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11289-218225758-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Wirtschaftsingenieur"
+  ],
+  "erstmals_gesehen": "2026-12-20"
  },
  {
   "id": "14225-feff275ae37f9a66-S",
