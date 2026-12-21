@@ -22,6 +22,7 @@ h1{font-size:32px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 .mic.on{animation:pulse 1.4s infinite;background:#ffe14d;color:#14161c}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}100%{box-shadow:0 0 0 22px rgba(255,255,255,0)}}
 @media (prefers-reduced-motion:reduce){.mic.on{animation:none}}
+.partial{margin:0;min-height:0;font-style:italic;text-align:center;opacity:.85}.partial:empty{display:none}
 .miclbl{text-align:center;font-weight:600;font-size:15px;margin:-4px 0 0;opacity:.92}
 textarea{width:100%;min-height:96px;resize:vertical;border:0;border-radius:16px;padding:14px;font:16px/1.45 Figtree,system-ui,sans-serif;background:rgba(255,255,255,.14);color:#fff}
 textarea::placeholder{color:rgba(255,255,255,.75)}
@@ -67,6 +68,7 @@ details summary{cursor:pointer;color:var(--mute);font-weight:600;font-size:15px;
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4"/></svg>
     </button>
     <p class="miclbl" id="miclbl">Antippen und lossprechen</p>
+    <p class="partial" id="partial" aria-live="polite"></p>
     <textarea id="dump" placeholder="z. B. Muss bis Freitag die Bewerbung an XY schicken, Mama zurückrufen, Kühlschrank ist leer …"></textarea>
     <button class="go" id="go">Zu To-dos machen</button>
     <p class="status" id="status" aria-live="polite"></p>
@@ -223,37 +225,49 @@ Gedanken:
 }
 $('go').onclick=makeTodos;
 
-function setMic(on){listening=on;$('mic').classList.toggle('on',on);$('mic').setAttribute('aria-label',on?'Aufnahme stoppen':'Gedanken einsprechen');$('miclbl').textContent=on?'Ich höre zu … nochmal tippen zum Stoppen':'Antippen und lossprechen'}
+const IDLE_LBL='Antippen und lossprechen';
+const KB_LBL='Tippe ins Feld und dann auf das Mikrofon unten auf deiner Tastatur';
+let idleLbl=IDLE_LBL;
+function setMic(state){
+  const on=state==='listening'||state==='starting';listening=on;
+  $('mic').classList.toggle('on',on);
+  $('mic').setAttribute('aria-label',on?'Aufnahme stoppen':'Gedanken einsprechen');
+  $('miclbl').textContent=state==='starting'?'Mikrofon startet …':on?'Ich höre zu … nochmal tippen zum Stoppen':idleLbl;
+}
+const ERR={not_granted:'Mikrofon ist nicht erlaubt. Du kannst es im Menü der Seite unter Berechtigungen erlauben oder einfach tippen.',unavailable:'Spracheingabe ist hier nicht verfügbar. Nutze das Mikrofon deiner Tastatur.',rate_limited:'Mikrofon ist gerade belegt. Versuch es gleich nochmal.',upstream_error:'Spracheingabe hat nicht geklappt. Versuch es nochmal.',no_gesture:'Bitte nochmal auf das Mikrofon tippen.'};
 $('mic').onclick=()=>{
   if(dict){
-    if(listening){dict.stop().catch(()=>{});return}
-    base0=$('dump').value.trim();
-    dict.start().then(()=>{}).catch(e=>{setMic(false);if(e&&e.code==='not_granted'){dict=null;fallbackMic()}});
-    setMic(true);return;
+    if(dict.active()){dict.stop().catch(()=>{});return}
+    $('status').textContent='';
+    dict.start().catch(e=>{
+      const c=e&&e.code;
+      if(c==='not_granted'||c==='unavailable'){dict=null;idleLbl=KB_LBL;setMic('idle')}
+      if(ERR[c])$('status').textContent=ERR[c];
+    });
+    return;
   }
   fallbackMic();
 };
 function fallbackMic(){
   const ta=$('dump');ta.focus();
-  $('miclbl').textContent='Tippe jetzt auf das Mikrofon deiner Tastatur und sprich';
+  $('miclbl').textContent=KB_LBL;
+  $('status').textContent='Diese App kann auf dem iPhone nicht selbst aufnehmen. Die Tastatur-Diktierfunktion geht aber überall.';
 }
-let base0='';
 function hookDict(d){
   dict=d;
-  d.onState(({state})=>setMic(state==='listening'));
-  d.onPartial(({text})=>{$('dump').value=(base0?base0+' ':'')+text});
-  d.onFinal(({text})=>{base0=(base0?base0+' ':'')+text;$('dump').value=base0});
+  d.onState(({state,reason})=>{setMic(state);if(state==='idle'&&reason&&ERR[reason])$('status').textContent=ERR[reason]});
+  d.onPartial(({text})=>{$('partial').textContent=text});
+  d.onFinal(({text})=>{const ta=$('dump');let t=text;if(!ta.value.trim())t=t.replace(/^\s+/,'');else if(!/\s$/.test(ta.value)&&!/^\s/.test(t))t=' '+t;ta.value+=t;$('partial').textContent='';ta.dispatchEvent(new Event('input',{bubbles:true}))});
 }
-$('dump').addEventListener('input',()=>{base0=$('dump').value});
 
 // Daten laden
 try{todos=JSON.parse(localStorage.getItem(LS)||'[]')}catch(e){todos=[]}
 render();
 (async()=>{
   const c=window.claude;
-  if(!c||!c.use){loaded=true;render();$('note').textContent='Gespeichert nur auf diesem Gerät.';return}
+  if(!c||!c.use){idleLbl=KB_LBL;setMic('idle');loaded=true;render();$('note').textContent='Gespeichert nur auf diesem Gerät.';return}
   c.use('sample').then(s=>{sample=s}).catch(()=>{});
-  c.use('dictation').then(d=>{if(d)hookDict(d)}).catch(()=>{});
+  c.use('dictation').then(d=>{if(d)hookDict(d);else{idleLbl=KB_LBL;if(!listening)setMic('idle')}}).catch(()=>{idleLbl=KB_LBL;setMic('idle')});
   const timer=setTimeout(()=>{if(!loaded){loaded=true;render();$('note').textContent='Speicher antwortet gerade nicht, ich zeige die Liste von diesem Gerät.'}},10000);
   try{
     const [d,u]=await Promise.all([c.use('db'),c.use('user')]);
