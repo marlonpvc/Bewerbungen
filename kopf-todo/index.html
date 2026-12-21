@@ -72,6 +72,11 @@ details summary{cursor:pointer;color:var(--mute);font-weight:600;font-size:15px;
 .day.late .n{color:var(--warn)}
 .dayhd{margin:20px 0 4px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .dayhd b{font-size:20px}.dayhd span{color:var(--mute);font-size:15px}
+.hd{flex:none;width:28px;height:44px;margin:-6px -6px -6px -10px;display:grid;place-items:center;color:var(--mute);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.hd svg{width:16px;height:16px}
+li.done .hd{visibility:hidden}
+li.drag{position:relative;z-index:5;background:var(--bg);box-shadow:0 8px 24px rgba(0,0,0,.18);border-radius:12px;border-bottom-color:transparent}
+body.dragging{user-select:none;-webkit-user-select:none;cursor:grabbing}
 .mv{position:relative;flex:none;width:44px;height:44px;margin:-6px -4px -6px 0;display:grid;place-items:center;color:var(--mute);cursor:pointer}
 .mv input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;font-size:16px}
 .mv svg{width:20px;height:20px}
@@ -150,7 +155,11 @@ const PR={hoch:0,mittel:1,niedrig:2};
 function dayTx(s){const n=days(s),d=parse(s);return n===0?'heute':n===1?'morgen':n===-1?'gestern':WD[d.getDay()]+' '+d.getDate()+'.'+(d.getMonth()+1)+'.'}
 function row(t,inCal){
   const li=document.createElement('li');
+  li.dataset.id=t.id;
   if(t.done)li.className='done';
+  const hd=document.createElement('span');hd.className='hd';hd.setAttribute('aria-hidden','true');
+  hd.innerHTML='<svg viewBox="0 0 16 16" fill="currentColor"><circle cx="5" cy="3" r="1.5"/><circle cx="11" cy="3" r="1.5"/><circle cx="5" cy="8" r="1.5"/><circle cx="11" cy="8" r="1.5"/><circle cx="5" cy="13" r="1.5"/><circle cx="11" cy="13" r="1.5"/></svg>';
+  if(!t.done)hd.addEventListener('pointerdown',e=>startDrag(e,li));
   const ck=document.createElement('button');
   ck.className='ck';ck.setAttribute('aria-label',(t.done?'Erledigt: ':'Offen: ')+t.title);
   ck.innerHTML='<span>'+(t.done?'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>':'')+'</span>';
@@ -173,11 +182,12 @@ function row(t,inCal){
   const di=document.createElement('input');di.type='date';di.value=eff(t)||'';di.setAttribute('aria-label','Tag ändern: '+t.title);
   di.onchange=()=>save({...t,day:di.value||null});
   mv.append(di);
-  li.append(ck,tx,mv,del);
+  li.append(hd,ck,tx,mv,del);
   return li;
 }
 
-const cmp=(a,b)=>group(a)-group(b)||(eff(a)||'').localeCompare(eff(b)||'')||(a.time||'99').localeCompare(b.time||'99')||(PR[a.prio]??1)-(PR[b.prio]??1)||a.created-b.created;
+const ordC=(a,b)=>(a.order!=null&&b.order!=null)?a.order-b.order:0;
+const cmp=(a,b)=>group(a)-group(b)||ordC(a,b)||(eff(a)||'').localeCompare(eff(b)||'')||(a.time||'99').localeCompare(b.time||'99')||(PR[a.prio]??1)-(PR[b.prio]??1)||a.created-b.created;
 let view='list',sel=ymd(new Date()),mon=new Date();mon.setDate(1);
 try{view=localStorage.getItem('kopf-frei-view')||'list'}catch(e){}
 function setView(v){view=v;try{localStorage.setItem('kopf-frei-view',v)}catch(e){}render()}
@@ -206,7 +216,7 @@ function renderCal(){
     b.onclick=()=>{sel=k;render()};
     g.append(b);
   }
-  const sd=parse(sel),its=(by[sel]||[]).sort((a,b)=>(a.done-b.done)||(a.time||'99').localeCompare(b.time||'99')||(PR[a.prio]??1)-(PR[b.prio]??1));
+  const sd=parse(sel),its=(by[sel]||[]).sort((a,b)=>(a.done-b.done)||ordC(a,b)||(a.time||'99').localeCompare(b.time||'99')||(PR[a.prio]??1)-(PR[b.prio]??1));
   $('dname').textContent=(sel===tdy?'Heute, ':['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'][sd.getDay()]+', ')+sd.getDate()+'. '+MN[sd.getMonth()];
   const op=its.filter(t=>!t.done),mins=op.reduce((s,t)=>s+(t.minutes||0),0);
   $('dsum').textContent=op.length?op.length+' offen'+(mins?' · '+dur(mins):''):its.length?'alles erledigt':'frei';
@@ -216,7 +226,36 @@ function renderCal(){
   const nod=todos.filter(t=>!t.done&&!eff(t)).length;
   if(nod){const li=document.createElement('li');li.style.border='0';li.style.color='var(--mute)';li.style.fontSize='14px';li.textContent=nod+' To-do'+(nod>1?'s':'')+' ohne Tag findest du in der Liste.';ul.append(li)}
 }
+let drag=null,pending=false;
+function startDrag(e,li){
+  if(drag)return;e.preventDefault();
+  const ul=li.parentElement;
+  drag={li,ul,y0:e.clientY,base:0,id:e.pointerId};
+  li.classList.add('drag');document.body.classList.add('dragging');
+  const mv=ev=>{if(ev.pointerId!==drag.id)return;ev.preventDefault();
+    let dy=ev.clientY-drag.y0-drag.base;
+    const sibs=[...ul.children].filter(x=>x!==li&&x.dataset.id&&!x.classList.contains('done'));
+    const r=li.getBoundingClientRect(),mid=r.top+r.height/2+0;
+    for(const sb of sibs){const q=sb.getBoundingClientRect(),qm=q.top+q.height/2;
+      const before=li.compareDocumentPosition(sb)&Node.DOCUMENT_POSITION_PRECEDING;
+      if(before&&ev.clientY<qm&&dy<0){const t0=li.getBoundingClientRect().top-dy;ul.insertBefore(li,sb);drag.base+=li.getBoundingClientRect().top-t0-0;break}
+      if(!before&&ev.clientY>qm&&dy>0){const t0=li.getBoundingClientRect().top-dy;ul.insertBefore(li,sb.nextSibling);drag.base+=li.getBoundingClientRect().top-t0;break}
+    }
+    dy=ev.clientY-drag.y0-drag.base;li.style.transform='translateY('+dy+'px)';
+  };
+  const up=async ev=>{if(ev.pointerId!==drag.id)return;
+    removeEventListener('pointermove',mv);removeEventListener('pointerup',up);removeEventListener('pointercancel',up);
+    li.style.transform='';li.classList.remove('drag');document.body.classList.remove('dragging');
+    const ids=[...ul.children].filter(x=>x.dataset.id&&!x.classList.contains('done')).map(x=>x.dataset.id);
+    drag=null;
+    const ch=[];ids.forEach((id,i)=>{const t=todos.find(x=>x.id===id);if(t&&t.order!==(i+1)*10)ch.push({...t,order:(i+1)*10})});
+    for(const t of ch)await save(t);
+    if(pending||!ch.length){pending=false;render()}
+  };
+  addEventListener('pointermove',mv,{passive:false});addEventListener('pointerup',up);addEventListener('pointercancel',up);
+}
 function render(){
+  if(drag){pending=true;return}
   $('vList').setAttribute('aria-pressed',view==='list');$('vCal').setAttribute('aria-pressed',view==='cal');
   $('lists').hidden=view!=='list';$('calbox').hidden=view!=='cal';
   if(view==='cal'){renderCal()}
