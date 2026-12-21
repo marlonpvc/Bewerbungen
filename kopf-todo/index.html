@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kopf frei</title>
+<meta name="claude:search" content="Eine persönliche App für Gedanken-Dumps: Man spricht oder tippt, was einem im Kopf herumgeht, und Claude macht daraus eine To-do-Liste mit Fristen und geschätzter Dauer. Großer Mikrofon-Knopf oben, darunter eine nach Dringlichkeit sortierte Liste zum Abhaken. Ähnlich einer Brain-Dump- oder Inbox-App wie bei Getting Things Done.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#14161c,#eef0f4);--mute:light-dark(#5c6270,#9aa1ae);--line:light-dark(#e6e8ee,#252932);--soft:light-dark(#f3f5f9,#181b22);--acc:#2f5bff;--accInk:#ffffff;--warn:light-dark(#c42b1c,#ff7a6b);--ok:light-dark(#1e7b34,#5fd47e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,-apple-system,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 20px) 18px calc(env(safe-area-inset-bottom) + 40px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:32px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
+.sum{color:var(--mute);font-size:15px;margin:6px 0 0}
+.dump{margin-top:22px;background:var(--acc);color:var(--accInk);border-radius:28px;padding:22px 20px 18px;display:grid;gap:14px}
+.mic{width:96px;height:96px;border-radius:50%;border:0;background:#fff;color:var(--acc);display:grid;place-items:center;margin:4px auto 0;cursor:pointer;box-shadow:0 0 0 0 rgba(255,255,255,.5)}
+.mic svg{width:42px;height:42px}
+.mic.on{animation:pulse 1.4s infinite;background:#ffe14d;color:#14161c}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}100%{box-shadow:0 0 0 22px rgba(255,255,255,0)}}
+@media (prefers-reduced-motion:reduce){.mic.on{animation:none}}
+.miclbl{text-align:center;font-weight:600;font-size:15px;margin:-4px 0 0;opacity:.92}
+textarea{width:100%;min-height:96px;resize:vertical;border:0;border-radius:16px;padding:14px;font:16px/1.45 Figtree,system-ui,sans-serif;background:rgba(255,255,255,.14);color:#fff}
+textarea::placeholder{color:rgba(255,255,255,.75)}
+textarea:focus,button:focus-visible,input:focus-visible{outline:3px solid #ffe14d;outline-offset:2px}
+.go{min-height:48px;border:0;border-radius:14px;background:#fff;color:var(--acc);font:700 17px Figtree,system-ui,sans-serif;cursor:pointer}
+.go:disabled{opacity:.6}
+.status{font-size:14px;min-height:1.4em;margin:0;text-align:center;opacity:.95}
+section{margin-top:26px}
+h2{font-size:15px;font-weight:700;margin:0 0 6px;display:flex;justify-content:space-between;color:var(--mute)}
+h2.hot{color:var(--warn)}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ck{flex:none;width:44px;height:44px;margin:-6px -4px -6px -8px;border:0;background:none;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.ck span{width:24px;height:24px;border-radius:50%;border:2px solid var(--mute);display:grid;place-items:center}
+li.done .ck span{background:var(--ok);border-color:var(--ok);color:#fff}
+.tx{flex:1}
+.t{font-weight:600;font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+li.done .t{text-decoration:line-through;color:var(--mute);font-weight:500}
+.m{font-size:14px;color:var(--mute);margin-top:2px;display:flex;flex-wrap:wrap;gap:4px 10px}
+.m .late{color:var(--warn);font-weight:600}
+.m .p{color:var(--acc);font-weight:700}
+.del{flex:none;width:44px;height:44px;margin:-6px -10px -6px 0;border:0;background:none;color:var(--mute);cursor:pointer;font-size:20px}
+.empty{color:var(--mute);text-align:center;padding:30px 10px}
+details summary{cursor:pointer;color:var(--mute);font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+.lnk{border:0;background:none;color:var(--acc);font:600 14px Figtree,system-ui,sans-serif;cursor:pointer;padding:10px 0}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 18px);transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:14px;padding:6px 6px 6px 16px;display:flex;gap:10px;align-items:center;font-size:15px;max-width:calc(100% - 32px)}
+.toast button{border:0;background:var(--acc);color:#fff;border-radius:10px;min-height:40px;padding:0 14px;font:700 15px Figtree,system-ui,sans-serif;cursor:pointer}
+.toast[hidden]{display:none}
+.note{font-size:13px;color:var(--mute);margin-top:30px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Kopf frei</h1>
+      <p class="sum" id="sum">Sag einfach, was dir durch den Kopf geht.</p>
+    </div>
+  </header>
+
+  <div class="dump">
+    <button class="mic" id="mic" aria-label="Gedanken einsprechen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4"/></svg>
+    </button>
+    <p class="miclbl" id="miclbl">Antippen und lossprechen</p>
+    <textarea id="dump" placeholder="z. B. Muss bis Freitag die Bewerbung an XY schicken, Mama zurückrufen, Kühlschrank ist leer …"></textarea>
+    <button class="go" id="go">Zu To-dos machen</button>
+    <p class="status" id="status" aria-live="polite"></p>
+  </div>
+
+  <section id="lists"><p class="empty">Lädt …</p></section>
+
+  <details id="donebox" hidden>
+    <summary id="donesum">Erledigt</summary>
+    <ul id="donelist"></ul>
+    <button class="lnk" id="clear">Erledigte löschen</button>
+  </details>
+
+  <p class="note" id="note"></p>
+</main>
+
+<div class="toast" id="toast" hidden><span id="toastTx"></span><button id="undo">Rückgängig</button></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const LS='kopf-frei-todos-v1';
+let todos=[],db=null,base=null,sample=null,dict=null,listening=false,lastDel=null,toastT=0,loaded=false;
+
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const days=s=>Math.round((parse(s)-parse(ymd(new Date())))/864e5);
+const WD=['So','Mo','Di','Mi','Do','Fr','Sa'];
+const dur=m=>!m?'':m<60?'~'+m+' Min':'~'+Math.floor(m/60)+' Std'+(m%60?' '+m%60+' Min':'');
+function dueTx(t){
+  if(!t.due)return '';
+  const n=days(t.due),d=parse(t.due);
+  let s=n<0?'überfällig seit '+d.getDate()+'.'+(d.getMonth()+1)+'.':n===0?'heute':n===1?'morgen':n<7?'bis '+WD[d.getDay()]+' '+d.getDate()+'.'+(d.getMonth()+1)+'.':'bis '+d.getDate()+'.'+(d.getMonth()+1)+'.'+String(d.getFullYear()).slice(2);
+  if(t.time)s+=' '+t.time;
+  return s;
+}
+function group(t){
+  if(!t.due)return 5;
+  const n=days(t.due);
+  return n<0?0:n===0?1:n===1?2:n<=7?3:4;
+}
+const GN=['Überfällig','Heute','Morgen','Diese Woche','Später','Ohne Frist'];
+const PR={hoch:0,mittel:1,niedrig:2};
+
+function row(t){
+  const li=document.createElement('li');
+  if(t.done)li.className='done';
+  const ck=document.createElement('button');
+  ck.className='ck';ck.setAttribute('aria-label',(t.done?'Erledigt: ':'Offen: ')+t.title);
+  ck.innerHTML='<span>'+(t.done?'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>':'')+'</span>';
+  ck.onclick=()=>save({...t,done:!t.done,doneAt:t.done?null:Date.now()});
+  const tx=document.createElement('div');tx.className='tx';
+  const ti=document.createElement('div');ti.className='t';ti.textContent=t.title;
+  const m=document.createElement('div');m.className='m';
+  if(!t.done&&t.prio==='hoch'){const p=document.createElement('span');p.className='p';p.textContent='! wichtig';m.append(p)}
+  const dt=dueTx(t);
+  if(dt){const s=document.createElement('span');s.textContent=dt;if(!t.done&&t.due&&days(t.due)<0)s.className='late';m.append(s)}
+  if(t.minutes){const s=document.createElement('span');s.textContent=dur(t.minutes);m.append(s)}
+  tx.append(ti);if(m.childNodes.length)tx.append(m);
+  const del=document.createElement('button');del.className='del';del.textContent='×';del.setAttribute('aria-label','Löschen: '+t.title);
+  del.onclick=()=>remove(t);
+  li.append(ck,tx,del);
+  return li;
+}
+
+function render(){
+  const open=todos.filter(t=>!t.done).sort((a,b)=>group(a)-group(b)||(a.due||'').localeCompare(b.due||'')||(a.time||'99').localeCompare(b.time||'99')||(PR[a.prio]??1)-(PR[b.prio]??1)||a.created-b.created);
+  const box=$('lists');box.textContent='';
+  if(!open.length){const p=document.createElement('p');p.className='empty';p.textContent=loaded?'Nichts offen. Kopf ist frei.':'Lädt …';box.append(p)}
+  for(let g=0;g<6;g++){
+    const its=open.filter(t=>group(t)===g);if(!its.length)continue;
+    const sec=document.createElement('section');
+    const h=document.createElement('h2');if(g<2)h.className='hot';
+    const a=document.createElement('span');a.textContent=GN[g];
+    const b=document.createElement('span');const mins=its.reduce((s,t)=>s+(t.minutes||0),0);b.textContent=its.length+(mins?' · '+dur(mins):'');
+    h.append(a,b);
+    const ul=document.createElement('ul');its.forEach(t=>ul.append(row(t)));
+    sec.append(h,ul);box.append(sec);
+  }
+  const done=todos.filter(t=>t.done).sort((a,b)=>(b.doneAt||0)-(a.doneAt||0));
+  $('donebox').hidden=!done.length;
+  $('donesum').textContent='Erledigt ('+done.length+')';
+  const dl=$('donelist');dl.textContent='';done.slice(0,30).forEach(t=>dl.append(row(t)));
+  const td=open.filter(t=>group(t)<=1),tm=td.reduce((s,t)=>s+(t.minutes||0),0);
+  $('sum').textContent=!open.length?'Sag einfach, was dir durch den Kopf geht.':td.length?td.length+' für heute'+(tm?' · '+dur(tm):'')+' · '+open.length+' offen':open.length+' offen';
+}
+
+function persistLocal(){try{localStorage.setItem(LS,JSON.stringify(todos))}catch(e){}}
+async function save(t){
+  const i=todos.findIndex(x=>x.id===t.id);
+  if(i<0)todos.push(t);else todos[i]=t;
+  render();
+  if(base){try{await db.doc(base+'/'+t.id).set(t)}catch(e){$('note').textContent='Speichern fehlgeschlagen. Versuch es gleich nochmal.'}}
+  else persistLocal();
+}
+async function remove(t){
+  todos=todos.filter(x=>x.id!==t.id);render();
+  lastDel=[t];showToast('Gelöscht');
+  if(base){try{await db.doc(base+'/'+t.id).delete()}catch(e){}}else persistLocal();
+}
+function showToast(s){$('toastTx').textContent=s;$('toast').hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>$('toast').hidden=true,6000)}
+$('undo').onclick=()=>{$('toast').hidden=true;(lastDel||[]).forEach(save);lastDel=null};
+$('clear').onclick=async()=>{const d=todos.filter(t=>t.done);todos=todos.filter(t=>!t.done);render();lastDel=d;showToast(d.length+' gelöscht');
+  if(base)for(const t of d){try{await db.doc(base+'/'+t.id).delete()}catch(e){}}else persistLocal()};
+
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+
+async function makeTodos(){
+  const text=$('dump').value.trim();
+  if(!text){$('status').textContent='Erst etwas einsprechen oder tippen.';return}
+  if(listening&&dict){try{await dict.stop()}catch(e){}}
+  const go=$('go');go.disabled=true;$('status').textContent='Ich sortiere deine Gedanken …';
+  let items=[];
+  try{
+    if(!sample)throw {code:'none'};
+    const now=new Date();
+    const openList=todos.filter(t=>!t.done).map(t=>'- '+t.title+(t.due?' ('+t.due+')':'')).join('\n')||'(keine)';
+    const res=await sample.json(
+`Du hilfst einer Person, ihren Kopf frei zu bekommen. Sie hat gerade ungefiltert ihre Gedanken eingesprochen (Spracherkennung, kann Fehler enthalten). Leite daraus konkrete, umsetzbare To-dos ab.
+
+Heute ist ${WD[now.getDay()]}, ${ymd(now)} (Format JJJJ-MM-TT), Uhrzeit ${pad(now.getHours())}:${pad(now.getMinutes())}.
+
+Regeln:
+- Jedes To-do beginnt mit einem Verb und ist kurz (max. 8 Wörter), auf Deutsch, z. B. "Mama zurückrufen".
+- Nur echte Aufgaben. Reine Gefühle oder Feststellungen ohne Handlung weglassen, außer es steckt eine Aufgabe drin (z. B. "Kühlschrank leer" → "Einkaufen gehen").
+- due: Datum als JJJJ-MM-TT, wenn eine Frist genannt oder klar gemeint ist ("bis Freitag", "morgen", "heute noch"), sonst null. "Freitag" heißt der nächste Freitag ab heute.
+- time: "HH:MM", nur wenn eine Uhrzeit genannt wurde, sonst null.
+- minutes: realistische Schätzung der Dauer in Minuten (5, 10, 15, 30, 45, 60, 90, 120 …).
+- prio: "hoch", "mittel" oder "niedrig".
+- Keine Dopplungen mit diesen bereits offenen To-dos:
+${openList}
+
+Antworte NUR mit JSON: {"todos":[{"title":"...","due":"JJJJ-MM-TT"|null,"time":"HH:MM"|null,"minutes":15,"prio":"mittel"}]}
+
+Gedanken:
+"""${text}"""`,{modelTier:'default'});
+    items=(res&&Array.isArray(res.todos))?res.todos:[];
+  }catch(e){
+    if(e&&e.code==='rate_limited'){$('status').textContent='Gerade zu viele Anfragen. Versuch es in einer Minute nochmal.';go.disabled=false;return}
+    items=text.split(/\n|[.;]\s+/).map(s=>s.trim()).filter(Boolean).map(s=>({title:s,due:null,time:null,minutes:null,prio:'mittel'}));
+    if(e&&e.code!=='none'&&e.code!=='not_granted'){$('status').textContent='Claude ist gerade nicht erreichbar, ich habe deine Sätze direkt übernommen.'}
+  }
+  const ok=/^\d{4}-\d{2}-\d{2}$/,okT=/^\d{2}:\d{2}$/;
+  let n=0;
+  for(const it of items){
+    if(!it||typeof it.title!=='string'||!it.title.trim())continue;
+    await save({id:uid(),title:it.title.trim().slice(0,140),due:ok.test(it.due||'')?it.due:null,time:okT.test(it.time||'')?it.time:null,minutes:Number.isFinite(+it.minutes)&&+it.minutes>0?Math.round(+it.minutes):null,prio:['hoch','mittel','niedrig'].includes(it.prio)?it.prio:'mittel',done:false,created:Date.now()});
+    n++;
+  }
+  if(n){$('dump').value='';$('status').textContent=n===1?'1 neues To-do.':n+' neue To-dos.'}
+  else if(!$('status').textContent.startsWith('Claude'))$('status').textContent='Ich habe darin keine Aufgabe gefunden.';
+  go.disabled=false;
+}
+$('go').onclick=makeTodos;
+
+function setMic(on){listening=on;$('mic').classList.toggle('on',on);$('mic').setAttribute('aria-label',on?'Aufnahme stoppen':'Gedanken einsprechen');$('miclbl').textContent=on?'Ich höre zu … nochmal tippen zum Stoppen':'Antippen und lossprechen'}
+$('mic').onclick=()=>{
+  if(dict){
+    if(listening){dict.stop().catch(()=>{});return}
+    base0=$('dump').value.trim();
+    dict.start().then(()=>{}).catch(e=>{setMic(false);if(e&&e.code==='not_granted'){dict=null;fallbackMic()}});
+    setMic(true);return;
+  }
+  fallbackMic();
+};
+function fallbackMic(){
+  const ta=$('dump');ta.focus();
+  $('miclbl').textContent='Tippe jetzt auf das Mikrofon deiner Tastatur und sprich';
+}
+let base0='';
+function hookDict(d){
+  dict=d;
+  d.onState(({state})=>setMic(state==='listening'));
+  d.onPartial(({text})=>{$('dump').value=(base0?base0+' ':'')+text});
+  d.onFinal(({text})=>{base0=(base0?base0+' ':'')+text;$('dump').value=base0});
+}
+$('dump').addEventListener('input',()=>{base0=$('dump').value});
+
+// Daten laden
+try{todos=JSON.parse(localStorage.getItem(LS)||'[]')}catch(e){todos=[]}
+render();
+(async()=>{
+  const c=window.claude;
+  if(!c||!c.use){loaded=true;render();$('note').textContent='Gespeichert nur auf diesem Gerät.';return}
+  c.use('sample').then(s=>{sample=s}).catch(()=>{});
+  c.use('dictation').then(d=>{if(d)hookDict(d)}).catch(()=>{});
+  const timer=setTimeout(()=>{if(!loaded){loaded=true;render();$('note').textContent='Speicher antwortet gerade nicht, ich zeige die Liste von diesem Gerät.'}},10000);
+  try{
+    const [d,u]=await Promise.all([c.use('db'),c.use('user')]);
+    if(!d||!u)throw 0;
+    const id=await u.id();
+    db=d;base='data/users/'+id;
+    db.collection(base).onSnapshot(snap=>{
+      clearTimeout(timer);
+      if(snap.metadata&&snap.metadata.fromCache&&!snap.docs.length&&!loaded)return;
+      todos=snap.docs.map(x=>({...x.data()}));loaded=true;render();
+      $('note').textContent='Deine Liste ist privat und auf all deinen Geräten gleich.';
+    },()=>{clearTimeout(timer);loaded=true;render()});
+  }catch(e){clearTimeout(timer);db=null;base=null;loaded=true;render();$('note').textContent='Gespeichert nur auf diesem Gerät.'}
+})();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('textarea').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
