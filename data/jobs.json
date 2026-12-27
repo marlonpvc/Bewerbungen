@@ -558,7 +558,7 @@
   "ort": "70565 Stuttgart",
   "entfernung_km": 32,
   "veroeffentlicht": "2026-12-22",
-  "eintritt": "2026-12-22",
+  "eintritt": "2026-12-27",
   "beruf": "DevOps Engineer",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -1023,8 +1023,8 @@
   "firma": "Unternehmensgruppe Dr. Eckert GmbH",
   "ort": "70173 Stuttgart",
   "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-26",
-  "eintritt": "2026-12-26",
+  "veroeffentlicht": "2026-12-27",
+  "eintritt": "2026-12-27",
   "beruf": "Prozessmanager/in - RPA",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -1228,7 +1228,7 @@
   "ort": "70565 Stuttgart",
   "entfernung_km": 32,
   "veroeffentlicht": "2026-12-22",
-  "eintritt": "2026-12-22",
+  "eintritt": "2026-12-27",
   "beruf": "IT-Compliance-Consultant",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -1248,7 +1248,7 @@
   "ort": "70565 Stuttgart",
   "entfernung_km": 32,
   "veroeffentlicht": "2026-12-22",
-  "eintritt": "2026-12-22",
+  "eintritt": "2026-12-27",
   "beruf": "IT-Compliance-Consultant",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -1268,7 +1268,7 @@
   "ort": "70565 Stuttgart",
   "entfernung_km": 32,
   "veroeffentlicht": "2026-12-22",
-  "eintritt": "2026-12-22",
+  "eintritt": "2026-12-27",
   "beruf": "IT-Compliance-Consultant",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -1320,29 +1320,6 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-12-16"
- },
- {
-  "id": "15086-44628428-1211-S",
-  "titel": "Solution Consultant PLM (w/m/d)",
-  "firma": "Bechtle AG",
-  "ort": "76275 Ettlingen",
-  "entfernung_km": 33,
-  "veroeffentlicht": "2026-12-12",
-  "eintritt": "2026-12-12",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15086-44628428-1211-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant",
-   "Künstliche Intelligenz Prozesse",
-   "ERP Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-12"
  },
  {
   "id": "19913-3117021797980400-S",
@@ -1627,6 +1604,26 @@
   "erstmals_gesehen": "2026-12-18"
  },
  {
+  "id": "10001-1004205046-S",
+  "titel": "Domain Advisor Associate for Industry AI (f/m/d) - High Tech & Discrete Manufacturing",
+  "firma": "SAP SE",
+  "ort": "69190 Walldorf, Baden",
+  "entfernung_km": 42,
+  "veroeffentlicht": "2026-12-26",
+  "eintritt": "2026-12-26",
+  "beruf": "Digital-Sales-Manager/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004205046-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Supply Chain"
+  ],
+  "erstmals_gesehen": "2026-12-27"
+ },
+ {
   "id": "10001-1004189202-S",
   "titel": "Industry AI Product Management Expert (m/f/d) – Chemicals/ Mill Products Industries",
   "firma": "SAP SE",
@@ -1745,6 +1742,26 @@
    "Energiemanagement"
   ],
   "erstmals_gesehen": "2026-12-18"
+ },
+ {
+  "id": "13433-G42ZKO746KX1T389-S",
+  "titel": "Testmanager eDrive gem. ISO 26262 (m/w/d)",
+  "firma": "Da Vinci Engineering GmbH",
+  "ort": "71634 Ludwigsburg, Württemberg",
+  "entfernung_km": 24,
+  "veroeffentlicht": "2026-12-27",
+  "eintritt": "2026-12-27",
+  "beruf": "Ingenieur/in - Elektrotechnik",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 1,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13433-G42ZKO746KX1T389-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Testmanager"
+  ],
+  "erstmals_gesehen": "2026-12-27"
  },
  {
   "id": "14971-0069495278-S",

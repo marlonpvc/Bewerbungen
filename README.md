@@ -14,7 +14,7 @@ Suchprofil ändern: `config.yaml` bearbeiten und committen.
 Tech: Python, requests, GitHub Actions, Bundesagentur-für-Arbeit-Jobsuche-API, Claude.
 
 <!-- JOBS:START -->
-_Stand 2026-12-26: 153 passende Stellen, 0 neu seit dem letzten Lauf._
+_Stand 2026-12-27: 154 passende Stellen, 2 neu seit dem letzten Lauf._
 
 ## Top-Treffer
 
@@ -72,7 +72,7 @@ _Stand 2026-12-26: 153 passende Stellen, 0 neu seit dem letzten Lauf._
 | 2 | [Technologie- & Innovationsmanager in der Logistik (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275952221226-S) | dm-drogerie markt GmbH + Co.KG | 76227 Karlsruhe, Baden | 29 | 2026-12-22 |
 | 2 | [Consultant FIM / OZG Public Sector (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984541393-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-23 |
 | 2 | [Technology Consultant (w/m/d) Data Engineering & BI](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315967-S) | Campana & Schott | 70173 Stuttgart | 30 | 2026-12-13 |
-| 2 | [Mitarbeiter Prozessmanagement (m/w/d) Stuttgart](https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-1qhiae4v15d-S) | Unternehmensgruppe Dr. Eckert GmbH | 70173 Stuttgart | 30 | 2026-12-26 |
+| 2 | [Mitarbeiter Prozessmanagement (m/w/d) Stuttgart](https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-1qhiae4v15d-S) | Unternehmensgruppe Dr. Eckert GmbH | 70173 Stuttgart | 30 | 2026-12-27 |
 | 2 | [Manufacturing Engineer / Prozessingenieur (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648633-7878-9412-S) | Akkodis Germany Tech Experts GmbH | 70173 Stuttgart | 30 | 2026-12-22 |
 | 2 | [Kreditsachbearbeiter (m/w/d) Prozessautomatisierung](https://www.arbeitsagentur.de/jobsuche/jobdetail/12514-202612sbbwkps03-S) | Sparda-Bank Baden-Württemberg eG | 70173 Stuttgart | 30 | 2026-12-23 |
 | 2 | [Consultant Procurement (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984541404-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-23 |
