@@ -14,7 +14,7 @@ Suchprofil ändern: `config.yaml` bearbeiten und committen.
 Tech: Python, requests, GitHub Actions, Bundesagentur-für-Arbeit-Jobsuche-API, Claude.
 
 <!-- JOBS:START -->
-_Stand 2026-12-27: 154 passende Stellen, 2 neu seit dem letzten Lauf._
+_Stand 2026-12-28: 153 passende Stellen, 4 neu seit dem letzten Lauf._
 
 ## Top-Treffer
 
@@ -47,8 +47,6 @@ _Stand 2026-12-27: 154 passende Stellen, 2 neu seit dem letzten Lauf._
 | 3 | [Trainee Technischer Vertrieb (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004196858-S) | Roland Electronic GmbH | 75210 Keltern | 21 | 2026-12-22 |
 | 3 | [Trainee Finanz- und Rechnungswesen / Assistenz der Geschäftsführung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004196987-S) | Roland Electronic GmbH | 75210 Keltern | 21 | 2026-12-22 |
 | 3 | [Projektleitung (m/w/d) Digitalisierung](https://www.arbeitsagentur.de/jobsuche/jobdetail/18857-kyg6doryre-S) | Stadtverwaltung Sindelfingen Hauptamt | 71063 Sindelfingen | 29 | 2026-12-15 |
-| 3 | [Trainee Konzerneinkauf (m/w/d) - Schwerpunkt Big Data und KPI-Steuerung](https://www.arbeitsagentur.de/jobsuche/jobdetail/15107-44631092-1214-S) | Landesbank Baden-Württemberg ADöR | 70173 Stuttgart | 30 | 2026-12-15 |
-| 3 | [Trainee (m/w/d) Risk Management - Kommerzielle Immobilienfinanzierung - Wohnungsunternehmen](https://www.arbeitsagentur.de/jobsuche/jobdetail/15107-44631138-1214-S) | Landesbank Baden-Württemberg ADöR | 70173 Stuttgart | 30 | 2026-12-15 |
 | 3 | [SoftwareOne Deutschland GmbH: DevOps Engineer (gn) Microsoft Power Platform/Copilot Studio (Professi](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3100481797894001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-22 |
 | 3 | [Digital Marketing Manager – Operations & AI (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004199930-S) | SIX Offene Systeme GmbH | 70565 Stuttgart | 32 | 2026-12-23 |
 | 3 | [Logistikplaner (m/w/d) Prozesssteuerung](https://www.arbeitsagentur.de/jobsuche/jobdetail/15006-k40180.6386-S) | prognum Automotive GmbH | 76131 Karlsruhe, Baden | 32 | 2026-12-15 |
@@ -66,20 +64,22 @@ _Stand 2026-12-27: 154 passende Stellen, 2 neu seit dem letzten Lauf._
 | 2 | [Business Partner IT - Datenspezialist & Prozessautomatisierung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004154094-S) | Stadtwerke Bietigheim-Bissingen GmbH | 74321 Bietigheim-Bissingen | 22 | 2026-12-14 |
 | 2 | [Business AI Platform Architect - Agentic AI (f/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174957-S) | SAP SE | Gerlingen, Württemberg | 23 | 2026-12-17 |
 | 2 | [IT-Consultant (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-134326-STA-S) | ITventive AG | 71634 Ludwigsburg, Württemberg | 24 | 2026-12-14 |
+| 2 | [IT-Consultant Infrastructure (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-140306-STA-S) | ITventive | 71634 Ludwigsburg, Württemberg | 24 | 2026-12-28 |
 | 2 | [IT Inhouse Consultant Finanzen & Warenwirtschaft (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-273210141226-S) | dmTECH GmbH | 76227 Karlsruhe, Baden | 29 | 2026-12-14 |
 | 2 | [Technical Solution Consultant Data Governance & Enablement (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-273213161226-S) | dmTECH GmbH | 76227 Karlsruhe, Baden | 29 | 2026-12-16 |
 | 2 | [Remote Automation Support Specialist (SPS) (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14470-44637838-1217-S) | Körber Supply Chain GmbH | 74211 Leingarten | 29 | 2026-12-18 |
 | 2 | [Technologie- & Innovationsmanager in der Logistik (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275952221226-S) | dm-drogerie markt GmbH + Co.KG | 76227 Karlsruhe, Baden | 29 | 2026-12-22 |
 | 2 | [Consultant FIM / OZG Public Sector (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984541393-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-23 |
-| 2 | [Technology Consultant (w/m/d) Data Engineering & BI](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315967-S) | Campana & Schott | 70173 Stuttgart | 30 | 2026-12-13 |
-| 2 | [Mitarbeiter Prozessmanagement (m/w/d) Stuttgart](https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-1qhiae4v15d-S) | Unternehmensgruppe Dr. Eckert GmbH | 70173 Stuttgart | 30 | 2026-12-27 |
 | 2 | [Manufacturing Engineer / Prozessingenieur (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648633-7878-9412-S) | Akkodis Germany Tech Experts GmbH | 70173 Stuttgart | 30 | 2026-12-22 |
 | 2 | [Kreditsachbearbeiter (m/w/d) Prozessautomatisierung](https://www.arbeitsagentur.de/jobsuche/jobdetail/12514-202612sbbwkps03-S) | Sparda-Bank Baden-Württemberg eG | 70173 Stuttgart | 30 | 2026-12-23 |
 | 2 | [Consultant Procurement (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984541404-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-23 |
 | 2 | [Technischer Projektmanager / Projektleiter (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648640-7878-7956-S) | Akkodis Germany Tech Experts GmbH | 70173 Stuttgart | 30 | 2026-12-22 |
 | 2 | [Consultant Steuerberatung / Tax (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195249-S) | Rödl GmbH RAG StBG | 70174 Stuttgart | 30 | 2026-12-22 |
 | 2 | [Supply chain quality Engineer (complex cable assemblies) (m/f/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065600104-S) | Advantest Europe GmbH | 71034 Böblingen | 31 | 2026-12-15 |
-| 2 | [Communardo GmbH: IT-Consultant für Atlassian Lösungen (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3106461797030000-S) | Communardo GmbH | 74078 Heilbronn, Neckar | 32 | 2026-12-13 |
 | 2 | [IT Workday Consultant Compensation und Benefits (d/m/w/x)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1666178-1-S) | Mercedes-Benz Group AG | 70565 Stuttgart | 32 | 2026-12-18 |
 | 2 | [IT Workday Consultant HCM Core (d/m/w/x)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664608-1-S) | Mercedes-Benz Group AG | 70565 Stuttgart | 32 | 2026-12-15 |
+| 2 | [SoftwareOne Deutschland GmbH: Associate M365 Consultant (gn) Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2835541797894001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-22 |
+| 2 | [SoftwareOne Deutschland GmbH: M365 Consultant (gn) Modern Workplace Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2914601797894001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-22 |
+| 2 | [SoftwareOne Deutschland GmbH: Microsoft Purview Consultant (gn) Information Protection & Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2914731797894001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-22 |
+| 2 | [SoftwareOne Deutschland GmbH: M365 Consultant (gn) Purview](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2916701797894001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-22 |
 <!-- JOBS:END -->

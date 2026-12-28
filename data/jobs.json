@@ -512,46 +512,6 @@
   "erstmals_gesehen": "2026-12-16"
  },
  {
-  "id": "15107-44631092-1214-S",
-  "titel": "Trainee Konzerneinkauf (m/w/d) - Schwerpunkt Big Data und KPI-Steuerung",
-  "firma": "Landesbank Baden-Württemberg ADöR",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2027-04-01",
-  "beruf": "Bankkaufmann/-frau",
-  "gehalt": "55.0–63.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15107-44631092-1214-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Trainee"
-  ],
-  "erstmals_gesehen": "2026-12-15"
- },
- {
-  "id": "15107-44631138-1214-S",
-  "titel": "Trainee (m/w/d) Risk Management - Kommerzielle Immobilienfinanzierung - Wohnungsunternehmen",
-  "firma": "Landesbank Baden-Württemberg ADöR",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2027-04-01",
-  "beruf": "Bankkaufmann/-frau",
-  "gehalt": "55.0–63.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15107-44631138-1214-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Trainee"
-  ],
-  "erstmals_gesehen": "2026-12-15"
- },
- {
   "id": "11956-3100481797894001-S",
   "titel": "SoftwareOne Deutschland GmbH: DevOps Engineer (gn) Microsoft Power Platform/Copilot Studio (Professi",
   "firma": "SoftwareOne Deutschland GmbH",
@@ -778,7 +738,7 @@
   "ort": "71254 Ditzingen",
   "entfernung_km": 18,
   "veroeffentlicht": "2026-12-17",
-  "eintritt": "2026-12-17",
+  "eintritt": "2026-12-29",
   "beruf": "IT-Kundenbetreuer/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -892,6 +852,26 @@
   "erstmals_gesehen": "2026-11-20"
  },
  {
+  "id": "11858-SDE-140306-STA-S",
+  "titel": "IT-Consultant Infrastructure (m/w/d)",
+  "firma": "ITventive",
+  "ort": "71634 Ludwigsburg, Württemberg",
+  "entfernung_km": 24,
+  "veroeffentlicht": "2026-12-28",
+  "eintritt": "2026-12-28",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-140306-STA-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-28"
+ },
+ {
   "id": "12787-273210141226-S",
   "titel": "IT Inhouse Consultant Finanzen & Warenwirtschaft (w/m/d)",
   "firma": "dmTECH GmbH",
@@ -996,46 +976,6 @@
    "IT Consultant"
   ],
   "erstmals_gesehen": "2026-12-24"
- },
- {
-  "id": "13644-315967-S",
-  "titel": "Technology Consultant (w/m/d) Data Engineering & BI",
-  "firma": "Campana & Schott",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-13",
-  "eintritt": "2026-12-13",
-  "beruf": "IT-Berater/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315967-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-13"
- },
- {
-  "id": "14927-1qhiae4v15d-S",
-  "titel": "Mitarbeiter Prozessmanagement (m/w/d) Stuttgart",
-  "firma": "Unternehmensgruppe Dr. Eckert GmbH",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-27",
-  "eintritt": "2026-12-27",
-  "beruf": "Prozessmanager/in - RPA",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-1qhiae4v15d-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessmanager"
-  ],
-  "erstmals_gesehen": "2026-12-04"
  },
  {
   "id": "12634-BB-648633-7878-9412-S",
@@ -1158,26 +1098,6 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-12-16"
- },
- {
-  "id": "11956-3106461797030000-S",
-  "titel": "Communardo GmbH: IT-Consultant für Atlassian Lösungen (m/w/d)",
-  "firma": "Communardo GmbH",
-  "ort": "74078 Heilbronn, Neckar",
-  "entfernung_km": 32,
-  "veroeffentlicht": "2026-12-13",
-  "eintritt": "2026-12-23",
-  "beruf": "Software-Architect",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3106461797030000-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-13"
  },
  {
   "id": "13151-1666178-1-S",
@@ -1328,7 +1248,7 @@
   "ort": "76275 Ettlingen",
   "entfernung_km": 33,
   "veroeffentlicht": "2026-12-23",
-  "eintritt": "2026-12-23",
+  "eintritt": "2026-12-28",
   "beruf": "DevOps Engineer",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -1349,7 +1269,7 @@
   "ort": "76275 Ettlingen",
   "entfernung_km": 33,
   "veroeffentlicht": "2026-12-23",
-  "eintritt": "2026-12-23",
+  "eintritt": "2026-12-28",
   "beruf": "Cyber-Security-Consultant",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -2133,13 +2053,34 @@
   "erstmals_gesehen": "2026-11-16"
  },
  {
+  "id": "12288-5034752516-S",
+  "titel": "Junior IT-Security Consultant (m/w/d)",
+  "firma": "DIS AG Germany",
+  "ort": "68167 Mannheim",
+  "entfernung_km": 67,
+  "veroeffentlicht": "2026-12-28",
+  "eintritt": "2026-12-29",
+  "beruf": "Cyber-Security-Consultant",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 5,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5034752516-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Junior Consultant",
+   "IT Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-28"
+ },
+ {
   "id": "12288-5030552863-S",
   "titel": "Prozessmanager Transformation und Digitalisierung (m/w/d)",
   "firma": "Vereinigte Volksbank Raiffeisenbank eG",
   "ort": "63897 Miltenberg",
   "entfernung_km": 87,
   "veroeffentlicht": "2026-12-16",
-  "eintritt": "2026-12-17",
+  "eintritt": "2026-12-29",
   "beruf": "Berater/in - digitale Transformation",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2242,7 +2183,7 @@
   "ort": "77933 Lahr, Schwarzwald",
   "entfernung_km": 98,
   "veroeffentlicht": "2026-12-24",
-  "eintritt": "2026-12-24",
+  "eintritt": "2026-12-28",
   "beruf": "Fachkaufmann/-frau - Einkauf und Logistik",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2336,6 +2277,26 @@
    "Business Analyst"
   ],
   "erstmals_gesehen": "2026-12-22"
+ },
+ {
+  "id": "12288-5034785583-S",
+  "titel": "Supply Chain Specialist (m/w/d)",
+  "firma": "DIS AG Germany",
+  "ort": "72762 Reutlingen",
+  "entfernung_km": 57,
+  "veroeffentlicht": "2026-12-28",
+  "eintritt": "2026-12-29",
+  "beruf": "Fachkraft - Logistik/Materialwirtschaft",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5034785583-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Supply Chain"
+  ],
+  "erstmals_gesehen": "2026-12-28"
  },
  {
   "id": "10001-1004152490-S",
@@ -2466,7 +2427,7 @@
   "ort": "Mannheim",
   "entfernung_km": 66,
   "veroeffentlicht": "2026-12-14",
-  "eintritt": "2026-12-14",
+  "eintritt": "2026-12-28",
   "beruf": "Betriebswirt/in (Hochschule) - Marketing",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2486,7 +2447,7 @@
   "ort": "Mannheim",
   "entfernung_km": 66,
   "veroeffentlicht": "2026-12-14",
-  "eintritt": "2026-12-14",
+  "eintritt": "2026-12-28",
   "beruf": "Fachkraft - Logistik/Materialwirtschaft",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2498,6 +2459,26 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-12-15"
+ },
+ {
+  "id": "12362-TR250583_275CS-S",
+  "titel": "Prozessingenieur (w/m/d)",
+  "firma": "Brunel GmbH NL Mannheim",
+  "ort": "Mannheim",
+  "entfernung_km": 66,
+  "veroeffentlicht": "2026-12-28",
+  "eintritt": "2026-12-28",
+  "beruf": "Produktionsingenieur/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": true,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12362-TR250583_275CS-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Lean Management"
+  ],
+  "erstmals_gesehen": "2026-12-28"
  },
  {
   "id": "14011-44647647-1222-S",
