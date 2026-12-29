@@ -14,7 +14,7 @@ Suchprofil ändern: `config.yaml` bearbeiten und committen.
 Tech: Python, requests, GitHub Actions, Bundesagentur-für-Arbeit-Jobsuche-API, Claude.
 
 <!-- JOBS:START -->
-_Stand 2026-12-28: 153 passende Stellen, 4 neu seit dem letzten Lauf._
+_Stand 2026-12-29: 151 passende Stellen, 11 neu seit dem letzten Lauf._
 
 ## Top-Treffer
 
@@ -29,9 +29,9 @@ _Stand 2026-12-28: 153 passende Stellen, 4 neu seit dem letzten Lauf._
 | 5 | [Junior Consultant Bau (m/w/d) in Region Stuttgart, Hamburg, Köln,Ditzingen,Hamburg](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398646-S) | Keller Consulting GmbH | 71254 Ditzingen | 21 | 2026-12-16 |
 | 5 | [IT-Projektmanager* - Digitalisierung und Anwendungsentwicklung, Paul Bauder GmbH & Co. KG](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399287-S) | Paul Bauder GmbH & Co. KG | 70499 Stuttgart | 23 | 2026-12-16 |
 | 5 | [Junior Inhouse Consultant Data Engineering (all gend (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-58ad73a7_JB5319317-S) | DYMATRIX GmbH | 70173 Stuttgart | 30 | 2026-12-15 |
+| 5 | [Consultant (w/m/d) Digitalisierungsprojekte Public Sector](https://www.arbeitsagentur.de/jobsuche/jobdetail/21008-2404901-S) | PD - Berater der öffentlichen Hand GmbH | 70191 Stuttgart | 30 | 2026-12-29 |
 | 5 | [Consultant Automation & Digital Retail Solutions (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13643-2568389_9690CS-S) | YER | Böblingen | 31 | 2026-12-18 |
 | 5 | [(Junior-) Projektmanager:in Telekommunikation](https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1665990-1-S) | Deutsche Bahn AG | 76137 Karlsruhe, Baden | 32 | 2026-12-18 |
-| 5 | [Projektmanager (m/w/d) Logistik & Supply Chain](https://www.arbeitsagentur.de/jobsuche/jobdetail/15006-k40180.6385-S) | prognum Automotive GmbH | 76131 Karlsruhe, Baden | 32 | 2026-12-14 |
 | 5 | [(Junior) Consultant Lebensmittelrecht (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-61921b38161e0c70-S) | Lidl Dienstleistung GmbH & Co. KG | 74206 Bad Wimpfen | 38 | 2026-12-23 |
 | 5 | [Junior Consultant Projekte Omnichannel Verwaltung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-4dadb848b78465b6-S) | Lidl Dienstleistung GmbH & Co. KG | 74172 Neckarsulm | 39 | 2026-12-18 |
 | 5 | [Junior Financial Consultant - Kundenaufbau / Finanzkonzepte (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5032607513-S) | MLP Finanzberatung SE | 69168 Wiesloch | 40 | 2026-12-21 |
@@ -47,6 +47,8 @@ _Stand 2026-12-28: 153 passende Stellen, 4 neu seit dem letzten Lauf._
 | 3 | [Trainee Technischer Vertrieb (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004196858-S) | Roland Electronic GmbH | 75210 Keltern | 21 | 2026-12-22 |
 | 3 | [Trainee Finanz- und Rechnungswesen / Assistenz der Geschäftsführung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004196987-S) | Roland Electronic GmbH | 75210 Keltern | 21 | 2026-12-22 |
 | 3 | [Projektleitung (m/w/d) Digitalisierung](https://www.arbeitsagentur.de/jobsuche/jobdetail/18857-kyg6doryre-S) | Stadtverwaltung Sindelfingen Hauptamt | 71063 Sindelfingen | 29 | 2026-12-15 |
+| 3 | [Trainee Konzerneinkauf (m/w/d) - Schwerpunkt Big Data und KPI-Steuerung](https://www.arbeitsagentur.de/jobsuche/jobdetail/15107-44631092-1214-S) | Landesbank Baden-Württemberg ADöR | 70173 Stuttgart | 30 | 2026-12-15 |
+| 3 | [Trainee (m/w/d) Risk Management - Kommerzielle Immobilienfinanzierung - Wohnungsunternehmen](https://www.arbeitsagentur.de/jobsuche/jobdetail/15107-44631138-1214-S) | Landesbank Baden-Württemberg ADöR | 70173 Stuttgart | 30 | 2026-12-15 |
 | 3 | [SoftwareOne Deutschland GmbH: DevOps Engineer (gn) Microsoft Power Platform/Copilot Studio (Professi](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3100481797894001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-22 |
 | 3 | [Digital Marketing Manager – Operations & AI (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004199930-S) | SIX Offene Systeme GmbH | 70565 Stuttgart | 32 | 2026-12-23 |
 | 3 | [Logistikplaner (m/w/d) Prozesssteuerung](https://www.arbeitsagentur.de/jobsuche/jobdetail/15006-k40180.6386-S) | prognum Automotive GmbH | 76131 Karlsruhe, Baden | 32 | 2026-12-15 |
@@ -57,15 +59,12 @@ _Stand 2026-12-28: 153 passende Stellen, 4 neu seit dem letzten Lauf._
 | 3 | [Projektmanager (m/w/d) Schwerpunkt Energiemanagement](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-254609_JB5329962-S) | Ferchau GmbH Karlsruhe Mobility | 76135 Karlsruhe, Baden | 35 | 2026-12-25 |
 | 3 | [Trainee Residenzleitung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19147-1797905286_9e3bf889-S) | Alloheim Senioren-Residenz Obrigheim | 74847 Obrigheim, Baden | 49 | 2026-12-24 |
 | 2 | [Solution Architect – Modern Work & AI (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004179636-S) | INNEO Solutions GmbH | 71277 Rutesheim | 17 | 2026-12-18 |
-| 2 | [Projektmanager Vertrieb und Projektmanagement (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004151778-S) | Eurofins Inpac Medizintechnik GmbH | 75217 Birkenfeld, Württemberg | 17 | 2026-12-14 |
 | 2 | [Consultant technischer Kundensupport GIS (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030935844-S) | YER | 71254 Ditzingen | 18 | 2026-12-17 |
 | 2 | [Disponent (m/w/d) Supply Chain Management EUV](https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-990657531-S) | Actief Personalmanagement GmbH | 71254 Ditzingen | 18 | 2026-12-17 |
 | 2 | [DHBW Studiengang Wirtschaftsingenieurwesen / Bachelor of Engineering (m/w/d), GU Baubeschläge](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2400951-S) | Gretsch-Unitas GmbH Baubeschläge | 71254 Ditzingen | 21 | 2026-12-21 |
-| 2 | [Business Partner IT - Datenspezialist & Prozessautomatisierung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004154094-S) | Stadtwerke Bietigheim-Bissingen GmbH | 74321 Bietigheim-Bissingen | 22 | 2026-12-14 |
 | 2 | [Business AI Platform Architect - Agentic AI (f/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174957-S) | SAP SE | Gerlingen, Württemberg | 23 | 2026-12-17 |
-| 2 | [IT-Consultant (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-134326-STA-S) | ITventive AG | 71634 Ludwigsburg, Württemberg | 24 | 2026-12-14 |
 | 2 | [IT-Consultant Infrastructure (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-140306-STA-S) | ITventive | 71634 Ludwigsburg, Württemberg | 24 | 2026-12-28 |
-| 2 | [IT Inhouse Consultant Finanzen & Warenwirtschaft (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-273210141226-S) | dmTECH GmbH | 76227 Karlsruhe, Baden | 29 | 2026-12-14 |
+| 2 | [Cybersecurity Consultant (m/w/d),Karlsruhe,Potsdam,Appenweier](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2403993-S) | CYBER FOX AG | 76228 Karlsruhe, Baden | 24 | 2026-12-28 |
 | 2 | [Technical Solution Consultant Data Governance & Enablement (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-273213161226-S) | dmTECH GmbH | 76227 Karlsruhe, Baden | 29 | 2026-12-16 |
 | 2 | [Remote Automation Support Specialist (SPS) (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14470-44637838-1217-S) | Körber Supply Chain GmbH | 74211 Leingarten | 29 | 2026-12-18 |
 | 2 | [Technologie- & Innovationsmanager in der Logistik (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275952221226-S) | dm-drogerie markt GmbH + Co.KG | 76227 Karlsruhe, Baden | 29 | 2026-12-22 |
@@ -75,6 +74,7 @@ _Stand 2026-12-28: 153 passende Stellen, 4 neu seit dem letzten Lauf._
 | 2 | [Consultant Procurement (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984541404-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-23 |
 | 2 | [Technischer Projektmanager / Projektleiter (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648640-7878-7956-S) | Akkodis Germany Tech Experts GmbH | 70173 Stuttgart | 30 | 2026-12-22 |
 | 2 | [Consultant Steuerberatung / Tax (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195249-S) | Rödl GmbH RAG StBG | 70174 Stuttgart | 30 | 2026-12-22 |
+| 2 | [Technischer Projektmanager Ladeinfrastruktur (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004209605-S) | Parkraumgesellschaft Baden-Württemberg mbH | 70191 Stuttgart | 30 | 2026-12-29 |
 | 2 | [Supply chain quality Engineer (complex cable assemblies) (m/f/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065600104-S) | Advantest Europe GmbH | 71034 Böblingen | 31 | 2026-12-15 |
 | 2 | [IT Workday Consultant Compensation und Benefits (d/m/w/x)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1666178-1-S) | Mercedes-Benz Group AG | 70565 Stuttgart | 32 | 2026-12-18 |
 | 2 | [IT Workday Consultant HCM Core (d/m/w/x)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664608-1-S) | Mercedes-Benz Group AG | 70565 Stuttgart | 32 | 2026-12-15 |
