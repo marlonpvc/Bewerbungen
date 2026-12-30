@@ -46,7 +46,7 @@
   "ort": "74172 Neckarsulm",
   "entfernung_km": 40,
   "veroeffentlicht": "2026-12-24",
-  "eintritt": "2026-12-24",
+  "eintritt": "2026-12-30",
   "beruf": "Filialleiter/in, Verkaufsstellenleiter/in",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -118,27 +118,6 @@
    "Projektmanager Digitalisierung"
   ],
   "erstmals_gesehen": "2026-12-17"
- },
- {
-  "id": "13635-58ad73a7_JB5319317-S",
-  "titel": "Junior Inhouse Consultant Data Engineering (all gend (m/w/d)",
-  "firma": "DYMATRIX GmbH",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Data Engineer",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-58ad73a7_JB5319317-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Junior Consultant",
-   "Inhouse Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "21008-2404901-S",
@@ -254,7 +233,7 @@
   "ort": "69168 Wiesloch",
   "entfernung_km": 40,
   "veroeffentlicht": "2026-12-21",
-  "eintritt": "2026-12-22",
+  "eintritt": "2026-12-31",
   "beruf": "Fachberater/in - Finanzdienstleistungen",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -268,34 +247,13 @@
   "erstmals_gesehen": "2026-12-21"
  },
  {
-  "id": "10001-1004157962-S",
-  "titel": "Junior Projektmanager (m/w/d) in Laborautomatisierung",
-  "firma": "Dr. Martin Winter",
-  "ort": "72072 Tübingen",
-  "entfernung_km": 50,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-16",
-  "beruf": "Projektleiter/in / Projektmanager/in",
-  "gehalt": "50.000.0–60.000.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 5,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004157962-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Projektmanager Digitalisierung",
-   "Junior Projektmanager"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
   "id": "11959-110037-S",
   "titel": "Spezialist für Prozessautomatisierung & Künstliche Intelligenz (m/w/d)",
   "firma": "Mario Schaaf GmbH & Co. KG",
   "ort": "71696 Möglingen, Kreis Ludwigsburg, Württ.",
   "entfernung_km": 22,
   "veroeffentlicht": "2026-12-22",
-  "eintritt": "2026-12-22",
+  "eintritt": "2026-12-29",
   "beruf": "Spezialist/in - Industrie 4.0",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -304,29 +262,10 @@
   "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11959-110037-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Prozessautomatisierung"
+   "Prozessautomatisierung",
+   "Künstliche Intelligenz Prozesse"
   ],
   "erstmals_gesehen": "2026-12-23"
- },
- {
-  "id": "12288-5021984055-S",
-  "titel": "Entwickler (m/w/d) Robotic Process Automation",
-  "firma": "Serviscope AG",
-  "ort": "76227 Karlsruhe, Baden",
-  "entfernung_km": 28,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-22",
-  "beruf": "Prozessmanager/in - RPA",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 4,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021984055-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessmanager"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "12787-275996231226-S",
@@ -388,6 +327,26 @@
    "Nachhaltigkeitsmanager"
   ],
   "erstmals_gesehen": "2026-12-18"
+ },
+ {
+  "id": "10001-1004210614-S",
+  "titel": "Business AI Platform Integration Associate Technology Consultant (f/m/d)",
+  "firma": "SAP SE",
+  "ort": "69190 Walldorf, Baden",
+  "entfernung_km": 42,
+  "veroeffentlicht": "2026-12-29",
+  "eintritt": "2026-12-29",
+  "beruf": "Technical-Account-Manager/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 4,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004210614-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Supply Chain"
+  ],
+  "erstmals_gesehen": "2026-12-30"
  },
  {
   "id": "10001-1004200541-S",
@@ -496,67 +455,6 @@
   "erstmals_gesehen": "2026-12-23"
  },
  {
-  "id": "18857-kyg6doryre-S",
-  "titel": "Projektleitung (m/w/d) Digitalisierung",
-  "firma": "Stadtverwaltung Sindelfingen Hauptamt",
-  "ort": "71063 Sindelfingen",
-  "entfernung_km": 29,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-18",
-  "beruf": "Projektleiter/in / Projektmanager/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18857-kyg6doryre-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Projektmanager Digitalisierung",
-   "PMO"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
-  "id": "15107-44631092-1214-S",
-  "titel": "Trainee Konzerneinkauf (m/w/d) - Schwerpunkt Big Data und KPI-Steuerung",
-  "firma": "Landesbank Baden-Württemberg ADöR",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2027-04-01",
-  "beruf": "Bankkaufmann/-frau",
-  "gehalt": "55.0–63.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15107-44631092-1214-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Trainee"
-  ],
-  "erstmals_gesehen": "2026-12-15"
- },
- {
-  "id": "15107-44631138-1214-S",
-  "titel": "Trainee (m/w/d) Risk Management - Kommerzielle Immobilienfinanzierung - Wohnungsunternehmen",
-  "firma": "Landesbank Baden-Württemberg ADöR",
-  "ort": "70173 Stuttgart",
-  "entfernung_km": 30,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2027-04-01",
-  "beruf": "Bankkaufmann/-frau",
-  "gehalt": "55.0–63.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15107-44631138-1214-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Trainee"
-  ],
-  "erstmals_gesehen": "2026-12-15"
- },
- {
   "id": "11956-3100481797894001-S",
   "titel": "SoftwareOne Deutschland GmbH: DevOps Engineer (gn) Microsoft Power Platform/Copilot Studio (Professi",
   "firma": "SoftwareOne Deutschland GmbH",
@@ -597,26 +495,6 @@
   "erstmals_gesehen": "2026-12-23"
  },
  {
-  "id": "15006-k40180.6386-S",
-  "titel": "Logistikplaner (m/w/d) Prozesssteuerung",
-  "firma": "prognum Automotive GmbH",
-  "ort": "76131 Karlsruhe, Baden",
-  "entfernung_km": 32,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2027-01-01",
-  "beruf": "Logistiker/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15006-k40180.6386-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Logistikplaner"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
   "id": "10001-1004180936-S",
   "titel": "Zur Unterstützung unseres Teams in Karlsruhe suchen wir eine/n IT-& Digitalisierungsmanager (m/w/d)",
   "firma": "Hirsch-Reisen GmbH",
@@ -635,26 +513,6 @@
    "Digitalisierungsmanager"
   ],
   "erstmals_gesehen": "2026-12-18"
- },
- {
-  "id": "17310-0009ac004f6001-S",
-  "titel": "Projektmanager*in Digitale Transformation Personalwesen (m/w/d)",
-  "firma": "Evang. Landeskirche in Baden Evang. Oberkirchenrat",
-  "ort": "76133 Karlsruhe, Baden",
-  "entfernung_km": 34,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2027-01-01",
-  "beruf": "Wirtschaftsinformatiker/in (Hochschule)",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 3,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17310-0009ac004f6001-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Projektmanager Digitalisierung"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "12908-065679012-S",
@@ -877,6 +735,28 @@
   "erstmals_gesehen": "2026-12-29"
  },
  {
+  "id": "12787-275887291226-S",
+  "titel": "IT Consultant ECM (w/m/d)",
+  "firma": "dmTECH GmbH",
+  "ort": "76227 Karlsruhe, Baden",
+  "entfernung_km": 29,
+  "veroeffentlicht": "2026-12-29",
+  "eintritt": "2026-12-29",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "UNBEFRISTET",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275887291226-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Consultant Digitalisierung",
+   "IT Consultant",
+   "ERP Consultant"
+  ],
+  "erstmals_gesehen": "2026-12-30"
+ },
+ {
   "id": "12787-273213161226-S",
   "titel": "Technical Solution Consultant Data Governance & Enablement (w/m/d)",
   "firma": "dmTECH GmbH",
@@ -1082,26 +962,6 @@
   "erstmals_gesehen": "2026-12-29"
  },
  {
-  "id": "12908-065600104-S",
-  "titel": "Supply chain quality Engineer (complex cable assemblies) (m/f/d)",
-  "firma": "Advantest Europe GmbH",
-  "ort": "71034 Böblingen",
-  "entfernung_km": 31,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Supply-Chain-Manager/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065600104-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
   "id": "13151-1666178-1-S",
   "titel": "IT Workday Consultant Compensation und Benefits (d/m/w/x)",
   "firma": "Mercedes-Benz Group AG",
@@ -1121,27 +981,6 @@
    "KI Consultant"
   ],
   "erstmals_gesehen": "2026-12-19"
- },
- {
-  "id": "13151-1664608-1-S",
-  "titel": "IT Workday Consultant HCM Core (d/m/w/x)",
-  "firma": "Mercedes-Benz Group AG",
-  "ort": "70565 Stuttgart",
-  "entfernung_km": 32,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-16",
-  "beruf": "Informatiker/in",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664608-1-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "11956-2835541797894001-S",
@@ -1224,24 +1063,24 @@
   "erstmals_gesehen": "2026-12-22"
  },
  {
-  "id": "12288-5022489131-S",
-  "titel": "Supply Chain Manager (m/w/d)",
-  "firma": "DIS AG Germany",
-  "ort": "76131 Karlsruhe, Baden",
+  "id": "14225-3c0ecec02adb2e38-S",
+  "titel": "Wirtschaftsingenieur (m/w/d)",
+  "firma": "DEKRA",
+  "ort": "70565 Stuttgart",
   "entfernung_km": 32,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-22",
-  "beruf": "Supply-Chain-Manager/in",
+  "veroeffentlicht": "2026-12-29",
+  "eintritt": "2026-12-29",
+  "beruf": "Informatiker/in",
   "gehalt": null,
-  "befristung": "UNBEFRISTET",
+  "befristung": "KEINE_ANGABE",
   "score": 2,
   "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022489131-S",
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-3c0ecec02adb2e38-S",
   "link_extern": null,
   "suchbegriffe": [
-   "Supply Chain"
+   "Wirtschaftsingenieur"
   ],
-  "erstmals_gesehen": "2026-12-16"
+  "erstmals_gesehen": "2026-12-30"
  },
  {
   "id": "12265-486649_JB5331636-S",
@@ -1262,27 +1101,6 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-12-29"
- },
- {
-  "id": "19913-3117021797980400-S",
-  "titel": "NTT DATA Deutschland SE: Consultant DevSecOps/Application Security (w/m/x)",
-  "firma": "NTT DATA Deutschland SE",
-  "ort": "76275 Ettlingen",
-  "entfernung_km": 33,
-  "veroeffentlicht": "2026-12-23",
-  "eintritt": "2026-12-28",
-  "beruf": "DevOps Engineer",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19913-3117021797980400-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant",
-   "KI Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-23"
  },
  {
   "id": "19913-3112501797980400-S",
@@ -1312,7 +1130,7 @@
   "ort": "70372 Stuttgart",
   "entfernung_km": 33,
   "veroeffentlicht": "2026-12-22",
-  "eintritt": "2026-12-23",
+  "eintritt": "2026-12-30",
   "beruf": "Fachassistent/in Digitalisierung und IT-Prozesse",
   "gehalt": null,
   "befristung": "KEINE_ANGABE",
@@ -1446,26 +1264,6 @@
   "erstmals_gesehen": "2026-12-29"
  },
  {
-  "id": "10001-1004163751-S",
-  "titel": "DATEV-Consultant (m/w/d) - Buchhalter im Hauptbuch mit Schwerpunkt DATEV-Administration",
-  "firma": "Haus Edelberg Holding GmbH",
-  "ort": "76185 Karlsruhe, Baden",
-  "entfernung_km": 36,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Steuerfachangestellte/r",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004163751-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
   "id": "15548-1666218-1-S",
   "titel": "HR Spezialist HR Data Management & Automation (w/m/d)",
   "firma": "EY Corporate Solutions GmbH & Co. KG",
@@ -1586,6 +1384,26 @@
   "erstmals_gesehen": "2026-12-18"
  },
  {
+  "id": "10001-1004212500-S",
+  "titel": "Business AI Platform Architect (f/m/d) - Agentic AI",
+  "firma": "SAP SE",
+  "ort": "69190 Walldorf, Baden",
+  "entfernung_km": 42,
+  "veroeffentlicht": "2026-12-30",
+  "eintritt": "2026-12-30",
+  "beruf": "IT-Berater/in",
+  "gehalt": null,
+  "befristung": "KEINE_ANGABE",
+  "score": 2,
+  "erweitert": false,
+  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004212500-S",
+  "link_extern": null,
+  "suchbegriffe": [
+   "Supply Chain"
+  ],
+  "erstmals_gesehen": "2026-12-30"
+ },
+ {
   "id": "10001-1004205046-S",
   "titel": "Domain Advisor Associate for Industry AI (f/m/d) - High Tech & Discrete Manufacturing",
   "firma": "SAP SE",
@@ -1624,66 +1442,6 @@
    "Supply Chain"
   ],
   "erstmals_gesehen": "2026-12-21"
- },
- {
-  "id": "12288-5021646266-S",
-  "titel": "PMO / Exportkoordination (m/w/d)",
-  "firma": "DIS AG Germany",
-  "ort": "71522 Backnang",
-  "entfernung_km": 43,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-22",
-  "beruf": "Kaufmann/-frau - Groß- und Außenhandel (Außenhandel)",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021646266-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "PMO"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
-  "id": "12288-5022801345-S",
-  "titel": "Business Process Designer Master Data (m/w/d)",
-  "firma": "YER",
-  "ort": "76726 Germersheim",
-  "entfernung_km": 46,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-22",
-  "beruf": "Prozessmanager/in - RPA",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022801345-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessmanager"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
-  "id": "10001-1004162357-S",
-  "titel": "Wirtschaftsingenieur (m/w/d) mit chemischem Profil in Teilzeit als Vertriebsassistent",
-  "firma": "Reichelt Chemietechnik GmbH & Co",
-  "ort": "69126 Heidelberg, Neckar",
-  "entfernung_km": 49,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2027-01-01",
-  "beruf": "Chemiker/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": false,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004162357-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Wirtschaftsingenieur"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "10001-1004166889-S",
@@ -1991,26 +1749,6 @@
    "Sustainability Manager"
   ],
   "erstmals_gesehen": "2026-12-05"
- },
- {
-  "id": "12963-2581962310-S",
-  "titel": "Operativer Prozessmanager für KI und Automatisierung (m/w/d), Satteldorf",
-  "firma": "LEONHARD WEISS GmbH & Co. KG BAUUNTERNEHMUNG / CONSTRUCTION COMPANY",
-  "ort": "Satteldorf",
-  "entfernung_km": 94,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-25",
-  "beruf": "Prozessmanager/in - RPA",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 6,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12963-2581962310-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessmanager"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "12288-5031586220-S",
@@ -2361,33 +2099,13 @@
   "erstmals_gesehen": "2026-12-28"
  },
  {
-  "id": "12288-5022243684-S",
-  "titel": "Referent Prozesse (gn*)",
-  "firma": "Sparkassen Personalberatung GmbH",
-  "ort": "76829 Landau in der Pfalz",
-  "entfernung_km": 60,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-22",
-  "beruf": "Prozessmanager/in - RPA",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022243684-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessmanager"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
   "id": "12288-5033194095-S",
   "titel": "BI Analyst (m/w/d) HR Data Analytics & Automation",
   "firma": "YER",
   "ort": "68163 Mannheim",
   "entfernung_km": 64,
   "veroeffentlicht": "2026-12-21",
-  "eintritt": "2026-12-22",
+  "eintritt": "2026-12-31",
   "beruf": "Business-Intelligence-Consultant",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2440,26 +2158,6 @@
    "Business Analyst"
   ],
   "erstmals_gesehen": "2026-12-29"
- },
- {
-  "id": "10000-1209047113-S",
-  "titel": "Prozessingenieur (w/m/d)",
-  "firma": "LANXESS Deutschland GmbH",
-  "ort": "Mannheim",
-  "entfernung_km": 66,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Ingenieur/in - Verfahrenstechnik",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209047113-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Prozessautomatisierung"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "12362-TR250583_275CS-S",
@@ -2548,7 +2246,7 @@
   "ort": "74523 Schwäbisch Hall",
   "entfernung_km": 67,
   "veroeffentlicht": "2026-12-22",
-  "eintritt": "2026-12-22",
+  "eintritt": "2026-12-31",
   "beruf": "Business-Analyst/in",
   "gehalt": null,
   "befristung": "UNBEFRISTET",
@@ -2580,67 +2278,6 @@
    "Business Analyst"
   ],
   "erstmals_gesehen": "2026-12-17"
- },
- {
-  "id": "10001-1004158607-S",
-  "titel": "Projektmanager (m/w/d/x) Direkteinstellung",
-  "firma": "Speer GmbH & Co. KG",
-  "ort": "68167 Mannheim",
-  "entfernung_km": 67,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Betriebswirt/in (Fachschule) - Projektmanagement",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004158607-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Projektmanager Digitalisierung"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
-  "id": "11119-5021622561-S",
-  "titel": "Global Industrial Engineer Product & Process Integration (m/w/d)",
-  "firma": "Niederlassung Schwäbisch Hall",
-  "ort": "74523 Schwäbisch Hall",
-  "entfernung_km": 67,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-22",
-  "beruf": "Ingenieur/in - Maschinenbau",
-  "gehalt": "70.000.0–80.000.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5021622561-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Wirtschaftsingenieur"
-  ],
-  "erstmals_gesehen": "2026-12-21"
- },
- {
-  "id": "13669-6LN15HZX89BXO9C4-S",
-  "titel": "IT Security Consultant (m/w/d)",
-  "firma": "puro Personaldienstleistung GmbH",
-  "ort": "74676 Niedernhall",
-  "entfernung_km": 68,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Fachinformatiker/in - Systemintegration",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13669-6LN15HZX89BXO9C4-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Consultant Digitalisierung",
-   "IT Consultant"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "10001-1004168540-S",
@@ -2683,26 +2320,6 @@
    "Wirtschaftsingenieur"
   ],
   "erstmals_gesehen": "2026-12-20"
- },
- {
-  "id": "14225-feff275ae37f9a66-S",
-  "titel": "Wirtschaftsingenieur (m/w/d)",
-  "firma": "Roche Diagnostics GmbH",
-  "ort": "68305 Mannheim",
-  "entfernung_km": 71,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Wirtschaftsinformatiker/in - IT-Systeme",
-  "gehalt": null,
-  "befristung": "KEINE_ANGABE",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-feff275ae37f9a66-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Wirtschaftsingenieur"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "12727-LS1384740-S",
@@ -2827,26 +2444,6 @@
   "erstmals_gesehen": "2026-12-22"
  },
  {
-  "id": "12727-UL1384631-S",
-  "titel": "Sourcing Project Manager - Operating Supplies (m/w/d)",
-  "firma": "engineering people GmbH",
-  "ort": "73447 Oberkochen",
-  "entfernung_km": 93,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Projektleiter/in / Projektmanager/in",
-  "gehalt": "85.000.0–90.000.0 €",
-  "befristung": "UNBEFRISTET",
-  "score": 2,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12727-UL1384631-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Supply Chain"
-  ],
-  "erstmals_gesehen": "2026-12-15"
- },
- {
   "id": "12122-990254361-S",
   "titel": "Sourcing Project Manager (m/w/d)",
   "firma": "Persona Service AG & Co. KG Niederlassung Heidenheim",
@@ -2908,26 +2505,6 @@
   "erstmals_gesehen": "2026-12-23"
  },
  {
-  "id": "10001-1004159062-S",
-  "titel": "Fachleitung Erneuerbare Energien",
-  "firma": "Stiftung Schönau",
-  "ort": "69115 Heidelberg, Neckar",
-  "entfernung_km": 52,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-15",
-  "beruf": "Berater/in - Erneuerbare Energien",
-  "gehalt": "60.000–85.000 €",
-  "befristung": "UNBEFRISTET",
-  "score": 1,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004159062-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Wirtschaftsingenieur"
-  ],
-  "erstmals_gesehen": "2026-12-16"
- },
- {
   "id": "12265-484834_JB5331545-S",
   "titel": "Logistikplaner (m/w/d)",
   "firma": "FERCHAU GmbH Niederlassung Mannheim",
@@ -2949,26 +2526,6 @@
    "Lean Management"
   ],
   "erstmals_gesehen": "2026-12-29"
- },
- {
-  "id": "12288-5022160914-S",
-  "titel": "Logistikplaner (m/w/d)",
-  "firma": "YER",
-  "ort": "68163 Mannheim",
-  "entfernung_km": 64,
-  "veroeffentlicht": "2026-12-15",
-  "eintritt": "2026-12-22",
-  "beruf": "Logistiker/in",
-  "gehalt": null,
-  "befristung": "UNBEFRISTET",
-  "score": 1,
-  "erweitert": true,
-  "link_jobboerse": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022160914-S",
-  "link_extern": null,
-  "suchbegriffe": [
-   "Logistikplaner"
-  ],
-  "erstmals_gesehen": "2026-12-16"
  },
  {
   "id": "15707-1664756-1-S",
@@ -3054,7 +2611,7 @@
  {
   "id": "13149-KB5U16AX6MCV3JXZ-S",
   "titel": "Logistikmitarbeiter (m/w/d)",
-  "firma": "Noerpel Logistics Services GmbH",
+  "firma": "Noerpel Logistics & Services GmbH",
   "ort": "89177 Ballendorf, Württemberg",
   "entfernung_km": 100,
   "veroeffentlicht": "2026-12-21",
