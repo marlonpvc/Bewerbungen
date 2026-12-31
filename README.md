@@ -14,7 +14,7 @@ Suchprofil ändern: `config.yaml` bearbeiten und committen.
 Tech: Python, requests, GitHub Actions, Bundesagentur-für-Arbeit-Jobsuche-API, Claude.
 
 <!-- JOBS:START -->
-_Stand 2026-12-30: 129 passende Stellen, 4 neu seit dem letzten Lauf._
+_Stand 2026-12-31: 118 passende Stellen, 6 neu seit dem letzten Lauf._
 
 ## Top-Treffer
 
@@ -22,12 +22,9 @@ _Stand 2026-12-30: 129 passende Stellen, 4 neu seit dem letzten Lauf._
 
 | Score | Stelle | Firma | Ort | km | Veröffentlicht |
 |---|---|---|---|---|---|
-| 6 | [Junior Consultant Logistik (m/w/d) in Region Stuttgart, Hamburg, Köln,Ditzingen,Hamburg](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398647-S) | Keller Consulting GmbH | 71254 Ditzingen | 21 | 2026-12-16 |
 | 6 | [Junior Projektmanager (m/w/d) Automotive](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-348796_JB5327157-S) | Ferchau GmbH Karlsruhe Mobility | 76135 Karlsruhe, Baden | 35 | 2026-12-21 |
 | 6 | [Junior Store Manager (m/w/d), Trainee](https://www.arbeitsagentur.de/jobsuche/jobdetail/14774-BB-567354-12683-547-S) | Deichmann SE | 74172 Neckarsulm | 40 | 2026-12-24 |
 | 5 | [Junior Commercial Project Manager (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18069-44647946-1222-S) | exyte Management GmbH | 71272 Renningen | 20 | 2026-12-23 |
-| 5 | [Junior Consultant Bau (m/w/d) in Region Stuttgart, Hamburg, Köln,Ditzingen,Hamburg](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398646-S) | Keller Consulting GmbH | 71254 Ditzingen | 21 | 2026-12-16 |
-| 5 | [IT-Projektmanager* - Digitalisierung und Anwendungsentwicklung, Paul Bauder GmbH & Co. KG](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399287-S) | Paul Bauder GmbH & Co. KG | 70499 Stuttgart | 23 | 2026-12-16 |
 | 5 | [Consultant (w/m/d) Digitalisierungsprojekte Public Sector](https://www.arbeitsagentur.de/jobsuche/jobdetail/21008-2404901-S) | PD - Berater der öffentlichen Hand GmbH | 70191 Stuttgart | 30 | 2026-12-29 |
 | 5 | [Consultant Automation & Digital Retail Solutions (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13643-2568389_9690CS-S) | YER | Böblingen | 31 | 2026-12-18 |
 | 5 | [(Junior-) Projektmanager:in Telekommunikation](https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1665990-1-S) | Deutsche Bahn AG | 76137 Karlsruhe, Baden | 32 | 2026-12-18 |
@@ -50,16 +47,16 @@ _Stand 2026-12-30: 129 passende Stellen, 4 neu seit dem letzten Lauf._
 | 3 | [Trainee gewerbliche Kunden (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065679012-S) | Kreissparkasse Heilbronn | 74072 Heilbronn, Neckar | 34 | 2026-12-21 |
 | 3 | [Supply Chain Manager (m/w/d) Automotive](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-348838_JB5327160-S) | Ferchau GmbH Karlsruhe Mobility | 76135 Karlsruhe, Baden | 35 | 2026-12-21 |
 | 3 | [Projektmanager (m/w/d) Schwerpunkt Energiemanagement](https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-254609_JB5329962-S) | Ferchau GmbH Karlsruhe Mobility | 76135 Karlsruhe, Baden | 35 | 2026-12-25 |
+| 3 | [AI Engineer – HANA Technology & Innovation Network (m/f/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004213194-S) | SAP SE | 69190 Walldorf, Baden | 42 | 2026-12-30 |
 | 3 | [Trainee Residenzleitung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19147-1797905286_9e3bf889-S) | Alloheim Senioren-Residenz Obrigheim | 74847 Obrigheim, Baden | 49 | 2026-12-24 |
 | 2 | [Solution Architect – Modern Work & AI (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004179636-S) | INNEO Solutions GmbH | 71277 Rutesheim | 17 | 2026-12-18 |
 | 2 | [Consultant technischer Kundensupport GIS (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030935844-S) | YER | 71254 Ditzingen | 18 | 2026-12-17 |
-| 2 | [Disponent (m/w/d) Supply Chain Management EUV](https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-990657531-S) | Actief Personalmanagement GmbH | 71254 Ditzingen | 18 | 2026-12-17 |
 | 2 | [DHBW Studiengang Wirtschaftsingenieurwesen / Bachelor of Engineering (m/w/d), GU Baubeschläge](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2400951-S) | Gretsch-Unitas GmbH Baubeschläge | 71254 Ditzingen | 21 | 2026-12-21 |
+| 2 | [Business AI Platform Architect (f/m/d) – Integration](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004213505-S) | SAP SE | Gerlingen, Württemberg | 23 | 2026-12-30 |
 | 2 | [Business AI Platform Architect - Agentic AI (f/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174957-S) | SAP SE | Gerlingen, Württemberg | 23 | 2026-12-17 |
 | 2 | [IT-Consultant Infrastructure (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-140306-STA-S) | ITventive | 71634 Ludwigsburg, Württemberg | 24 | 2026-12-28 |
 | 2 | [Cybersecurity Consultant (m/w/d),Karlsruhe,Potsdam,Appenweier](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2403993-S) | CYBER FOX AG | 76228 Karlsruhe, Baden | 24 | 2026-12-28 |
 | 2 | [IT Consultant ECM (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275887291226-S) | dmTECH GmbH | 76227 Karlsruhe, Baden | 29 | 2026-12-29 |
-| 2 | [Technical Solution Consultant Data Governance & Enablement (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-273213161226-S) | dmTECH GmbH | 76227 Karlsruhe, Baden | 29 | 2026-12-16 |
 | 2 | [Remote Automation Support Specialist (SPS) (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14470-44637838-1217-S) | Körber Supply Chain GmbH | 74211 Leingarten | 29 | 2026-12-18 |
 | 2 | [Technologie- & Innovationsmanager in der Logistik (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-275952221226-S) | dm-drogerie markt GmbH + Co.KG | 76227 Karlsruhe, Baden | 29 | 2026-12-22 |
 | 2 | [Consultant FIM / OZG Public Sector (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984541393-S) | PricewaterhouseCoopers GmbH WPG | 70174 Stuttgart | 30 | 2026-12-23 |
@@ -69,6 +66,7 @@ _Stand 2026-12-30: 129 passende Stellen, 4 neu seit dem letzten Lauf._
 | 2 | [Technischer Projektmanager / Projektleiter (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648640-7878-7956-S) | Akkodis Germany Tech Experts GmbH | 70173 Stuttgart | 30 | 2026-12-22 |
 | 2 | [Consultant Steuerberatung / Tax (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195249-S) | Rödl GmbH RAG StBG | 70174 Stuttgart | 30 | 2026-12-22 |
 | 2 | [Technischer Projektmanager Ladeinfrastruktur (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004209605-S) | Parkraumgesellschaft Baden-Württemberg mbH | 70191 Stuttgart | 30 | 2026-12-29 |
+| 2 | [Assistenz der Geschäftsführung – Organisation, Aufgabenmanagement und Prozessentwicklung (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214278-S) | Simplefactory | 70565 Stuttgart | 31 | 2026-12-31 |
 | 2 | [IT Workday Consultant Compensation und Benefits (d/m/w/x)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1666178-1-S) | Mercedes-Benz Group AG | 70565 Stuttgart | 32 | 2026-12-18 |
 | 2 | [SoftwareOne Deutschland GmbH: Associate M365 Consultant (gn) Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2835541797894001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-22 |
 | 2 | [SoftwareOne Deutschland GmbH: M365 Consultant (gn) Modern Workplace Compliance](https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2914601797894001-S) | SoftwareOne Deutschland GmbH | 70565 Stuttgart | 32 | 2026-12-22 |
@@ -82,4 +80,6 @@ _Stand 2026-12-30: 129 passende Stellen, 4 neu seit dem letzten Lauf._
 | 2 | [NTT DATA Deutschland SE: Private AI Architect (w/m/x) - GenAI, LLM & AI Platform Engineering](https://www.arbeitsagentur.de/jobsuche/jobdetail/19913-3115061797980400-S) | NTT DATA Deutschland SE | 76275 Ettlingen | 33 | 2026-12-23 |
 | 2 | [NTT DATA Deutschland SE: Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions](https://www.arbeitsagentur.de/jobsuche/jobdetail/19913-3116341797980400-S) | NTT DATA Deutschland SE | 76275 Ettlingen | 33 | 2026-12-23 |
 | 2 | [Assistenz im Bauprojektmanagement und PMO (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19146-100016605785-S) | Harrer Ingenieure GmbH | 76133 Karlsruhe, Baden | 34 | 2026-12-23 |
+| 2 | [PLM Consultant (m/w/d), DSC Software AG](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2403549-S) | DSC Software AG | 76149 Karlsruhe, Baden | 35 | 2026-12-28 |
+| 2 | [IT Security Consultant / System Engineer (m/w/d),Leinfelden-Echterdingen,Ulm](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2403406-S) | ACP IT Solutions GmbH (Leinfelden-Echterdingen/Ulm/Mannheim) | 70771 Leinfelden-Echterdingen | 36 | 2026-12-28 |
 <!-- JOBS:END -->
